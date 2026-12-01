@@ -593,6 +593,54 @@ Cuối cùng, đó là chuyện tình cảm và những mơ ước về tương 
 Thật khó để diễn tả thành lời, nhưng đó là năm ý nghĩa nhất mà ngay cả ở hiện tại, tôi cũng muốn bản thân vui vẻ như thế.....
 </details>
 
+</details>
+
+<details>
+    <summary><b>bonus: that’ll be the day</b></summary>
+
+> i could pretend that i had a chance  
+> at another romance, but, honey, in the end  
+> even if i tried, i’ll be wasting breath  
+> i’ll be faking sex, ‘cause you’ll be on my mind  
+>
+> but there will be a day    
+> when i don’t hear a sound  
+> i’ll be six feet underground  
+> and that’ll be the day i lose you….  
+>
+> Shawn Mendes - “That’ll Be The Day” - “Shawn”
+
+Phải đến khi tôi viết xong được toàn bộ phụ lục trong vòng 1 tháng, tôi nhận ra là tôi quên mất, chưa nói với các bạn về cái bức ảnh ấy và cái cách câu chuyện nhiếp ảnh tiếp diễn vào thời điểm gần 10 năm sau, khi tôi quay lại với nhiếp ảnh và tìm kiếm lại những điều mà đã từng bỏ quên trong gần 10 năm ấy. Tôi nghĩ là ngoài câu chuyện về tình đầu, nó còn là câu chuyện của những “lần đầu tiên” khi mình thử làm một cái gì đó mới và vượt ra khỏi những giới hạn để định nghĩa về cuộc sống của chính mình, lớn hơn nữa là chính mình trong một thế giới lớn hơn và có phần nhàm chán hơn so với thời điểm đó….
+
+Lý do tôi viết phần này trong chương đầu tiên, trước khi tôi trầm cảm, có một dụng ý khá rõ rệt. Sở thích nhiếp ảnh, đối với tôi, không diễn ra ở hư không, và hơn nữa, dù nhiếp ảnh không phải là mảng tôi sẽ theo sau này trên khía cạnh công việc, nhưng không thể phủ nhận rằng những tư duy, đức tính cần có và bài học cuộc sống từ nhiếp ảnh lại vô cùng cần thiết trong quá trình sống của mình. Cho dù bạn có phủ nhận, thì tôi vẫn coi trọng những điều ấy như là những thứ không thể tách rời trong trái tim của mình….
+
+enough intro, get started.
+
+---
+
+Câu chuyện của “me before depression” không xuất phát bởi một tấm hình như phim ảnh, game hay là nhạc, hay là những câu chuyện quá vĩ đại, mà lại là một cô gái, đã vậy lại còn là cô gái mà tôi không bao giờ có được. Lạ nhỉ? Trên thực tế, đây chính là tấm hình may mắn mà tôi kịp đăng lên Facebook trước khi tôi làm lỡ sạch toàn bộ dữ liệu ảnh từ trước đó, xảy ra cũng 10 năm rồi. Chính trải nghiệm buồn của việc không thể giữ lại những ký ức đó là một phần rất lớn đưa tôi tới nhiếp ảnh và coi trọng những khoảnh khắc trong cuộc sống hiện tại khi đi qua những biến cố tâm lý trong chừng ấy năm. Nhưng bỏ qua câu chuyện của tiếc nuối, thế thì tại sao tôi lại đặt một tấm hình của một cô gái như là đại diện cho một thời kì mà tôi từng rất hạnh phúc và cách tiếp cận trong nhiếp ảnh ở hiện tại có liên quan gì chăng???
+
+Ý tưởng đầu tiên của một tấm hình là nó phải gợi nhớ tới một ký ức nào đó, hoặc một điều gì đó mà miêu tả chân thật nhất những gì đã thực sự diễn ra. Không ai phù hợp với tư duy ấy hơn crush của mình, tôi nói thật. Tôi không biết là câu chuyện tình cảm ở hiện tại có ra sao, hay là việc người khác có góc nhìn tích cực hay tiêu cực về câu chuyện ấy, thì cái hoàn cảnh của nó, và nội dung của bức hình đó là cả một thời kì mà tôi đã sống như là chính mình cũng như là điểm neo để tôi tìm lại bản thân. So với những tấm hình khác, cái phong cách khi ấy của tôi mang một dấu ấn của một người luôn thử nghiệm và tìm kiếm niềm vui trong cuộc sống, kể cả khi cuộc sống ấy vô cùng ngắn và bấp bênh. Tôi chụp gần như không chỉnh màu phim, nhưng bức ảnh ở một vị trí khá hoàn hảo. Tôi không chụp chính diện mà thay vào đó, tôi chỉ chụp được sau lưng và một phía của khuôn mặt (đã vậy sau khi lên Facebook thì nén đến mờ hết cả nét…) nên bức hình khá đặc biệt khi nó đến bằng một cách bất ngờ và vô tư nhất, thay vì một sự sắp đặt có chủ ý. Chính vì việc nó hoàn hảo, từ hoàn cảnh khi ấy, sự sắp đặt bất ngờ và có chút hoàn hảo, khiến tôi không cần suy nghĩ mà chọn ngay bức hình ấy làm màn hình khóa điện thoại và máy tính của mình như là một lời nhắc rằng bản thân có một nguồn gốc rõ ràng.
+
+Như tôi có nói ở những phần trước, điều tôi tiếc nuối nhất không phải là yêu quá nhiều để rồi phải ôm tiếc nuối, mà là việc tôi đã không thể giữ những điều đẹp đẽ ấy khi còn quá trẻ. Tôi bắt đầu chuyện tình cảm của mình trong một giai đoạn mà tôi không biết rằng đó có thể là giai đoạn cuối cùng mà tôi có thể nhìn cuộc sống với cặp mắt của niềm vui vô tận. Kể cả khi tôi nói với gia đình hay là với mọi người chuyện tôi không có ý định bước tiếp, thì tôi phải nói một sự thật rằng, không phải là tôi không muốn, mà tôi thừa biết rằng tôi sẽ không thật sự thoải mái khi phải cố quên những điều ấy vì tôi không muốn phải đánh mất chính mình thêm một lần nào nữa. Mà kể cả tôi có move on với một người khác, tôi muốn dành một sự tôn trọng lớn cho những điều ấy, những điều mà tôi đã không thể giữ khi tôi còn quá trẻ. Cảm giác tiếc nuối và hoài nghi ấy, khi phải cố gắng để phù hợp với những người mà sẽ không bao giờ tôn trọng những nỗ lực đó khiến tôi hiểu ra một điều: không nhất thiết phải bỏ đi một hình ảnh mà mình đã thật sự là chính mình. Tôi không thể bảo vệ những điều ấy khi còn quá trẻ, 15 tuổi, và vì điều đó, tôi coi trọng bản thân hơn rất nhiều so với trước đây, nếu không muốn nói là có phần cương quyết và thô lỗ so với những gì người khác nhìn nhận. Dĩ nhiên, nói như vậy không có nghĩa là tôi không mở lòng hay nói rằng cả thế giới đều xấu xa, nhưng tôi cũng nhìn nhận một thực tế là không phải ai cũng coi trọng mình và tốt hơn là bảo vệ thế giới mà mình đang xây dựng hơn là phải phá bỏ những điều tốt đẹp ấy. Chính những tiếc nuối ấy là một lý do đủ lớn để tôi coi nhiếp ảnh là một phần không thể tách rời trong đời sống cá nhân, vì chẳng ai muốn phải sống trong tiếc nuối khi không thể giữ khoảnh khắc của đời mình.
+
+---
+
+Và ở hiện tại, tôi nhìn lại bức ảnh ấy và có rất nhiều bài học trong cuộc sống mà ít nhiều, nó cũng xuất phát từ tình đầu của mình….
+
+Đầu tiên, chính là bản chất của vẻ đẹp. Tôi phải nói thật, tôi thấy crush của mình đẹp khi thích cô ấy, chứ không chỉ là ấn tượng ban đầu. Cô ấy có thể cọc cằn, dữ dằn, chị đại, hơi khó ưa, nhưng tuyệt nhiên, cô ấy hoạt bát, nhanh nhẹn, có ấn tượng tốt với trẻ con, và tự lập hơn so với tuổi. Những vẻ đẹp ấy mới là trường tồn vì nó xuất phát từ bản thân, chứ không phải là cái gì siêu thực cả. Khi nói tới nhiếp ảnh, đôi khi, vẻ đẹp không tới từ những thứ siêu thực, mà nó phải đến từ chính nó và những câu chuyện nó mang theo. Khi ta nói vẻ đẹp của những bức ảnh kiến trúc, thì nó là những đường hình học, những cấu trúc có trật tự, có sự kì công của kỹ sư và kiến trúc sư. Khi ta nói về những bức ảnh trên chiến trường, vẻ đẹp của nó là sự dũng cảm của những phóng viên dấn thân vùng chiến sự, từ sự khốc liệt của chiến tranh, từ những sự thật không chút giả dối hay màu hồng. Sự không hoàn hảo là một loại vẻ đẹp trường tồn nhất, khi nó là chính nó để người ta nhớ tới nó – in nó thật sâu vào tâm trí, chứ không phải là những tiêu chuẩn chỉ để tiêu thụ thoáng qua.
+
+Điều thứ hai, đó là tận hưởng cuộc sống như là chính nó, hơn là phải đặt ra một tiêu chuẩn quá cao. Đó là hệ quả của điều đầu tiên, khi ta nhìn một vẻ đẹp như là chính nó, thì đôi khi, thay vì chỉ nghĩ tới mất mát hoặc những thứ quá hoàn hảo, thì hãy để nó là chính nó. Trong tình yêu hay nhiếp ảnh cũng vậy, thật sự rất khó để giữ một điều gì thật lâu, và đôi khi, càng cố giữ thì càng dễ mất, nên là hãy nghĩ về nó như là lần cuối cùng vì biết đâu, kể cả khi nó đã chẳng còn, thì ta biết là ta đã từng có điều ấy trong đời. Thế nên, tôi gần như ít khi cố gắng sắp đặt một khung cảnh nào đó mà tập trung nhiều hơn việc bắt lấy một khoảnh khắc mà rất có thể, điều ấy sẽ không xuất hiện lần hai. Vì lẽ ấy, những kĩ năng của tôi tập trung vào việc bắt lấy một khoảnh khắc, và sắp đặt theo hướng làm nổi bật nó, hơn là phải ép nó vào một quy chuẩn. Nhiếp ảnh không hoạt động như thể hội họa, vì nhiếp ảnh phản chiếu hiện thực hơn là trong tâm thức, nên trọng tâm của nó là sự bất toàn, chứ không bao giờ là sự hoàn hảo, và kĩ năng hướng tới việc biểu hiện cái hiện thực ấy theo những lăng kính khác nhau. Tôi nghĩ, quan điểm này là một phần lý giải về cách nghĩ của “chuyên nghiệp hóa” trong nhiếp ảnh.
+
+Cuối cùng, là thử, thử và thử. Trong nhiếp ảnh, thứ cấm kị nhất không phải là sự xấu xí, mà là sự giả trân. Người chụp ảnh luôn luôn dùng ảnh RAW, ngoài đặc tính kĩ thuật khi cho phép hậu kỳ sau khi chụp, thì nó là việc người ta coi trọng những kĩ thuật thực tế để bắt một khoảnh khắc. Những đầu ra ấy có thể không đẹp, thậm chí là rất xấu và cục mịch, nhưng ít nhất, nó là sự chân thật. Vì cái lẽ ấy, nhiếp ảnh luôn hướng tới thử nghiệm không ngừng, vì sự chân thật ấy không gò bó ai, và nó yêu cầu mỗi người phải có những kĩ thuật để bắt được nó. Dĩ nhiên, nếu tôi nói là một bức ảnh xấu, hoặc một khoảnh khắc không như ý muốn, không có nghĩa là kém cỏi, mà đơn giản, nó là thử nghiệm liên tục để học cách bứt ra khỏi những giới hạn của chính mình. Bạn không thể bắt lấy một vẻ đẹp, nếu như bạn sợ rằng nó không được hoàn hảo. Cũng giống như trong tình yêu thôi, bạn không thể ép ai đó ở lại với mình khi bạn còn chẳng biết tình cảm của họ có thay đổi hay không, nên việc tốt nhất khi yêu ai đó, lại là việc cố gắng trở thành một người tốt hơn, nhìn thấy sự bất toàn nhưng vẫn chọn cố gắng. Điều lớn nhất mà crush mang lại cho tôi, có lẽ là việc chọn thử nghiệm và sống với việc bản thân luôn sai và thử sai. Tôi không áp lực khi yêu cô ấy, chỉ là khi đã vượt qua được những tiếc nuối ấy và nhìn lại, tôi thấy biết ơn…..
+
+Thực ra, tôi không viết dài, nhưng là một mối hàn để liên kết câu chuyện từ 10 năm trước tới hành trình của hiện tại. Tôi biết, những kỉ niệm hay tiếc nuối ấy vẫn sẽ là một phần trong trái tim, và rất khó để quay lại, chỉ là từ những điều ấy, tôi tôn trọng hiện tại và muốn nhìn tương lai bằng sự cố gắng ấy, hơn là ôm một nỗi đau về một thế giới đã không thể trở thành hiện thực, hay là phải vứt bỏ mọi thứ….
+
+
+that’s all. 
+
+</details>
+
 <details>
     <summary><strong>never be alone…</strong></summary>
     
@@ -669,7 +717,6 @@ from: bronstein.…
 to: someone in grade 8…
 
 est. 2016
-</details>
 
 
 # the downfall…

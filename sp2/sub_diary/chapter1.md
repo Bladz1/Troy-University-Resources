@@ -598,7 +598,7 @@ Thật khó để diễn tả thành lời, nhưng đó là năm ý nghĩa nhấ
 <details>
     <summary><b>bonus: that’ll be the day</b></summary>
 
-> i could pretend that i had a chance  
+> i could pretend that i have a chance  
 > at another romance, but, honey, in the end  
 > even if i tried, i’ll be wasting breath  
 > i’ll be faking sex, ‘cause you’ll be on my mind  

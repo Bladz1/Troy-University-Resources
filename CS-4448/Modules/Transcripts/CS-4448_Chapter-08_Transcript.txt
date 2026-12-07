@@ -1,0 +1,205 @@
+﻿Byungkwan Jung: Byungkwan Jung started transcription
+[0:07] Byungkwan Jung: Welcome everyone to the Chapter 8 Deadlock. So far in this course, we learned about processes, threads, CPU scheduling, and synchronization. Synchronization solved the one important problem called race conditions. However,
+[00:25] Byungkwan Jung: Synchronizations introduce another major challenge called deadlock.
+[00:32] Byungkwan Jung: Deadlock occurs when two or more processes become permanently blocked because each process is waiting for a resource that another process already holds. Unlike race conditions, which causes the incorrect results, deadlocks causes the entire system or part of it
+[00:52] Byungkwan Jung: To stop making progress, deadlock occur not only in operating systems, but also in database systems, cloud computing, distributed systems, robotics, manufacturing systems, traffic management. Throughout this chapter, we will learn why deadlock occurs, how to...
+[01:11] Byungkwan Jung: prevent them and how to avoid them and how to detect them. And finally, how to recover once they occur. Understanding deadlock is essential because every operating system designer must decide how their system will deal with them. So we'll skip the deadlock, the slide two, which discusses about these sections.
+[01:34] Byungkwan Jung: Of the deadlocks and and the chapter objectives, and then we'll just go straight to to to these system models.
+[01:45] Byungkwan Jung: So system model. Operating system manages many different resources. The examples include a CPU cores, main memory, printers, disk drives, and network interfaces, and USB devices. Each resource belongs to a resource type.
+[02:03] Byungkwan Jung: Like, printer represents one resource type, and memory block represents another, and CPU core represents another. Each resource type may contain one or multiple instances, like a computer may have like 8 CPU cores, or maybe it's hooked up into the four printers.
+[02:23] Byungkwan Jung: And maybe it has like 16 gigabytes of memory divided into blocks. Every process follows the same basic sequence, which is request that asks the operating system for a resource, and then use, which is performing the computation, and then release, returning resource.
+[02:42] Byungkwan Jung: for use by others. Deadlock occurs when these seemingly simple sequences become blocked because process begin waiting for one another. Now let's examine exactly when deadlock occurs. This is probably the most important slide in this chapter.
+[03:03] Byungkwan Jung: Because deadlock occurs if only if all four of the following conditions are.
+[03:11] Byungkwan Jung: existing simultaneously. So then what are the four conditions? Number one, mutual exclusion, which means that at least one resource cannot be shared. Only one process may use it at a time. Like a printer, only one document can be printed on.
+[03:31] Byungkwan Jung: on the printer once. Do you see like a two documents printed at the same time from A1 printer? You'll see that kind, right? So only one needs to be used, only one processor may use it at a time. And
+[03:50] Byungkwan Jung: Hold and wait. A process already holding one resource requests another resource.
+[03:59] Byungkwan Jung: Instead of releasing it to its resource, it waits while continuing to hold it.
+[04:06] Byungkwan Jung: Number 3, no preemption.
+[04:09] Byungkwan Jung: The operating system cannot forcibly take the resource away; only the owning process may release it voluntarily.
+[04:20] Byungkwan Jung: And then #4, circular wait. Process form a cycle. Like process one waiting for process 2, and process 2 wait for process 3, and a process 3 waiting for process one. No process can continue.
+[04:39] Byungkwan Jung: A useful way to remember this slide is if any one of these four conditions is eliminated, deadlock becomes impossible. This observation becomes the basis for deadlock prevention.
+[04:59] Byungkwan Jung: Now we look into about the mutual exclusion locks from the Chapter Six and the Chapter Seven.
+[05:08] Byungkwan Jung: We learned about the mutual exclusion locks. Mutual exclusions protect the critical sections, right? However, incorrect use of these mutual exclusions can easily create a deadline. Imagine like 2 threads. Thread A locks mutual exclusion lock one. Then
+[05:27] Byungkwan Jung: It requests for the mutual exclusion lock #2. At exactly the same time, thread B logs mutual exclusion lock #2, and then requests a mutual exclusion lock #1. Now, both threads wait forever, because neither thread can continue.
+[05:48] Byungkwan Jung: Because each one holds the lock that holds the lock that each process needs to continue.
+[05:57] Byungkwan Jung: Notice that the synchronization itself is not a problem; incorrect synchronization ordering creates a problem.
+[06:05] Byungkwan Jung: This situation appears surprisingly often in large software systems.
+[06:13] Byungkwan Jung: Operating systems frequently use the resource allocation graph to visualize a process-resource relationship. The graph contains two types of the vertices. One, the process nodes that represents running processes.
+[06:29] Byungkwan Jung: And then, resource nodes that represent a resource types, usually drawn as rectangles.
+[06:39] Byungkwan Jung: And then we have edges.
+[06:43] Byungkwan Jung: We have the request edges that represents the process requesting a resource, and then assignment edge that resource has already been allocated to the process. Using these simple components, we can visualize extremely complex resource interactions.
+[07:03] Byungkwan Jung: This slide examines the how, this slide examines, explains the symbols used in the resource allocation graph. Each rectangle represents a resource type. Small circle inside the rectangle, I'm sorry, small
+[07:21] Byungkwan Jung: Small rectangles inside of a...
+[07:24] Byungkwan Jung: Inside the rectangle represents individual resource instances. So we have a process of pointing the arrow that pointing at the resource. That means that process is requesting requesting that resource an arrow.
+[07:43] Byungkwan Jung: That is from the resource to the process means that the process currently owns that resource. These simple symbols allow us to determine whether deadlocks exist by examining the graphics as the graph structures. Now, let's have a look at the actual example.
+[08:04] Byungkwan Jung: So here, the figure illustrates the several processes of requesting and holding the resources. Let's observe it carefully here. Some resources have already been assigned and other resources are still being requested. Please go back to the previous slide and look at the arrows again.
+[08:23] Byungkwan Jung: What is a request, and what is he holding on to the instance? Holding means that the resource, the arrow that is coming from the resource to the process, and the process that arrow that comes from the process to the resource is a request, right? So, here.
+[08:42] Byungkwan Jung: That every not every request immediately causes a problem, that the process process frequently requests resources. That is perfectly normal. The important question is, do these requests eventually create a cycle?
+[09:01] Byungkwan Jung: So if you look at the resource one, resource two, resource three, and resource 4, you can see that dot inside the rectangle represents the instance of that resource type. That means that R1 represents that it is, so it is now
+[09:20] Byungkwan Jung: holding A1 item for that resource type. If you look at the R2, that it has two instances, which means that it can serve the two processes at a time. R4, it has a three instances for that resource type. That means that it can serve the three instances of four.
+[09:40] Byungkwan Jung: these processes. So you can see that P1 and the P2 holds the instance of the R2 at the same time, which means that they are okay because they are served with those instances.
+[09:56] Byungkwan Jung: You can see that the P1 is requesting the resource for the R1 there. However, you can also see that process 2 is holding on to the instance of the R1 and it's requesting for that R3. Now, in this case, do you see any cycle that forms
+[10:17] Byungkwan Jung: From that graph.
+[10:22] Byungkwan Jung: Well, I don't see any why. Well, you say, some might say that yes, we do, like for the process one and process two and R1 and R2, but please have a look at the what the process two is requesting.
+[10:36] Byungkwan Jung: It is requesting that something that P3 has, right? And P3 does not need any of the other, it doesn't need another instance of the resources from the others. That means the process 3 will be ending that request, ending that process soon and release the instance that
+[10:55] Byungkwan Jung: Of the R3, which means later the process 2 can get holds on to the R3 and get the job done, which means that R1 and the instance of the R2 will be released. Therefore, the process one will now have access to the R1. That means that all.
+[11:14] Byungkwan Jung: Three processes will be processed in will be processed without any of the deadlocks actually happen, so then what it means by the cycle?
+[11:28] Byungkwan Jung: What it means a cycle and what are we trying to look for when we are trying to look for a deadlock?
+[11:35] Byungkwan Jung: Now, let's have a look at the graph once more.
+[11:39] Byungkwan Jung: Now, this graph holds a deadlock. Well, this is a new development now, right? We have the same one, but the only thing that has been added is that P3 is now asking for a resource in the R2, where process one and...
+[11:58] Byungkwan Jung: Process 2 is holding on to. Now, this represents that process three is waiting for that resource 2 to be released, but process one and process two are holding on to them, and process two cannot move on to the next step because that R3 is currently held by.
+[12:20] Byungkwan Jung: The P3.
+[12:23] Byungkwan Jung: So...
+[12:25] Byungkwan Jung: Every process is waiting; no process can proceed, no process released a resource. The office system cannot simply continue waiting without any intervention. Here, the deadlock remains forever, so cycles become.
+[12:43] Byungkwan Jung: The one of the most important indicator of the deadlock.
+[12:48] Byungkwan Jung: However, cycles do not always indicate deadlocks.
+[12:56] Byungkwan Jung: Now, here we are looking at a cycle forming for a P1 and a P3 with the R1 and R2. R1 and R2, they both have the two instances. They, and all of these instances are held by the process 2, process 4,
+[13:16] Byungkwan Jung: And process one and three, but what we look at here, yes, there is a cycle, but this is not a deadlock. Why? Because one of these resource types contain the multiple instances, and let's say that process two is finished, then it...
+[13:36] Byungkwan Jung: process 2 and process 4 finish, then they will be releasing their instances, instances, instances, and then the P3 and the P1 will be a P1 and the P3 will be able to get that freed instance to finish up their process.
+[13:59] Byungkwan Jung: Therefore, in this case, we do have a cycle, but this is not a deadlock.
+[14:06] Byungkwan Jung: So that you can, so the cycle is not always meaning that it's a deadlock. Cycle guarantees the deadlock only with certain conditions.
+[14:21] Byungkwan Jung: So the basic fact is that the rule number one, no cycles means that no deadlock. This conclusion is always true. And rule #2, cycle plus one instance of each resource means deadlock definitely exists.
+[14:42] Byungkwan Jung: Rule number three: cycle plus a multiple resource instances means a deadlock may exist. Additional analysis is required to find out whether this is a deadlock. Students often memorize only that a cycle means a deadlock.
+[15:01] Byungkwan Jung: That statement is incomplete. Always remember, resource instances determine the correct conclusion.
+[15:12] Byungkwan Jung: Now, we now understand what the deadlock is, how do operating systems deal with them?
+[15:20] Byungkwan Jung: Oh.
+[15:21] Byungkwan Jung: There are four major strategies. Each operating systems choose one based on design goals.
+[15:29] Byungkwan Jung: Number one, deadlock prevention, which is eliminating one of the four necessary conditions and deadlock becomes impossible.
+[15:39] Byungkwan Jung: And #2 is deadlock avoidance, which is allow requests only if the resulting system remains safe.
+[15:50] Byungkwan Jung: Deadlock detection and recovery, which means that it allows a deadlock, detect them later, and recover afterwards. And #4 is ignore the deadlock. Surprisingly, many operating systems choose this option.
+[16:08] Byungkwan Jung: Like Unix system, Linux system, and Windows. Why? Because deadlocks occur relatively rarely. Preventing every possible deadlock would reduce overall system performance. Instead, the operating system leaves responsibility to programmers during the remaining.
+[16:28] Byungkwan Jung: This chapter will examine each of these four strategies in detail and compare their advantages and disadvantages.
+[16:37] Byungkwan Jung: Now, we look into the real programming example of how deadlocks occur.
+[16:45] Byungkwan Jung: So, we have, like, for instance, like...
+[16:53] Byungkwan Jung: Let's say, so let's say...
+[16:57] Byungkwan Jung: Wait, uh...
+[17:02] Byungkwan Jung: I think.
+[17:06] Byungkwan Jung: I think...
+[17:12] Byungkwan Jung: Hey, where is my note to that?
+[17:31] Byungkwan Jung: Okay.
+[17:32] Byungkwan Jung: So, first of all...
+[17:42] Byungkwan Jung: Okay, so with the deadlock prevention, I'm sorry. So with the deadlock prevention, is it basically restrained the ways the request can be made, like with the mutual exclusion, which is not required for a shared resource. That means that it must hold, and it must be a hold for the non-shareable resources.
+[18:05] Byungkwan Jung: So, here, so, so, and also then the next is that the for the hold and wait, then you must guarantee that whenever the process or holder or you must guarantee that whenever a process requests a resource, it does not hold any other resources required processes to.
+[18:23] Byungkwan Jung: Request the end and be allocated in all its resource before it begins execution, or allow processor request resource only when the processor has none of them, so you're basically find a way to not to meet all of those four conditions for the deadlocks.
+[18:42] Byungkwan Jung: Like, for so the for the hold on wait, you only be able to request the when these are when the resources are available. So, if there's no resource resources available, then you won't be able to do anything. For the no preemption, if a process that is holding some resources request another resource.
+[19:05] Byungkwan Jung: that cannot be immediately allocated to it, then all resource currently being held are released. So basically, if there's no resources that cannot be immediately allocated, every process that helds into those resources, they all need to drop it. So you're basically.
+[19:24] Byungkwan Jung: causing an intentional dropping of all of these processes, making sure that it will be restarting over again. And then, yes, we have a circular wait that imposes a total ordering of the resource type, and then requires that each process requests resources in an increasing order of enumerations.
+[19:44] Byungkwan Jung: So here that we have the deadlock example.
+[19:49] Byungkwan Jung: So, this slide examines the represents a real programming of example of how dead locks occur. The first glance that you the both of the threads appears to be correct, so each of the thread now has acquires 2 mutual locks, mutual exclusion locks, and performs some of the works and then release the both of the locks.
+[20:10] Byungkwan Jung: Nothing appears to incorrect individually, so let's have a look at the thread one. The first lock, if it first locks the first mutual exclusions.
+[20:30] Byungkwan Jung: And then the time to lock at the time to lock with the secondary matrix exclusions.
+[20:41] Byungkwan Jung: Now, if you look at the thread two, it performs exactly the opposite order, where the second mutual exclusion is used first, and then a request for the first mutual exclusion. Imagine both threads execute simultaneously, then the thread one obtains a first the mutual exclusion, and the thread two obtains a second mutual exclusion.
+[21:03] Byungkwan Jung: Then the thread one waits for the second, and then thread two waits for this first mutual exclusion. Neither thread can continue, neither release is 6 locks, then so the program stops in permanently. This illustrates the important software engineering rule.
+[21:22] Byungkwan Jung: That the deadlocks are often caused by inconsistent lock ordering.
+[21:29] Byungkwan Jung: So one of the simplest deadlock prevention technique is that lock ordering. So the idea is straightforward. Every resource received a fixed global order. Every thread must apply locks in exactly same order. So in so in this in this example.
+[21:48] Byungkwan Jung: of the banking.
+[21:50] Byungkwan Jung: Suppose every account receives a unique identifier. Whenever 2 accounts are involved, the thread always locks. The smaller account numbers first, and then the larger account number. Now imagine the two transactions.
+[22:10] Byungkwan Jung: That the transaction one transfers money from the account A to the account B, and the transition 2 transfer money from the account B to the account A without lock ordering, that lock is is possible. With lock ordering, both transitions apply locks in the same order, causing circular waiting and or circular waiting disappears.
+[22:32] Byungkwan Jung: Many commercial data systems and the five major software use this exact technique.
+[22:39] Byungkwan Jung: Next, we look into the deadlock avoidance. So, deadlock avoidance takes a different approach from the prevention. Instead of preventing deadlocks by restricting the behavior, the operating system makes intelligent resource allocation decision. Whenever a process requests resource,
+[23:00] Byungkwan Jung: The operating system asks, if I grant this request now, could the system eventually be in deadlock? To answer this question, the operating system needs additional information. Specifically, each process must declare its...
+[23:19] Byungkwan Jung: maximum resource requirements before execution begins.
+[23:26] Byungkwan Jung: The operating system that continuously examines the allocated resources, available resources, and the future requests. Only requests that keep the system safe are granted. Unsafe requests are delayed. Notice the difference here.
+[23:45] Byungkwan Jung: Deadlock prevention change the system's rules. Deadlock avoidance change resource allocation decisions.
+[23:57] Byungkwan Jung: This leads us to the most important concept in deadlock avoidance, which is safe state.
+[24:03] Byungkwan Jung: Safe state is a when a system is a state that a system is safe if there exists at least one ordering A1 order in which every process can finish successfully. This order is called safe sequence.
+[24:23] Byungkwan Jung: Imagine 5 processes. Even if some must wait, as long as there exists an execution order allowing everyone to finish, the system remains safe. Notice something important. A process may temporarily wait.
+[24:43] Byungkwan Jung: Waiting alone does not imply deadlock, so a safe statement simply guarantees that eventually every process will complete.
+[24:59] Byungkwan Jung: Whenever an operating system receives a resource request, it asks, if I grant this request, does a safe sequence still exist? If yes, grant the request. Otherwise, make the process wait.
+[25:22] Byungkwan Jung: So, this line summarizes the three basic observations here.
+[25:27] Byungkwan Jung: Number one, safe state means no dead love exists.
+[25:32] Byungkwan Jung: Number 2, unsafe state does not necessarily mean deadlock already exists. Instead, deadlock is now possible.
+[25:44] Byungkwan Jung: Think of driving. Driving an icy rd is unsafe. It does not guarantee an accident. It simply increases the possibility. Similarly, unsafe operating system state increases the possibility of deadlock.
+[26:02] Byungkwan Jung: So, the goal of the deadlock avoidance is simple: Never allow systems to enter an unsafe state.
+[26:14] Byungkwan Jung: The figure here visualizes this relationship.
+[26:22] Byungkwan Jung: So that you can see the safe and unsafe zones, and you can see that deadlock states that no process can continue. Notice the relationship that every deadlock state is unsafe. However, not every unsafe state is deadlocked. This distinction is extremely important.
+[26:44] Byungkwan Jung: Deadlock avoidance tries to stop the system before reaching the unsafe region.
+[26:54] Byungkwan Jung: Different system requires a different avoidance algorithms. The appropriate avoidance algorithm depends upon resource characteristics. Single resource instances, like 1 printer, like one tape drives, and one scanner. Operating systems use resource allocation
+[27:13] Byungkwan Jung: allocation graph and algorithm. And for multiple resource instances, like you have like a several printers, multiple CPU cores, and many memory blocks and such, operating systems use a banker's algorithm. The banker's algorithm is the most...
+[27:32] Byungkwan Jung: famous deadlock avoidance algorithm.
+[27:37] Byungkwan Jung: So that you are looking at the resource allocation graph scheme.
+[27:43] Byungkwan Jung: So here we have a new graph component that is called as a claim edge.
+[27:51] Byungkwan Jung: Previously, graphs contained only request edges and assignment edges, right? Now, the claim edges represent a resource that may be requested later. So, in here, the claim edges are
+[28:11] Byungkwan Jung: appear as a dashed lines. When a process actually requests a resource, the dashed line becomes a request edge.
+[28:21] Byungkwan Jung: When a resource is granted, the request edge becomes an assignment edge. When a resource is released, the assignment edge returns to the claim edge. This extension allows operating systems to predict future requests before they occur.
+[28:41] Byungkwan Jung: So, let's have a look at the figure here. This figure shows that extended resource allocation graph. Note that three different edge types, the dashed edges, which is the claim edge, the possible future request,
+[29:00] Byungkwan Jung: Solid request edges, which is the which is the arrow for the the requests assignment edge, that is when you tell the process is currently holding on to.
+[29:16] Byungkwan Jung: Before granting a request, the operating system temporarily modifies the graph, then asks, does this create a cycle? If no cycle appears, the request is granted. Otherwise, the process must stop. This proactive analysis prevents unsafe allocation.
+[29:40] Byungkwan Jung: Now, this graph illustrates an important concept. The request resource is currently available, and the operating system could grant a request. However, doing so would create an unsafe state. How so? Because it will be forming what?
+[29:59] Byungkwan Jung: A cycle.
+[30:01] Byungkwan Jung: No deadlock is currently exist yet, but future requests could easily create one. Therefore, operating system intentionally delays the request. The students often ask, why reuse an available resource? The answer is because granting it now may prevent.
+[30:20] Byungkwan Jung: Every process from finishing it later.
+[30:24] Byungkwan Jung: Deadlock avoidance focuses on the future, not merely the current resource availability.
+[30:32] Byungkwan Jung: This slide summarizes the complete graph algorithm. Suppose that PI requests a resource RJ. The operating system temporarily pretends to grant the request. The graph is updated. The request S becomes the assignment edge. Next, the operating system searches the graph.
+[30:53] Byungkwan Jung: And.
+[30:56] Byungkwan Jung: The question is, does the new graph will contain a cycle? If there's no cycle, then you crank the request. If cycle exists, then you reject or postpone the request. This simple rule guarantees that the system never enters an unsafe state for systems with a single instance of each resource type.
+[31:18] Byungkwan Jung: Unfortunately, most operating systems contain multiple instances of each resource. For those situations, we need more powerful algorithms called Banker's algorithm. It was developed by the Dijkstra. The name comes with the banking.
+[31:36] Byungkwan Jung: So, imagine bank making loans. Bank never loans to loan so much money that it cannot satisfy the future obligations. Similarly, similarly, the operating systems never allocate resources that could leave the system on.
+[31:54] Byungkwan Jung: able to satisfy future requests. So every process must declare maximum resource requirements before execution begins. Whenever resources are requested, the operating systems determines whether granting the request keeps the system safe.
+[32:14] Byungkwan Jung: Only then are their resources are allocated. Although the computationally expensive, the banker's algorithm remains one of the classic examples of the deadlock avoidance.
+[32:29] Byungkwan Jung: O.
+[32:31] Byungkwan Jung: Banker's algorithm maintains several matrices and vectors.
+[32:36] Byungkwan Jung: Number one is available, that stores the number of the currently available instances of every resource, and then max that stores each processes declare the maximum demands, and then third, allocation that stores resources currently allocated to every processes.
+[32:56] Byungkwan Jung: Think of these as three snapshots. So available is what remains, allocation is what each process currently owns, and max is what each process may eventually request. Together, these structures describe the complete state of the system.
+[33:19] Byungkwan Jung: The final matrix that is needed is need. That need tell us how many additional resources each process still require before completion. Fortunately, need is very easy to calculate. The formula is need is equal to the max minus allocation.
+[33:42] Byungkwan Jung: Suppose a maximum demand is 8 printers and current allocation is 3. Now, need becomes fine, right? So, this matrix allows the operating systems to determine whether sufficient resource exists to complete each process safely.
+[34:01] Byungkwan Jung: So with these data structure available, we can finally determine whether the current system state is safe. The safety algorithm answers to this question. Is the current system safe? The algorithm creates 2 temporarily variable, work,
+[34:20] Byungkwan Jung: And finish work that represents the currently available resource, and finish is what tracks another whether each process has completed.
+[34:35] Byungkwan Jung: The algorithm repeatedly searches for the process of whose remaining needs can be satisfied. If one is found, then that process is assumed to complete. Its resources are returned. The available resource pool
+[34:54] Byungkwan Jung: Increases, the search repeats until either every process completes successfully, or no additional process can proceed. If every process finishes, the system is safe, otherwise.
+[35:13] Byungkwan Jung: The system is unsafe.
+[35:16] Byungkwan Jung: This safety algorithm forms the heart of the banker's algorithm.
+[35:28] Byungkwan Jung: Now that we understand the safety algorithm, we can study the complete resource request algorithm here. This algorithm determines whether a processes request should be granted immediately. Suppose a process PR requests additional resource.
+[35:47] Byungkwan Jung: The operating system performs 3 checks: first, verify maximum claim.
+[35:54] Byungkwan Jung: First, operating system checks: Is the request greater than the processor declared the maximum need?
+[36:02] Byungkwan Jung: If the answer is yes, then the request is invalid because the process is asking for more than it originally claimed. The request is rejected immediately. Next, check the resource availability.
+[36:20] Byungkwan Jung: Operating system determines whether enough resources are currently available. If not, the process simply waits. Notice, this is not a deadlock. The process is merely waiting for resources to become available.
+[36:36] Byungkwan Jung: Number 3, safety test: if sufficient resource exists, the operating system temporarily allocates them, then it runs the safety algorithm. If the resulting state remains safe, the allocation becomes a permanent.
+[36:55] Byungkwan Jung: Otherwise, the temporary allocation is cancelled, and the requesting process must wait.
+[37:03] Byungkwan Jung: This approach ensures that operating systems never knowingly enters an unsafe state.
+[37:12] Byungkwan Jung: This slide introduces the data used in our bankers algorithm example. Here, we have four important tables available maximum allocation needed that is covered from the slides before. Each row represents a process, and each column represents resource types.
+[37:32] Byungkwan Jung: The need matrix is calculated using need is equal to the max minus allocation. Before making safety, I'm sorry, any scheduling decisions, the operating system constructs these tables. These tables completely describes the current state of a resource allocation.
+[37:51] Byungkwan Jung: As we, so here, using the tables from the previous slide, we now execute the safety algorithm. Initially, the available vector, so what we do is that, what we do is that we
+[38:10] Byungkwan Jung: We have the have the available vector.
+[38:15] Byungkwan Jung: That becomes a work vector, and then each process is marked as finish is equal to the false. The operating system searches for a process whose remaining need is less than the equal to work. When one is found, we assume that process is complete.
+[38:33] Byungkwan Jung: Its allocated resources are released, which increases the work vector. The algorithm repeats the process until either every process completes or no remaining process can proceed. This results execution order is called the save sequence.
+[38:53] Byungkwan Jung: If every process appears in the sequence, then this system is safe.
+[39:02] Byungkwan Jung: So, we will long look into this example.
+[39:07] Byungkwan Jung: Suppose that one process requests additional resource. The operating system performs a resource request algorithm. First, it checks whether the request exceeds the processes remaining needs. If it does, request is rejected. It verifies.
+[39:26] Byungkwan Jung: The second, if it verifies then enough resources are currently available, then finally it temporarily grants the request and it runs the safety algorithm. If the resulting state is still safe, the request is approved; otherwise, the request is postponed.
+[39:46] Byungkwan Jung: Until the more resources are becoming available, notice that operating system is always looking ahead; it does not simply ask, "Can I satisfy this request today?" Instead, it asks, "Can everyone still finish tomorrow?"
+[40:04] Byungkwan Jung: Now, before we go on to the deadlock, of course, before we go on to the deadlock detection, let's have a look at the limitation of the deadlock avoidance. Although Banker's algorithm is elegant, it has a practical limitations. First,
+[40:23] Byungkwan Jung: Every process must declare its maximum resource requirements before execution begins. In manual application, this information is unknown. Second, resource demand may change dynamics.
+[40:38] Byungkwan Jung: Applications often cannot predict future behavior accurately. Third, the algorithm continuously performs a safety calculation, which these calculations consume CPU time. And the 4th, finally, the algorithm may reduce resource utilization because some safe requests are...
+[40:56] Byungkwan Jung: delays not necessarily. For these reasons, many commercial operating systems do not use a backward algorithm. Instead, it relies on simpler strategies.
+[41:10] Byungkwan Jung: So instead of preventing or avoiding deadlocks, some operating systems simply allow them to occur. Periodically, the operating system executes A deadlock detection algorithm. This approach has one major advantage. Resources are allocated aggressively.
+[41:29] Byungkwan Jung: No expensive voidance calculations occur during every request; however, the operating system must occasionally stop and analyze the current resource allocation states.
+[41:45] Byungkwan Jung: If A deadlock is detected, the system must perform its recovery. This strategy works well in environments where deadlocks occur infrequently.
+[41:59] Byungkwan Jung: For systems where each resource type has only one instances, deadlock detection is relatively simple. The operating system constructs a wait for graph. Unlike a resource graph, an allocation graph, resource nodes disappear, only process remains.
+[42:19] Byungkwan Jung: So, an edge that is between like a processor to P2 means that process P1 is waiting for resources that are currently held by the process two.
+[42:31] Byungkwan Jung: So, the opera system searches for cycles. If a cycle exists, then a deadlock exists. This algorithm is efficient because graph contains only process nodes.
+[42:49] Byungkwan Jung: Here, we are looking at the we are we are looking at for the wait for graph transition from the resource allocation to the wait for graph. You can see that all of those are resources are resource boxes are all gone from the A to B, right?
+[43:07] Byungkwan Jung: So, this simplifies the form of the graph.
+[43:17] Byungkwan Jung: several instances of the resource type. When resource contains multiple instances, simple cycle detection is no longer sufficient. Instead, opera system performs an algorithm similar to the safety algorithm. So it has
+[43:35] Byungkwan Jung: Available allocation request vectors and matrices, so instead of a need here, the processes post request can be satisfied are allowed to finish, their resources are released, and the search repeats. If some processes never finish.
+[43:56] Byungkwan Jung: Those remaining processes are deadlocked. Notice how similar this is to the banker's safety algorithm.
+[44:06] Byungkwan Jung: The major difference is that we are analyzing the current state, not predicting future allocations.
+[44:16] Byungkwan Jung: So, here we have that work more of it more of so here this is either more of the understanding of the detection algorithm with the work and the finish vectors, which is a which is following the very similarly to the safety graph here.
+[44:46] Byungkwan Jung: So then when and how often to invoke is depending on the how often deadlocks are really likely to occur and how many processes will we need to roll back. And if the detection algorithm is invoked arbitrarily, there may be many cycles in the resource graph. And so we could, we will not
+[45:09] Byungkwan Jung: Be able to tell which of the many deadlock processes caused the deadlock.
+[45:16] Byungkwan Jung: Next, then we look into the recovery from the deadlock. Detecting A deadlock solves only half the problem. Now we must remove it. Two major recovery strategies exist, which is process termination and resource preemption.
+[45:35] Byungkwan Jung: Again, again here, process termination is basically saying that you terminate one or more process to involve the process that is involved in the deadlock. And the resource preemption is that taking resources away from the selected processes. Each approach has advantages and disadvantages.
+[45:56] Byungkwan Jung: So, the process termination is as simple as a recovery technique, so...
+[46:03] Byungkwan Jung: For the terminate process, there are two possible approaches. Option one, you terminate every deadlock process. This immediately eliminates the deadlock. However, significant computation may be all lost. Option 2 is terminate one process at a time. After each termination, an operating system checks whether a deadlock still exists.
+[46:25] Byungkwan Jung: This minimizes a lost work, but requires repeated deadlock detection. Selecting which process to terminate involves several factors. Number one, priority, then the execution time, and resource held, remaining execution time, and the user importance.
+[46:46] Byungkwan Jung: And more, of course, the opera system attempts to minimize the overall cost here.
+[46:52] Byungkwan Jung: Instead of determination, we can do the resource preemption.
+[46:58] Byungkwan Jung: So instead of determining the process, we are trying to remove, we are trying to temporarily remove resource from selected processes here. Then, look, several questions arise. Which resource should be taken?
+[47:15] Byungkwan Jung: The operating system attempts to minimize overall recovery costs, and then next is which process should lose the resource. Again, the least expensive choice is preferred, and how do we prevent a starvation, which is the same process should not.
+[47:34] Byungkwan Jung: repeatedly lose a resource. Many systems maintain counters to ensure fairness during the repeated recoveries.
+[47:48] Byungkwan Jung: So, here from the deadlock handling methods, let's look at into those four major approaches once more. So, we had the prevention which guarantees no that which guarantees no deadlock. However, the resource utilizations may decrease.
+[48:08] Byungkwan Jung: Then the next we had avoidance that maintains safe states and that require a maximum resource information. Then we had detection and recovery that allows deadlocks, but remove them after the detection. And of course, that we have the.
+[48:26] Byungkwan Jung: ignore the deadlock, which is the simplest implementation that responsively falls to the users or application developers. Interestingly, interestingly, many commercial operating systems, including Linux and Windows, primarily choose the 4th approach, which is a fourth approach than ignoring the deadlocks.
+[48:47] Byungkwan Jung: So, that's the end of the chapter 8, and I will see you guys in the next lecture.
+[48:54] Byungkwan Jung: Thank you.
+Byungkwan Jung: Byungkwan Jung stopped transcription

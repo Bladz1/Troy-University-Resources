@@ -1,0 +1,152 @@
+﻿Byungkwan Jung: Byungkwan Jung started transcription
+[0:06] Byungkwan Jung: Hello, all. Today we are going to look into the Chapter Six today. Just give me a second.
+[00:19] Byungkwan Jung: See here.
+[00:35] Byungkwan Jung: All right.
+[00:40] Byungkwan Jung: So, welcome to Chapter 6. So, previously, we learned about the processes, threads, concurrencies, and CPU scheduling. Now, we walk into one of the most important challenges in the operating system, which is process synchronization.
+[01:00] Byungkwan Jung: Whenever multiple processes or threads execute concurrently in shared data, problems can occur. If 2 processes attempts to update the same variables simultaneously, the final results may become incorrect.
+[01:17] Byungkwan Jung: So this chapter introduces the tools operating systems can use to ensure correctness, consistency, and a safe resource sharing. The concept of this chapter are foundation for your operating systems and database systems, distributed systems, cloud computing,
+[01:37] Byungkwan Jung: and multi-threaded programming.
+[01:41] Byungkwan Jung: So we'll be looking into all of those, all of the sections and the chapter 6. And please have a look at the objectives. I mean, I'm just going to let you do the readings on that part. We're going to stick to, we're going to go straight to the background. So
+[02:01] Byungkwan Jung: Modern systems allow concurrent execution, which is multiple processes or threads that execute simultaneously. These processes may share variables of files, memories, and devices. The challenging arises when multiple process attempts to access shared data at
+[02:21] Byungkwan Jung: At the same time, this can lead to the data inconsistency, meaning the final results become incorrect. We also saw the example of the producer and consumer problem, like that producer places the items on the buffer and the consumer removes the item from the buffer.
+[02:42] Byungkwan Jung: So we also have a shared variable known as counter that tracks how many buffer slots are full. Initially, then we had a counter set as a zero.
+[02:53] Byungkwan Jung: And the producers that increment the counter, and the consumer can decorate the counter. At first, at first glance, this is simple. However, concurrent execution creates a serious problem.
+[03:10] Byungkwan Jung: So here we are looking at the producer process. The producer continues to perform produced items. Before inserting the item, producer checks the loop condition. If preferred is full, it waits. When space becomes available, producer inserts item.
+[03:31] Byungkwan Jung: Updates the buffer index, then execute the increment of the counter.
+[03:40] Byungkwan Jung: This increment operation appears very simple. However, this is not atomic, meaning it may be interrupted. This observation leads directly to the synchronization problem. Now let's have a look at the consumer. Well, the consumer executes continuously as well.
+[04:01] Byungkwan Jung: Before consuming, consumer checks the condition, and if there is no item exists, it waits. When items exist, consumer removes an item and updates the buffer positions, then execute the decrement of the counter. This decrement operation.
+[04:20] Byungkwan Jung: And seems simple, but it is not atomic, so if producer and consumers modify counter simultaneously, unexpected results may occur.
+[04:34] Byungkwan Jung: Like, suppose that increment comes first before the decrement appears. So, if the counter was like one, and then if it if it is decreased, and also that if there is a A2 decrements are happening at the same time.
+[04:54] Byungkwan Jung: Make those will be that will be a some kind of an issue, so let's have a look at.
+[05:03] Byungkwan Jung: The raise condition here. This slide introduces one of the most important concepts in the operating system. Raise conditions occurs when multiple processes access and modify shared data concurrently, and the final result depends on the execution order. Let's see, we're looking at that counter.
+[05:23] Byungkwan Jung: being incremented and decremented based on those, based on the steps that we are looking at there. These, this is a actually a several machine instruction. First, you load the counter, include the value, store results, and also the decrement.
+[05:43] Byungkwan Jung: is the same also.
+[05:46] Byungkwan Jung: Suppose, let's say the counter is 5, and the producer and consumer execute this simultaneously.
+[05:54] Byungkwan Jung: Producer will calculate 6 and a consumer calculates 4.
+[06:00] Byungkwan Jung: Now, depending on the instruction ordering, final values may become four or six, instead of the correct value of five. This is a race condition. Processes are literally racing to update the shared data. Synchronism exists to prevent such incorrect outcome.
+[06:21] Byungkwan Jung: Suppose that we have N processes.
+[06:25] Byungkwan Jung: And each process contains a code that accesses shares resource, accesses shared resources, like updating, modifying, updating variables, modifying tables, writing files, accessing databases. The portion of the code that accesses a share resources is called a critical section.
+[06:46] Byungkwan Jung: The operating system requirement is only one process may execute inside critical section at a time. If 2 processes enter simultaneously, race conditions may occur.
+[07:00] Byungkwan Jung: The challenge becomes the challenge becomes design A protocol that guarantees a safe access. This challenge is known as critical section problem, one of the most famous problems in the operating system.
+[07:16] Byungkwan Jung: The figure illustrates the standard process structure, and every process contains 4 regions. First, the entry section, which is a request permission to enter a critical section. And critical section is where it accesses the shared resource. And then we have
+[07:35] Byungkwan Jung: four, which is, and then we have the exit section which releases permission, and the remainder section is where it executes a non-critical code. Note that only the critical section requires the protection. The entry and exit section implement synchronization mechanisms.
+[07:54] Byungkwan Jung: These mechanisms ensure safe access to the shared resource.
+[08:01] Byungkwan Jung: And now, here we have one of these examples of this generic algorithm. Here, step one is the execute entry section and request access. Step 2 is entering the critical section and access the shared resource. Step 3 is where it executes the.
+[08:20] Byungkwan Jung: Execute exit session and release the access, and the four is the remaining section. The synchronization problem focused on designing the entry and exit, so the critical sections access remains the same.
+[08:41] Byungkwan Jung: The correct solution must satisfy the three conditions.
+[08:47] Byungkwan Jung: Number one, mutual exclusion. Only one process may execute in critical section.
+[08:53] Byungkwan Jung: At a time, this is the most important requirement: progress. If no process is inside the critical section and some wishes to enter, selection cannot be postponed forever. The system must eventually choose someone. Number 3, bounded waiting. Once a process requests...
+[09:13] Byungkwan Jung: entry, there must be a limit on how many times other may enter before it. This prevents starvation. Any synchronization solution must satisfy all three requirements simultaneously.
+[09:31] Byungkwan Jung: This slide introduces 2 kernel designs. One is a preemptive kernel that allows process interrupt while executing kernel code. The advantage of this is better responsiveness in supporting real-time systems. Challenge is more synchronization is required.
+[09:50] Byungkwan Jung: Required non-preemptive kernel is a where process continue until kernel operations finish or process blocks ahead or process voluntarily yield CPU. The advantage of the non-preemptive kernel is simpler synchronization.
+[10:10] Byungkwan Jung: In fewer race conditions, disadvantages is at lower responsiveness. Modern operating systems as Linux, Windows, Mac OS primarily use preemptive kernels because responsive is critical.
+[10:28] Byungkwan Jung: Here, we are looking at the most famous synchronization algorithm, Peterson's solution. It solves a critical section problem for two processes only.
+[10:39] Byungkwan Jung: Algorithm uses a two-shared variable per.
+[10:44] Byungkwan Jung: is indicating whose turn it is to enter, and flags, which is indicating whether the process wishes to enter. So if the flag is true, flag 0 is true, meaning that process 0 wants to access.
+[11:04] Byungkwan Jung: Repeaterson solution is historically important because it demonstrates that synchronization can be achieved using only software. No special hardware is required for that.
+[11:17] Byungkwan Jung: Now, we look at the Peterson's algorithm. A process first sets the flag as a true, meaning that I want to enter, then sets the term with the J here, giving the other process the priority.
+[11:34] Byungkwan Jung: The process waits while other process once entry, and it is the other process turn. Once condition becomes safe, the process enters the critical section. After finishing, flag is now in false, indicating no longer
+[11:53] Byungkwan Jung: interested. Although it's simple, the algorithm satisfies all critical section requirements.
+[12:02] Byungkwan Jung: Peterson's solution satisfies all three critical section requirements. Mutual execution exclusion if there are the only one process entity or critical section is met in progress. If no process is inside, one waiting process eventually proceeds.
+[12:23] Byungkwan Jung: Because that it only it performs while the other conditions indeed the loop condition meets.
+[12:30] Byungkwan Jung: and bounded waiting. No processor waits indefinitely. This makes it makes the Peterson solution a correct software solution. However, the algorithm has limitation. It only works for two processes and assumes atomic memory operations.
+[12:49] Byungkwan Jung: For modern multi-core multi-core systems, more advanced synchronization mechanisms are required. This concludes the first the first this this algorithm, the Peterson solution.
+[13:10] Byungkwan Jung: While Peterson's solution demonstrates that synchronization can be achieved through software alone, modern computer systems typically rely on a hardware synchronization support. Why? The software-only solutions often become complicated and do not scale well.
+[13:30] Byungkwan Jung: and are inefficient on the multi-processor systems. The basic idea behind most hardware solution is locking, which is protect the critical sections using locks. Historically, single processor systems sometimes disable interrupts. This prevents process
+[13:49] Byungkwan Jung: switching. However, a multiprocessor system disabling centers on one CPU does not stop execution on the other CPU. Therefore, modern processors provide atomic hardware instructions, which atomic means is not interruptible.
+[14:09] Byungkwan Jung: The instruction executes completely or not at all. No process may observe in intermediate states. These instructions form foundation of modern synchronization mechanism.
+[14:26] Byungkwan Jung: Now, we look to the solutions to the critical section and problems using logs.
+[14:32] Byungkwan Jung: Lock is simple. Before entering the critical section, you acquire a lock. After leaving the critical section, you release a lock. If another process is already holding on to the lock, then you wait. Only one process may hold the lock at any time. Therefore, only one process may enter the critical section.
+[14:53] Byungkwan Jung: So, modern synchronizing tools, such as mutual exclusions, semaphores, monitors, are all built upon these fundamental concepts.
+[15:05] Byungkwan Jung: This slide introduces the test and set instruction. This instruction executes atomically, meaning no interruption may occur during execution. The instruction performs 2 actions. Step one returns the original value, and step two sets variable to the true.
+[15:24] Byungkwan Jung: For example, suppose that the log is false and the process executes.
+[15:31] Byungkwan Jung: And if the test and set for the lock is performed as a result, it returns false and sets a lock to true. If another process executes immediately afterwards, it receives true, meaning the lock is already occupied.
+[15:52] Byungkwan Jung: This provides a simple hardware mechanism for implementing the mutual exclusion.
+[16:01] Byungkwan Jung: Now, we look at the actual implement lock demonstrated lock implementation in the test set.
+[16:10] Byungkwan Jung: O, we have first.
+[16:13] Byungkwan Jung: Lock is now a force.
+[16:17] Byungkwan Jung: So before entering the critical section, process executes the conditions while we have the shared variable, the lock, which is a lock here, and it is initialized as a false. And then before entering the critical section,
+[16:35] Byungkwan Jung: Process executes the while loop and checks the condition test and set with the lock. And if the lock is already true, it will be continuing waiting. If lock becomes available, which is if the lock becomes available, process acquires a lock.
+[16:54] Byungkwan Jung: And enters the critical section after the completion. Now that we have lock is now false, the solution guarantees mutual exclusion. However, notice the while loop process repeatedly checks a lock availability. This is called busy waiting.
+[17:13] Byungkwan Jung: or spinning.
+[17:16] Byungkwan Jung: Busy waste CPU cycles.
+[17:22] Byungkwan Jung: Next, we have the compare and swap.
+[17:27] Byungkwan Jung: This compare and swap.
+[17:29] Byungkwan Jung: is one of the most important synchronization instructions used today.
+[17:34] Byungkwan Jung: Operation is that compare memory values with the expected values. If it is equal, then you replace with the new value. If it is not equal, you leave the value unchanged, then it will be all performed atomically. Suppose that log is set as zero, then...
+[17:54] Byungkwan Jung: Then we have the execution that starts with compare and swap with the lock and what is expected. It will be, if it has been set at 0, then it will be 0. And what is the new value that you need to change is going to be 1. Since value
+[18:12] Byungkwan Jung: Is equal to the zero, but if you initially had the lock as a zero, the lock becomes a one. If another process attempts the same operation, comparison will fail and lock remains occupied. Modern processors heavily rely on compare and swap synchronization.
+[18:35] Byungkwan Jung: Now, we are going to look at the compare and swap using the lock initialized as a 0 here. Process repeatedly executes the compare and swap to see whether the if lock is equal to 0. If it is 0, then process acquires the lock.
+[18:54] Byungkwan Jung: Otherwise, then it will be continued waiting, and if it is acquired, then you will be proceeding to the critical section. Upon completion, then you will be setting the log back to zero. This solution provides a mutual exclusion similar to this test and set in modern systems.
+[19:14] Byungkwan Jung: This compare and swap often preferred because it supports more advanced synchronization structures.
+[19:23] Byungkwan Jung: But our lock solution have some weakness.
+[19:27] Byungkwan Jung: This is a this is a bound weighting mutual exclusion with the test set. Earlier log solution guarantees a mutual exclusion. However, they do not guarantee bounded weighting. A process might repeatedly lose competitions for the log, potentially forever, which is.
+[19:48] Byungkwan Jung: starvation right. This line represents the improving algorithm. It introduces waiting array, which records waiting processes. The algorithm carefully selects the next process processes. This benefits the mutual exclusion, progress,
+[20:06] Byungkwan Jung: and bounded weighting, thus satisfying all critical section requirements. Although correct, the algorithm is relatively complex. This motivates higher level synchronization tools.
+[20:24] Byungkwan Jung: One of the simplest synchronization tools is Mutual Exclusion Lock.
+[20:29] Byungkwan Jung: The idea is straightforward. You acquire a log, enter a critical section, you release a log, and leave the critical section. Mutual exclusion typically contains A Boolean state, locked or unlocked.
+[20:43] Byungkwan Jung: So, we use the most likely we will be using the acquire and release function. Only one thread may successfully acquire the mutual exclusion at the time. Internally, mutual exclusion often use hardware instructions such as a test and set.
+[21:02] Byungkwan Jung: Compare and swap. Mutual exclusions are widely used through the operating system and application software. Now let us look at those acquire and release.
+[21:16] Byungkwan Jung: Here, we are looking at the illustration of the two mutual exclusion operations. Acquire is request locks ownership. If locks unavailable, then you wait. If locks available, you acquire immediately. Release is the.
+[21:36] Byungkwan Jung: Turn locks to unlocked state; these operations must execute atomically, otherwise 2 processes might acquire the locks simultaneously. Mutual exclusions provide a simple programming model; however, many implementations still...
+[21:55] Byungkwan Jung: Use busy waiting. When busy waiting occurs, mutual exclusion becomes known as spin lock, because the process continues to spin while waiting.
+[22:10] Byungkwan Jung: Next synchronization tool is semaphore. Semaphores were introduced by Edgar Dijkstra.
+[22:21] Byungkwan Jung: the one of the pioneers of the computer science.
+[22:24] Byungkwan Jung: Semaphore is an integer variable that is accessed only through the two atomic operations, wait and signal.
+[22:34] Byungkwan Jung: Wait requests resource and signal releases resource.
+[22:39] Byungkwan Jung: Unlike mutual exclusion, the semaphores can coordinate more complex synchronization scenarios.
+[22:50] Byungkwan Jung: This slide introduces 2 semaphore types, counting semaphores, which is a value that may be any non-negative integer. It is used when multiple identical resources exist, like 10 printers. The semaphore is initialized to 10.
+[23:08] Byungkwan Jung: Each request requestes the count, each release increases the count.
+[23:15] Byungkwan Jung: Binary semaphore is where you use the values only zero or one. It behaves similarly to the mutual exclusion lock.
+[23:31] Byungkwan Jung: Here, we also have an example of the process synchronization at the bottom here. Suppose that at the bottom we have S1 and that S2. Let's say that S1 must occur before S2. And we're going to have this semaphore, that is, we are going to have that semaphore
+[23:53] Byungkwan Jung: That is a sync initializer to the zero, and then we have a process P1 that executes the signal.
+[24:03] Byungkwan Jung: So.
+[24:04] Byungkwan Jung: After the south one, then process process P2 executes the wait before the wait, right? So...
+[24:17] Byungkwan Jung: So, S2 cannot occur until S1 completes.
+[24:25] Byungkwan Jung: For semaphores to work correctly, there are two functions: the weight and signal.
+[24:34] Byungkwan Jung: They all need to be synchronized. Suppose the two processes execute wait simultaneously. Incorrect results may occur. Therefore, semaphore implementation becomes another critical section problem. Hardware atomic instructions are typically used to protect the semaphore operations.
+[24:53] Byungkwan Jung: Traditional semaphore implementation often use a busy waiting. Fortunately, semaphore operations are usually short. Therefore, busy waiting must be acceptable. However, applications themselves may spend a long period inside the critical sections in such cases.
+[25:12] Byungkwan Jung: the busy waiting becomes inefficient. To solve this issue, operating system use the blocking semaphores.
+[25:21] Byungkwan Jung: This slide introduces a more efficient semaphore design. Each semaphore maintaining waiting queue. Instead of spinning, processes unable to proceed are blocked. Blocked processes are removed from CPU, and each waiting queue entry contains
+[25:40] Byungkwan Jung: Process information and a link to the next entry.
+[25:45] Byungkwan Jung: Two important operations exist. Block, that suspend process, wake up, move process back to ready queue. This approach eliminates CPU, well eliminates the wasted CPU cycles. Now let's have a look at the actual operations.
+[26:09] Byungkwan Jung: Here, we have the wait that decrease semaphore value. If value becomes negative, the process cannot continue. The process is added to the waiting queue, and then is blocked. Signal increments the semaphore, and it waits the processes to exist.
+[26:30] Byungkwan Jung: The one process is removed from the queue, then the process is woken up and moved to the ready queue. This design is significantly more efficient than busy waiting. Modern operating systems commonly use blocking synchronization mechanisms.
+[26:49] Byungkwan Jung: We must still be careful because synchronization introduces new risks.
+[26:55] Byungkwan Jung: Yeah.
+[26:57] Byungkwan Jung: Synchronizations are solved with race conditions. However, it can introduce new problems called deadlock. Two or that is two or more process that waits forever. Example, like P0 acquires the S and the P1
+[27:16] Byungkwan Jung: acquires Q, and the P0 waits for Q, and the P1 waits for S, that neither can continue. This is the deadlock. And then we have the starvation, which is a process of waste indefinitely because others continually receive the service first. The process never progresses.
+[27:37] Byungkwan Jung: and priority inversions. Lower priority process holds lock needed by the higher priority processes. Higher priority processor becomes blocked. Many operating systems solve priority inversions using priority inheritance, where lower priority processes temporarily inherit the higher priority.
+[27:59] Byungkwan Jung: Understanding these problems is essential because synchronization is not merely about the correctness, it is also about ensuring progress and fairness.
+[28:13] Byungkwan Jung: Although semaphores are powerful synchronization tool, they have several disadvantages. The biggest problem is a program complexity.
+[28:25] Byungkwan Jung: Programmers must carefully place the wait and signal operations. A small mistake can cause a serious errors, like missing wait.
+[28:37] Byungkwan Jung: Then you will have a race condition that occur missing signal, then progresses remain blocked forever.
+[28:46] Byungkwan Jung: And incorrect ordering.
+[28:49] Byungkwan Jung: then you will have the deadlock that may occur.
+[28:53] Byungkwan Jung: Semaphores work correctly only when programmers use them perfectly. As software systems become larger, this becomes increasingly difficult. For this reason, higher level synchronization mechanisms were developed.
+[29:12] Byungkwan Jung: A monitor is a high-level synchronization construct. The monitor concept was introduced to simplify the synchronization. Instead of manually managing the locks, semaphores, reading queue, the monitor handles much of these
+[29:31] Byungkwan Jung: automatically. Monitor contains shared data, the variables that is accessed by processes, procedures, and it also contains procedures, which is functions operating on the shared data. It also contains initialization code that sets the initial
+[29:51] Byungkwan Jung: Date, and most importantly, only one process may execute inside the monitor at a time. This automatically provides mutual exclusion, so without requiring explicit block management.
+[30:08] Byungkwan Jung: Monitor reduces programming errors and improves reliability. So let's have a look at this structure here. The figure illustrates the monitor. Notice the components, the shared variables or shared data.
+[30:23] Byungkwan Jung: Which is only accessible within monitor, and we have the operations, which is procedures that provides control access, and external processes cannot directly manipulate shared data. Instead, they invoke monitor.
+[30:41] Byungkwan Jung: Operation, and it will be guaranteeing the monitor will guarantee only one process execute within the monitor at a given time, which prevents race conditions automatically. So, think of the monitor as a secure office, and only one person may enter at a time.
+[31:00] Byungkwan Jung: where everyone else will need to wait outside.
+[31:05] Byungkwan Jung: Monitor also provides a mechanism for reading and signaling.
+[31:11] Byungkwan Jung: Inside Mihir, synchronization is performed using condition variables.
+[31:17] Byungkwan Jung: These condition variables support 2 operations: the wait and signal. Wait is a function that, I'm sorry, the wait is a process suspending the execution. The processor leaves the monitor temporarily. Signal.
+[31:37] Byungkwan Jung: is what wake one waiting process. Unlike semaphores, condition variables do not store counts. They simply manage waiting processes. Condition variables provide a clean, structured synchronization mechanism.
+[31:56] Byungkwan Jung: So here we have the slide illustrating the wait and signal. Suppose the process executes the wait. The process leaves the monitor and joins the waiting queue and becomes blocked. Later, another process executes the signal
+[32:16] Byungkwan Jung: Then one waiting process resumes execution. This mechanism allows processes to synchronize based on conditions rather than the simple lock ownership.
+[32:33] Byungkwan Jung: Monitors can solve some classical synchronizations problems elegantly. Recall those producer-consumer problems. With the monitor, shared buffer becomes protected automatically. Conditions variable condition variables represent.
+[32:52] Byungkwan Jung: Not full, and the buffer has available space, and we also represent not empty where the buffer contains the data. Producer will wait for the buffer is wait when buffer will be is full. Consumer will be waiting when buffer is empty. When conditions change, process.
+[33:13] Byungkwan Jung: are awakened automatically. This solution is cleaner and easier to understand than the semaphore-based solutions.
+[33:35] Byungkwan Jung: Hey.
+[33:37] Byungkwan Jung: So, please have a look at those those weights and signals.
+[33:48] Byungkwan Jung: So, resuming process with a monitor. If several processes queued on a condition X and the signals are executed, which one should be resumed? The first come, first serve is frequently is not an adequate answer. So, conditional weight constructs the form of the form of X from that weight function.
+[34:08] Byungkwan Jung: Where the C is the priority number and process with the lowest number is scheduled the next.
+[34:18] Byungkwan Jung: Single resource allocation we have, we're allocating a single resource among the competing processes using priority numbers that specify maximum time process plans to for plans to use these resources.
+[34:38] Byungkwan Jung: We have, we are going to look into the more to more to the more to these operating more of the examples later on. I will be having a I'll be having a one of those algorithms that is used, one of the algorithms introduced.
+[35:00] Byungkwan Jung: In the next chapter, and we'll be looking into those examples later on, maybe, maybe through some of those.
+[35:11] Byungkwan Jung: What is that? Maybe we can have them actually looked in the live meeting as well. OK, so this ends the Chapter Six, and I'll see you guys on. I'll see you guys with the next lecture. Note that, note that, note that.
+[35:32] Byungkwan Jung: I mean, you probably have the other other algorithms, other algorithms in the textbook. Please have a look at them as well. We will look and we'll proceed with the chapter 7 soon. Okay. So that is all for today, and I'll see you guys in the next lecture.
+Byungkwan Jung: Byungkwan Jung stopped transcription

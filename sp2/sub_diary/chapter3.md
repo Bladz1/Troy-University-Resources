@@ -712,7 +712,7 @@ Dù sao cũng là kết bài, khi tôi của tuổi 13 quay lại trong một d�
 
 Thời điểm tôi viết những dòng này là ngày 11/10/2026, trong giai đoạn playoff của VALORANT Champions 2026 tại Thượng Hải (24/9–18/10). G2 và T1 đang gặp nhau ở Lower Round 2, một trận đấu loại trực tiếp: đội thua sẽ phải dừng bước. Tôi đang theo dõi map 3: Ascent — map quyết định đội nào được đi tiếp và đội nào phải về nước.
 
-Trận đấu vốn đã cam go vì tính chất loại trực tiếp. Nhưng với tôi, nó còn mang thêm ý nghĩa của một cuộc chuyển giao: từ năm 2027, VCT sẽ chuyển sang mô hình thi đấu mới, mở thêm con đường từ vòng loại mở tới những sự kiện lớn.[[1]](https://valorantesports.com/news/the-new-valorant-champions-tour) Điều đó khiến trận này giống như một dấu mốc của kỷ nguyên thi đấu hiện tại — không phải lời kết cho sự nghiệp của các tuyển thủ, mà là thời điểm khiến câu hỏi “ai được đi tiếp, ai phải dừng lại?” trở nên nặng hơn….
+Trận đấu vốn đã cam go vì tính chất loại trực tiếp. Nhưng với tôi, nó còn mang thêm ý nghĩa của một cuộc chuyển giao: từ năm 2027, VCT sẽ chuyển sang mô hình thi đấu mới, mở thêm con đường từ vòng loại mở tới những sự kiện lớn.[[1]](https://valorantesports.com/news/the-new-valorant-champions-tour) Điều đó khiến những trận đấu đang diễn ra giống như một dấu mốc của kỷ nguyên thi đấu hiện tại — không phải lời kết cho sự nghiệp của các tuyển thủ, mà là thời điểm khiến câu hỏi “ai được đi tiếp, ai phải dừng lại?” trở nên nặng hơn….
 
 ![PatMen](./chap3/patmen.jpg)
 

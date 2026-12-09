@@ -147,7 +147,7 @@ Tôi nghĩ về cảm giác nhớ nhà như thế, phải thật sự đi xa, g�
     
 > “Sự nặng nề của chuyến lưu diễn, theo nhiều cách, khiến tôi muốn lật ngược tình thế và trở nên tích cực hơn. Tôi viết nhiều hơn về sự lo âu như là một người bạn mà tôi phải chịu đựng hơn là một kẻ thù mà tôi cố chống lại….”  
 >    
-Shawn Mendes - “In Wonder”
+> Shawn Mendes - “In Wonder”
 > 
     
 Một trong những câu chuyện đầu tiên ở đại học mà tôi muốn kể là lần xem “In Wonder” của Shawn Mendes. Bộ phim cho tôi nhìn thấy cuộc sống đằng sau ánh hào quang và những áp lực trong hành trình lưu diễn của anh. Khi nghe album “Wonder” cùng với những gì đã thấy trong phim, tôi cảm nhận rõ hơn một tinh thần có hơi hướng thoát ly một xíu: tự khám phá bản thân, đối diện với những tự ti và thử nghiệm những điều chưa từng thử trước kia. Điều khiến tôi muốn kể lại không chỉ là âm nhạc, mà là cái cảm giác nhận ra một người được coi là thành công vẫn có những nỗi sợ rất bình thường…

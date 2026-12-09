@@ -1224,8 +1224,14 @@ Nếu không có họ, tôi không chắc mình đã có thể đi qua được 
 
 ---
 
-> i’ve got you brother…
-> 
+> if i was dying on my knees  
+> you would be the one to rescue me  
+> and if you were drowned at sea  
+> i'd give you my lungs so you could breathe  
+> i’ve got you brother…  
+> i've got you brother...  
+>
+> Kodaline - "Brother" - "Politics of Living"
 
 Đối với tôi, tình anh em và tình bạn luôn là những điều đáng được trân trọng. Con người có thể rất giỏi giang, độc lập và mạnh mẽ, nhưng không ai thật sự sống mà không cần đến một mối quan hệ xung quanh mình. Tôi từng nghĩ mình không cần bạn bè, không phải vì tôi căm ghét mọi người, mà vì đã quá quen với việc dù có cố gắng đến đâu cũng chẳng ai muốn bước tới gần.
 

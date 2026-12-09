@@ -86,7 +86,7 @@ Nó có thể sẽ lấy đi nước mắt của mọi người nên xin hãy ch
 >Shawn Mendes
 > 
 
-Trước khi khép lại toàn bộ phần phụ lục này, tôi muốn chấp nhận một sự thật rằng: ngành Troy sau này còn tồn tại hay biến mất, phát triển hay dần bị lãng quên, không còn là điều tôi quá quan tâm nữa.
+Trước khi khép lại toàn bộ phần phụ lục này, tôi muốn chấp nhận một sự thật rằng: ngành Troy sau này còn tồn tại hay biến mất, phát triển hay dần bị lãng quên, không còn là điều tôi có thể can thiệp được nữa...
 
 Tôi đã từng dành rất nhiều thời gian để suy nghĩ về sự sống còn của nó, về những điều cần thay đổi và về việc liệu những nỗ lực của mình có thể để lại ảnh hưởng gì hay không. Nhưng đến hiện tại, tôi hiểu rằng mình không thể tiếp tục đặt toàn bộ ý nghĩa của những năm tháng ấy vào số phận của một chương trình đào tạo. Một ngành học có thể được mở ra rồi đóng lại, một thế hệ có thể tốt nghiệp và được thay thế bởi thế hệ tiếp theo, còn những con người đã sống trong đó vẫn phải tiếp tục mang cuộc đời của chính mình đi về phía trước.
 

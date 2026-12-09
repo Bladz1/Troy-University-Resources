@@ -3,14 +3,14 @@
 > "Could you please..."  
 > — **Nguyễn Kiều Anh**'s catchphrase
 
-**CV. Nguyễn Kiều Anh** là chuyên viên phụ trách chuyên chương trình đào tạo quốc tế (chương trình TROY- Hoa Kỳ).
+**CV. Nguyễn Kiều Anh** là chuyên viên phụ trách chương trình đào tạo quốc tế (chương trình TROY - Hoa Kỳ).
 
 Bên cạnh vai trò đầu mối của chương trình TROY, công việc được phân công hiện nay còn bao gồm quản lý đào tạo và hồ sơ sinh viên chương trình hợp tác với Đại học Troy, lập kế hoạch học tập và giảng dạy, hỗ trợ tư vấn thủ tục chuyển tiếp và đăng ký học tập, hỗ trợ sinh viên các chương trình quốc tế về học tập và tiếng Anh tăng cường, đồng thời hỗ trợ các chương trình Elitech giảng dạy bằng tiếng Anh.
 
 ## Thông tin cơ bản
 
 - **Ngoại hình**: [Nguyễn Kiều Anh][profile-image]
-- **Lý lịch**: [CTT - Nguyễn Kiều Anh][ctt-profile]
+- **Lý lịch**: [Research HUST - Nguyễn Kiều Anh][research-profile]
 - **Giới tính**: Nữ
 - **Ngày sinh**: 10/09/1978
 - **Đơn vị**: Ban Đào tạo
@@ -136,7 +136,7 @@ Bên cạnh vai trò đầu mối của chương trình TROY, công việc đư�
     - ![nguyen-kieu-anh-threat-2]
 
 [profile-image]: https://i.imgur.com/zfLYXrK.jpeg
-[ctt-profile]: https://ctt.hust.edu.vn/DisplayWeb/DisplayMenu?menu=32
+[research-profile]: https://research.hust.edu.vn/anh.nguyenkieu
 [facebook-profile]: https://www.facebook.com/profile.php?id=1102264432
 [nguyen-bao-ngoc-hust]: https://hust.edu.vn/vi/news/tin-tuc-su-kien/bach-khoa-da-cho-toi-nhieu-hon-ca-mot-tam-bang-655686.html
 [eng-1101]: ../ENG-1101/

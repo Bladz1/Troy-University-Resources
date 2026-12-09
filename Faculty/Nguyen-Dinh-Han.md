@@ -139,6 +139,8 @@ Tôi phải nói như nào nhỉ, nó cực kì ngột ngạt, hai bên cứ di�
 
 - Các môn của thầy này chỉ có midterm, final sẽ là bài thuyết trình nhóm. Tình trạng gian lận ở môn này là quá đỗi hiển nhiên, vì vậy nên cách duy nhất để ông kiểm soát được tỉ lệ A/B/C là qua kiểm soát điểm final.
 - Muốn bản thân điểm cao thì nên tự để tên bản thân lên vị trí cao trong báo cáo. Còn lại thực sự ông không quan tâm mình thuyết trình gì đâu.
+- Sinh viên chủ động lên bảng trình bày, chia sẻ hoặc phát biểu trong giờ học, kể cả những nội dung đơn giản, có thể được thầy cộng điểm bonus vào điểm final hoặc điểm tổng kết, giúp nâng grade cuối môn.
+- Nếu điểm tổng kết sát ngưỡng grade cao hơn, chẳng hạn 88–89 điểm, sinh viên có thể chủ động xin thầy xem xét nâng điểm để đạt grade tốt hơn.
 
 ### CS-3365 - Introduction to Computer Organization and Architecture
 

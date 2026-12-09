@@ -45,11 +45,6 @@ Luận án tiến sĩ của thầy là [*Region-aware Querying Strategies in Inf
 
 </div>
 
-## Hoạt động học thuật
-
-- **TROY Hack**: Thầy [tham gia tổ chức cuộc thi lập trình 24 giờ cùng Suman Kumar, các giảng viên trong khoa và Câu lạc bộ Khoa học máy tính][troy-hack-2023]. Thầy [chú trọng đưa các bài toán công nghệ mới vào cuộc thi để sinh viên rèn kỹ năng thực tế trước khi đi làm][troy-hack-2025].
-- **ACMSE 2026**: Thầy và Suman Kumar là [đồng chủ trì ban tổ chức hội nghị ACM Southeast 2026][acmse-organizing].
-
 ## Hướng nghiên cứu
 
 Thầy nghiên cứu [mạng không dây và điện toán di động, an ninh mạng, xử lý ảnh và học máy][troy-cybersecurity].
@@ -65,6 +60,10 @@ Một số công trình của thầy và các đồng nghiệp:
 - `CS-4448` ([Operating Systems][cs-4448]): Fall-2024
 
 ## Đánh giá
+
+### Chung
+
+Trong những ngày cuối tại Hà Nội của Dr. Jung vào năm 2026, ông có nói đại ý rằng: "Tao mất 19 năm để được như hôm nay (PGS Computer Science) dù xuất phát điểm không phải CS, mà ở đây toàn anh em CS, tương lai không thể nào đen tối được, sẽ luôn có con đường để đi."
 
 ### CS-4448 - Operating Systems
 
@@ -121,9 +120,6 @@ Một số công trình của thầy và các đồng nghiệp:
 [sdstate-thesis]: https://openprairie.sdstate.edu/etd/2012/
 [ttu-commencement-2019]: https://www.depts.ttu.edu/officialpublications/pdfs/archive/commencement_program_2019_08.pdf
 [troy-catalog-2023]: https://www.troy.edu/_assets/catalogs/_documents/2023-24/graduate/9g-bot-and-admin-23.pdf
-[troy-hack-2023]: https://today.troy.edu/news/troy-university-students-compete-in-hackathon/
-[troy-hack-2025]: https://today.troy.edu/news/teams-create-real-world-solutions-in-annual-troy-hackathon/
-[acmse-organizing]: https://acmse.net/2026/committee-organizing/
 [mqry-2020]: https://www.myweb.ttu.edu/slim/lab/papers/byungkwan_system_journal_20.pdf
 [strike-plus-2025]: https://isca-hq.org/Documents/Journal/Archive/2025/2025volume3204/2025volume320402.pdf
 [smartalaska-2026]: https://researchwith.njit.edu/en/publications/smartalaska-can-smart-cities-deliver-during-earthquakes/

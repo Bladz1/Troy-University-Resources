@@ -422,7 +422,7 @@ Trước khi hiểu về nguyên tắc, tôi phải nhắc tới 2 năm đầu h
 
 Tôi là một trường hợp tréo ngoe nhất khi ấy. Nếu nói về khoản ngoại ngữ, thì tôi gần như đứng đầu cả trường, nếu không muốn nói là cả huyện (thực ra tôi vào được bằng thi IOE với kết quả khá tốt), và nền tảng ngoại ngữ sẵn có khi được tiếp cận từ nhỏ - và càng được củng cố khi tôi tự tìm hiểu về công nghệ thông tin và máy tính. Nhưng, chính việc quá chuyên biệt lại là gót chân Achilles, để học được môn ngoại ngữ, tôi buộc phải đánh đổi những môn học khác, đặc biệt là môn Toán. Nói như vậy, không phải là tôi không biết gì hay quên kiến thức, mà là tôi quá tập trung vào một phía mà quên mất rằng những mảng khác cũng quan trọng không kém. Việc học của tôi rơi vào đúng 2 trạng thái: một là học kém - 3 môn Văn, Sinh, Sử; hai là học tạm. Tôi nhớ khoảnh khắc mà mỗi lần học trong lớp là trạng thái căng thẳng khi nhận thông tin về điểm số, những lần kiểm tra bài cũ hay cảm giác kỳ vọng học tập bị sụp đổ, mỗi lúc đó, tôi thực sự thấy sợ và ô nhục, vì hấu hết mọi người học cũng chẳng đến nỗi nào, mình thì ngày ngày cố cày hết cả sách giáo khoa cũng chẳng hiểu và chẳng nhớ được gì. Bố mẹ cũng nhiều lần nhắc nhở, thậm chí nhiều khi ăn cơm cũng không ngon miệng khi tôi nói về chuyện học tập.…
 
-Để nói cái khoảnh khắc khiến tôi thấy mệt mỏi nhất, chính là việc học môn Toán của mình. Sự khác biệt về cách học, từ việc tự học, học trên lớp và học thêm, đã tạo thành một áp lực tâm lý khủng khiếp. Khoảnh khắc ấy chính là việc tôi đối diện với việc giải những phương trình phức tạp nhưng lại rơi vào trạng thái không hiểu nguyên tắc. một là chẳng biết giải, mà có giải thì chuyển vế rất chậm và sợ sai. Nhìn mấy chế kia làm bài nhanh thoăn thoắt, giải chốc cái là xong vài ba bài, nhìn mình cứ buồn rầu làm sao. Rồi khi đi học thêm, tôi có thể tự tin khi học thuộc lòng mọi mệnh đề, nhưng động đến việc phải giải hay chứng minh, tôi lại rơi vào trạng thái không biết phải làm gì..…
+Để nói cái khoảnh khắc khiến tôi thấy mệt mỏi nhất, chính là việc học môn Toán của mình. Sự khác biệt về cách học, từ việc tự học, học trên lớp và học thêm, đã tạo thành một áp lực tâm lý khủng khiếp. Khoảnh khắc ấy chính là việc tôi đối diện với việc giải những phương trình phức tạp nhưng lại rơi vào trạng thái không hiểu nguyên tắc: **một là chẳng biết giải, mà có giải thì chuyển vế rất chậm và sợ sai**. Nhìn mấy chế kia làm bài nhanh thoăn thoắt, giải chốc cái là xong vài ba bài, nhìn mình cứ buồn rầu làm sao. Rồi khi đi học thêm, tôi có thể tự tin khi học thuộc lòng mọi mệnh đề, nhưng động đến việc phải giải hay chứng minh, tôi lại rơi vào trạng thái không biết phải làm gì..…
 
 Sang đến lớp 7, tôi may ra mới vớt vát chút thể diện. Việc tôi học kém các môn như Sinh hay Sử, phải vất vả lắm mới gỡ gạc được bằng việc phải cố nhớ từng chút một và tự đi tìm hiểu những thứ khác. Thật ra, với môn Sử, tham khảo từ lời cô giáo dặn, đó là viết Sử thì không chỉ là thuật lại trận đánh, mà là những đánh giá của mình trước trận chiến đó, còn tôi chỉ nghe từ thằng bạn: “m cứ viết dài ra”. Điều này yêu cầu một thực tế là, tôi phải hiểu một vấn đề nào đó để viết thay vì chỉ viết dài hơn. Cách xử lý đầu tiên của tôi khi đó là cố mà nhớ kiến thức, dù theo cách nào đó, còn việc hiểu hay không thì tôi chưa bàn đến. Thực tế là, thời gian học không đứng về phía tôi là bao, và để học lại một khối lượng kiến thức lớn như vậy không phải cứ nói hiểu là hiểu.…
 
@@ -723,6 +723,17 @@ est. 2016
 # the downfall…
 
 ![gris](chap1/gris_intro_crying.jpg)
+
+> i had to lose you  
+> to find myself  
+> you can't know heaven  
+> until you know hell  
+> i'll always love you  
+> even if you're gone  
+> i'm letting go  
+> but always holding on
+>
+> Lauv - "First Heartbreak"
 
 
 đó có lẽ là buổi bế giảng cuối cùng khi tôi còn thấy crush, bạn bè và thầy cô….

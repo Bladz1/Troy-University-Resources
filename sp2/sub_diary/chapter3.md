@@ -290,7 +290,7 @@ Lớn hơn chỉ là câu nói bắt đầu lại một thứ gì đó, tôi c�
 > and in the darkness, all i need is you  
 > if the sun burns out tonight”  
 > 
-> Grabbitz, Oli Sykes, Courney LaPlante - “If The Sun Burns Out Tonight”   
+> Grabbitz, Oli Sykes, Courtney LaPlante - “If The Sun Burns Out Tonight”   
 > VALORANT Champions Shanghai 2026.
 > 
 

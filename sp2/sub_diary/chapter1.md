@@ -1,5 +1,28 @@
 # chapter 1: before everything happened…
 
+> broken bottles in the hotel lobby  
+> seems to me like i'm just scared of never feeling it again  
+> i know it's crazy to believe in silly things  
+> but it's not that easy  
+>
+> i remember it now  
+> it takes me back to when it all first started  
+> but i've only got myself to blame for it  
+> and i accept it now  
+> it's time to let it go  
+> go out and start again  
+> but it's not that easy  
+>
+> but i've got high hopes  
+> it takes me back to when we started  
+> high hopes...  
+> when you let it go, go out and start again  
+> high hopes...  
+> when it all comes to an end  
+> but the world keeps spinning around...
+>
+> Kodaline - "High Hopes" - "In A Perfect World"
+
 Trước khi đọc, liệu các bạn có bao giờ tò mò rằng những quyết định hay những gì tôi viết trong phụ lục đầu tiên đến từ đâu không??? Như tôi có nói ở phần intro, tôi không tiện kể lể nhiều về những gì trước đại học là vì tôi muốn khắc họa những quyết định trực tiếp mà tôi đưa ra ở đại học, và ít nhiều nó đã làm rất tốt. Nhưng nói như vậy, cũng có nghĩa là nó chỉ làm tốt ở bề mặt, còn về bản chất của từng quyết định ấy, thì không đơn giản một tí nào, cũng vì lẽ ấy nên tôi phải tách riêng thành phần phụ lục sau bao gồm tiền truyện - những gì diễn ra trước đại học và hậu truyện - những gì diễn ra ở hiện tại. Sự thật là, nếu như không hiểu được nguồn gốc của những quyết định ấy, dù đúng đắn hay sai lầm, thì chúng ta sẽ liên tục mắc những lỗi sai mà đáng ra có thể tránh được, đó là lý do của phần đầu tiên này: “***trước khi mọi thứ thật sự xảy ra***”…
 
 Với tôi, đây chính là những câu chuyện đầu tiên và bản chất trong những cách làm việc, đều có dấu ấn của kinh nghiệm xử lý vấn đề đến từ quá khứ, những trải nghiệm khó quên, tình đầu, tình bạn và cả một tương lai còn chưa thành hình trong trí tưởng tượng của cậu nhóc 13 tuổi. Nhưng, điều khiến cho nó thêm sức nặng, chính là những trải nghiệm khổ đau ở THPT, những góc khuất tâm lý đằng sau hào quang, một thế giới bị định hình bởi những cuộc cạnh tranh, sự giám sát đến ngột ngạt, những định kiến, mất mát và trầm cảm kéo dài. Dẫu vậy, ở phía cuối, nó bắt đầu cho một cuộc chiến tư tưởng, giữa một bên là một tương lai bất định nhưng mới chớm nở hoa, còn một bên là quá khứ đáng quên dần ăn mòn ý chí sống. Những gì được viết ở đây, chính là bản chất của toàn bộ những quyết định ở đại học khi tôi làm lớp trưởng và những niềm tin đầu tiên mà tôi cố gắng tạo dựng…

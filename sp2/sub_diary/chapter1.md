@@ -1,5 +1,28 @@
 # chapter 1: before everything happened…
 
+> broken bottles in the hotel lobby  
+> seems to me like i'm just scared of never feeling it again  
+> i know it's crazy to believe in silly things  
+> but it's not that easy  
+>
+> i remember it now  
+> it takes me back to when it all first started  
+> but i've only got myself to blame for it  
+> and i accept it now  
+> it's time to let it go  
+> go out and start again  
+> but it's not that easy  
+>
+> but i've got high hopes  
+> it takes me back to when we started  
+> high hopes...  
+> when you let it go, go out and start again  
+> high hopes...  
+> when it all comes to an end  
+> but the world keeps spinning around...
+>
+> Kodaline - "High Hopes" - "In A Perfect World"
+
 Trước khi đọc, liệu các bạn có bao giờ tò mò rằng những quyết định hay những gì tôi viết trong phụ lục đầu tiên đến từ đâu không??? Như tôi có nói ở phần intro, tôi không tiện kể lể nhiều về những gì trước đại học là vì tôi muốn khắc họa những quyết định trực tiếp mà tôi đưa ra ở đại học, và ít nhiều nó đã làm rất tốt. Nhưng nói như vậy, cũng có nghĩa là nó chỉ làm tốt ở bề mặt, còn về bản chất của từng quyết định ấy, thì không đơn giản một tí nào, cũng vì lẽ ấy nên tôi phải tách riêng thành phần phụ lục sau bao gồm tiền truyện - những gì diễn ra trước đại học và hậu truyện - những gì diễn ra ở hiện tại. Sự thật là, nếu như không hiểu được nguồn gốc của những quyết định ấy, dù đúng đắn hay sai lầm, thì chúng ta sẽ liên tục mắc những lỗi sai mà đáng ra có thể tránh được, đó là lý do của phần đầu tiên này: “***trước khi mọi thứ thật sự xảy ra***”…
 
 Với tôi, đây chính là những câu chuyện đầu tiên và bản chất trong những cách làm việc, đều có dấu ấn của kinh nghiệm xử lý vấn đề đến từ quá khứ, những trải nghiệm khó quên, tình đầu, tình bạn và cả một tương lai còn chưa thành hình trong trí tưởng tượng của cậu nhóc 13 tuổi. Nhưng, điều khiến cho nó thêm sức nặng, chính là những trải nghiệm khổ đau ở THPT, những góc khuất tâm lý đằng sau hào quang, một thế giới bị định hình bởi những cuộc cạnh tranh, sự giám sát đến ngột ngạt, những định kiến, mất mát và trầm cảm kéo dài. Dẫu vậy, ở phía cuối, nó bắt đầu cho một cuộc chiến tư tưởng, giữa một bên là một tương lai bất định nhưng mới chớm nở hoa, còn một bên là quá khứ đáng quên dần ăn mòn ý chí sống. Những gì được viết ở đây, chính là bản chất của toàn bộ những quyết định ở đại học khi tôi làm lớp trưởng và những niềm tin đầu tiên mà tôi cố gắng tạo dựng…
@@ -422,7 +445,7 @@ Trước khi hiểu về nguyên tắc, tôi phải nhắc tới 2 năm đầu h
 
 Tôi là một trường hợp tréo ngoe nhất khi ấy. Nếu nói về khoản ngoại ngữ, thì tôi gần như đứng đầu cả trường, nếu không muốn nói là cả huyện (thực ra tôi vào được bằng thi IOE với kết quả khá tốt), và nền tảng ngoại ngữ sẵn có khi được tiếp cận từ nhỏ - và càng được củng cố khi tôi tự tìm hiểu về công nghệ thông tin và máy tính. Nhưng, chính việc quá chuyên biệt lại là gót chân Achilles, để học được môn ngoại ngữ, tôi buộc phải đánh đổi những môn học khác, đặc biệt là môn Toán. Nói như vậy, không phải là tôi không biết gì hay quên kiến thức, mà là tôi quá tập trung vào một phía mà quên mất rằng những mảng khác cũng quan trọng không kém. Việc học của tôi rơi vào đúng 2 trạng thái: một là học kém - 3 môn Văn, Sinh, Sử; hai là học tạm. Tôi nhớ khoảnh khắc mà mỗi lần học trong lớp là trạng thái căng thẳng khi nhận thông tin về điểm số, những lần kiểm tra bài cũ hay cảm giác kỳ vọng học tập bị sụp đổ, mỗi lúc đó, tôi thực sự thấy sợ và ô nhục, vì hấu hết mọi người học cũng chẳng đến nỗi nào, mình thì ngày ngày cố cày hết cả sách giáo khoa cũng chẳng hiểu và chẳng nhớ được gì. Bố mẹ cũng nhiều lần nhắc nhở, thậm chí nhiều khi ăn cơm cũng không ngon miệng khi tôi nói về chuyện học tập.…
 
-Để nói cái khoảnh khắc khiến tôi thấy mệt mỏi nhất, chính là việc học môn Toán của mình. Sự khác biệt về cách học, từ việc tự học, học trên lớp và học thêm, đã tạo thành một áp lực tâm lý khủng khiếp. Khoảnh khắc ấy chính là việc tôi đối diện với việc giải những phương trình phức tạp nhưng lại rơi vào trạng thái không hiểu nguyên tắc. một là chẳng biết giải, mà có giải thì chuyển vế rất chậm và sợ sai. Nhìn mấy chế kia làm bài nhanh thoăn thoắt, giải chốc cái là xong vài ba bài, nhìn mình cứ buồn rầu làm sao. Rồi khi đi học thêm, tôi có thể tự tin khi học thuộc lòng mọi mệnh đề, nhưng động đến việc phải giải hay chứng minh, tôi lại rơi vào trạng thái không biết phải làm gì..…
+Để nói cái khoảnh khắc khiến tôi thấy mệt mỏi nhất, chính là việc học môn Toán của mình. Sự khác biệt về cách học, từ việc tự học, học trên lớp và học thêm, đã tạo thành một áp lực tâm lý khủng khiếp. Khoảnh khắc ấy chính là việc tôi đối diện với việc giải những phương trình phức tạp nhưng lại rơi vào trạng thái không hiểu nguyên tắc: **một là chẳng biết giải, mà có giải thì chuyển vế rất chậm và sợ sai**. Nhìn mấy chế kia làm bài nhanh thoăn thoắt, giải chốc cái là xong vài ba bài, nhìn mình cứ buồn rầu làm sao. Rồi khi đi học thêm, tôi có thể tự tin khi học thuộc lòng mọi mệnh đề, nhưng động đến việc phải giải hay chứng minh, tôi lại rơi vào trạng thái không biết phải làm gì..…
 
 Sang đến lớp 7, tôi may ra mới vớt vát chút thể diện. Việc tôi học kém các môn như Sinh hay Sử, phải vất vả lắm mới gỡ gạc được bằng việc phải cố nhớ từng chút một và tự đi tìm hiểu những thứ khác. Thật ra, với môn Sử, tham khảo từ lời cô giáo dặn, đó là viết Sử thì không chỉ là thuật lại trận đánh, mà là những đánh giá của mình trước trận chiến đó, còn tôi chỉ nghe từ thằng bạn: “m cứ viết dài ra”. Điều này yêu cầu một thực tế là, tôi phải hiểu một vấn đề nào đó để viết thay vì chỉ viết dài hơn. Cách xử lý đầu tiên của tôi khi đó là cố mà nhớ kiến thức, dù theo cách nào đó, còn việc hiểu hay không thì tôi chưa bàn đến. Thực tế là, thời gian học không đứng về phía tôi là bao, và để học lại một khối lượng kiến thức lớn như vậy không phải cứ nói hiểu là hiểu.…
 
@@ -618,7 +641,7 @@ enough intro, get started.
 
 ---
 
-Câu chuyện của “me before depression” không xuất phát bởi một tấm hình như phim ảnh, game hay là nhạc, hay là những câu chuyện quá vĩ đại, mà lại là một cô gái, đã vậy lại còn là cô gái mà tôi không bao giờ có được. Lạ nhỉ? Trên thực tế, đây chính là tấm hình may mắn mà tôi kịp đăng lên Facebook trước khi tôi làm lỡ sạch toàn bộ dữ liệu ảnh từ trước đó, xảy ra cũng 10 năm rồi. Chính trải nghiệm buồn của việc không thể giữ lại những ký ức đó là một phần rất lớn đưa tôi tới nhiếp ảnh và coi trọng những khoảnh khắc trong cuộc sống hiện tại khi đi qua những biến cố tâm lý trong chừng ấy năm. Nhưng bỏ qua câu chuyện của tiếc nuối, thế thì tại sao tôi lại đặt một tấm hình của một cô gái như là đại diện cho một thời kì mà tôi từng rất hạnh phúc và cách tiếp cận trong nhiếp ảnh ở hiện tại có liên quan gì chăng???
+Câu chuyện của “me before depression” không xuất phát bởi một tấm hình như phim ảnh, game hay là nhạc, hay là những câu chuyện quá vĩ đại, mà lại là một cô gái, đã vậy lại còn là cô gái mà tôi không bao giờ có được. Lạ nhỉ? Trên thực tế, đây chính là tấm hình may mắn mà tôi kịp đăng lên Facebook trước khi tôi lỡ xóa sạch toàn bộ dữ liệu ảnh từ trước đó, xảy ra cũng 10 năm rồi. Chính trải nghiệm buồn của việc không thể giữ lại những ký ức đó là một phần rất lớn đưa tôi tới nhiếp ảnh và coi trọng những khoảnh khắc trong cuộc sống hiện tại khi đi qua những biến cố tâm lý trong chừng ấy năm. Nhưng bỏ qua câu chuyện của tiếc nuối, thế thì tại sao tôi lại đặt một tấm hình của một cô gái như là đại diện cho một thời kì mà tôi từng rất hạnh phúc và cách tiếp cận trong nhiếp ảnh ở hiện tại có liên quan gì chăng???
 
 Ý tưởng đầu tiên của một tấm hình là nó phải gợi nhớ tới một ký ức nào đó, hoặc một điều gì đó mà miêu tả chân thật nhất những gì đã thực sự diễn ra. Không ai phù hợp với tư duy ấy hơn crush của mình, tôi nói thật. Tôi không biết là câu chuyện tình cảm ở hiện tại có ra sao, hay là việc người khác có góc nhìn tích cực hay tiêu cực về câu chuyện ấy, thì cái hoàn cảnh của nó, và nội dung của bức hình đó là cả một thời kì mà tôi đã sống như là chính mình cũng như là điểm neo để tôi tìm lại bản thân. So với những tấm hình khác, cái phong cách khi ấy của tôi mang một dấu ấn của một người luôn thử nghiệm và tìm kiếm niềm vui trong cuộc sống, kể cả khi cuộc sống ấy vô cùng ngắn và bấp bênh. Tôi chụp gần như không chỉnh màu phim, nhưng bức ảnh ở một vị trí khá hoàn hảo. Tôi không chụp chính diện mà thay vào đó, tôi chỉ chụp được sau lưng và một phía của khuôn mặt (đã vậy sau khi lên Facebook thì nén đến mờ hết cả nét…) nên bức hình khá đặc biệt khi nó đến bằng một cách bất ngờ và vô tư nhất, thay vì một sự sắp đặt có chủ ý. Chính vì việc nó hoàn hảo, từ hoàn cảnh khi ấy, sự sắp đặt bất ngờ và có chút hoàn hảo, khiến tôi không cần suy nghĩ mà chọn ngay bức hình ấy làm màn hình khóa điện thoại và máy tính của mình như là một lời nhắc rằng bản thân có một nguồn gốc rõ ràng.
 
@@ -723,6 +746,17 @@ est. 2016
 # the downfall…
 
 ![gris](chap1/gris_intro_crying.jpg)
+
+> i had to lose you  
+> to find myself  
+> you can't know heaven  
+> until you know hell  
+> i'll always love you  
+> even if you're gone  
+> i'm letting go  
+> but always holding on
+>
+> Lauv - "First Heartbreak"
 
 
 đó có lẽ là buổi bế giảng cuối cùng khi tôi còn thấy crush, bạn bè và thầy cô….
@@ -1190,8 +1224,14 @@ Nếu không có họ, tôi không chắc mình đã có thể đi qua được 
 
 ---
 
-> i’ve got you brother…
-> 
+> if i was dying on my knees  
+> you would be the one to rescue me  
+> and if you were drowned at sea  
+> i'd give you my lungs so you could breathe  
+> i’ve got you brother…  
+> i've got you brother...  
+>
+> Kodaline - "Brother" - "Politics of Living"
 
 Đối với tôi, tình anh em và tình bạn luôn là những điều đáng được trân trọng. Con người có thể rất giỏi giang, độc lập và mạnh mẽ, nhưng không ai thật sự sống mà không cần đến một mối quan hệ xung quanh mình. Tôi từng nghĩ mình không cần bạn bè, không phải vì tôi căm ghét mọi người, mà vì đã quá quen với việc dù có cố gắng đến đâu cũng chẳng ai muốn bước tới gần.
 

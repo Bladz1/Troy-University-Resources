@@ -45,7 +45,7 @@ Gần đây, các công trình của thầy mở rộng sang trí tuệ nhân t�
 
 ### Chung
 
-- Một ngày thứ Hai hiu quạnh của tháng 12, trong một tiết học thuộc những buổi học cuối cùng của chương trình cử nhân Computer Science tại Troy, Dr. Văn, nhân dịp quảng cáo về sự kiện Company Tour của FPT Software (kèm định hướng nghề nghiệp cho sinh viên trong thời kỳ AI Agents), cũng nêu lên quan điểm của mình.
+- Một ngày thứ Hai hiu quạnh của tháng 12, trong một tiết học thuộc những buổi học cuối cùng của chương trình cử nhân Computer Science tại Troy BK, Dr. Văn, nhân dịp quảng cáo về sự kiện Company Tour của FPT Software (kèm định hướng nghề nghiệp cho sinh viên trong thời kỳ AI Agents), cũng nêu lên quan điểm của mình.
     - Ông cho rằng trong thời kỳ chuyển giao như hiện tại, chúng ta vẫn có thể làm được một số công việc linh tinh. Nhưng đến khi những công việc ấy dần cạn đi, khi các doanh nghiệp đã vận hành trơn tru các agentic workflows, thì có lẽ chúng ta sẽ không còn được cần đến nữa.
     - Ông cũng nhấn mạnh rằng System Design là một kỹ năng quan trọng để thích nghi với hoàn cảnh mới nếu muốn tiếp tục theo nghề. Hiện tại, chúng ta nên đầu tư vào các công cụ AI và học cách sử dụng chúng.
 

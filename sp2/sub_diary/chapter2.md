@@ -86,6 +86,7 @@ Có thể cách làm ấy không mềm mỏng, nhưng vào thời điểm đó, 
 <details>
     <summary><strong>bonus: the mountain</strong></summary>
 
+![the mountain](./chap2/the_mountain.jpg)
 
 > “i took a trip to the mountains  
 > i took a trip to the sea  
@@ -148,7 +149,9 @@ Và cuối cùng, ngày đó cũng tới...
 
 ---
 
-À đấy, lại còn bài hát này nữa, tôi gửi cho những hồi ức tệ mà ngày nào tôi cũng nghe khi đỗ đại học, phải phẫn uất thế nào mà tôi nghe bài hát này liên tục, tôi xin chép nguyên văn toàn bộ lời bài hát :) :
+À đấy, lại còn bài hát này nữa, tôi gửi cho những hồi ức tệ mà ngày nào tôi cũng nghe khi đỗ đại học, phải phẫn uất thế nào mà tôi nghe bài hát này liên tục, tôi xin chép nguyên văn toàn bộ lời bài hát :))))))) 
+
+![happier than ever](./chap2/happier_than_ever.jpg)
 
 > “when i’m away from you  
 >i’m happier than ever  

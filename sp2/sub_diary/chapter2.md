@@ -83,6 +83,160 @@ Có thể cách làm ấy không mềm mỏng, nhưng vào thời điểm đó, 
 
 </details>
 
+<details>
+    <summary><strong>bonus: the mountain</strong></summary>
+
+
+> “i took a trip to the mountains  
+> i took a trip to the sea  
+> i took a sip from the fountain  
+> i took a pill to be free   
+>
+> and you can say it was drugs  
+> you can say it was god  
+> you can say it was aliens  
+> you can say i’ve lost the plot  
+> you can say i’m a dreamer  
+> you can say i’m too far gone  
+> but i saw something out there  
+> so call it what you want”  
+>
+> Shawn Mendes – “The Mountain” – “Shawn”
+
+Tính tại thời điểm mà tôi quyết định viết thêm một phần bonus cho chương 2 của phụ lục: “the empty space” - “khoảng trống của tâm hồn” thì chỉ còn gần 3 tuần nữa là hết năm 2026 và sang năm 2027, cũng như là phụ lục gần như hoàn thành 100% rồi, chỉ là đang ở giai đoạn tra soát mấy lỗi lặt vặt như lặp từ, lỗi chính tả hay vấn đề mạch lạc. Cũng đã tầm 1 tháng tính từ lúc tôi viết xong những phần cơ bản đủ cho release, nhưng trên thực tế thì có rất nhiều phần mà tôi phải bỏ lại và muốn giải thích nhiều hơn kể cả khi những gì tôi đã viết là đủ để mọi người hiểu được. Những phần tôi viết thêm đó là “bonus”, tức là những phần tôi thêm vào để lấp một phần nội dung mà tôi thấy cần phải có sự kết nối và liền mạch. Và đây là phần bonus cuối cùng tôi viết cho chương 2, lấy tên theo bài hát của Shawn - “The Mountain”….
+
+Về bối cảnh của bài hát thì như Shawn có chia sẻ trong buổi nghe thử album (The Clubhouse Sessions) mà tôi sẽ lược dịch:
+
+>“Sau khi tôi hủy tour, thì tôi trong một cái trạng thái tôi không biết là mình sẽ đi về đâu, mình là ai và mình muốn cái gì. Tôi mua nhà và chuyển đến LA (Los Angeles). Tôi đã gặp được rất nhiều người tuyệt vời ở đó và có một khoảng thời gian dài mà tôi gần như lặn đi trước công chúng, ví dụ như là mọc râu khắp trên mặt. Ngoài ra tôi cũng đọc hàng tá bài báo kỳ lạ, kiểu như mình thuộc một giáo phái nào đó, ôi vãi lìn thật. Tôi nghĩ là…., có biết các bạn thử “nấm” bao giờ chưa, nhưng mà với tôi, thì tôi cũng chỉ đang cố gắng khám phá nhiều hơn, đủ thể loại... Tôi cảm nhận nhiều tình yêu hơn so với trước đây khi mà mọi người dần cởi mở hơn. Tôi viết bài hát này nói về câu chuyện khi mình đang cố gắng tìm kiếm một câu trả lời cho những câu hỏi ấy, và bây giờ, tôi vui vẻ hơn so với trước kia nhiều….”
+
+Chia sẻ khá dài, câu chuyện Shawn nhắc đến chính là giai đoạn anh hủy chuyến lưu diễn sau những vấn đề tâm lý và không biết những gì sẽ xảy ra sau đó. Trong 2 năm, anh lặn đi trước truyền thông và chỉ xuất hiện lác đác ở một vài sự kiện một cách mờ nhạt, thậm chí là dưới ống kính của mấy tên săn tin, mặt anh trông tàn tạ khủng khiếp, râu mọc khắp mặt, làn da cũng không còn bóng mà dần kém sắc đi. Kèm theo đó là hàng loạt tin đồn như là anh tham gia vào giáo phái nào đó, chơi thuốc hay mấy chuyện tình ái vớ vẩn khi người ta thấy anh đi cùng với phụ nữ nào đó. Thật sự, chính những điều ấy khiến tôi thấy đồng cảm vì cái việc người ta nhớ đến mình lại không phải nhờ những gì mình cố gắng mà lại do những tin đồn thất thiệt ấy. Nhưng cái hay mà tôi muốn nói đến, cũng như là ý định tôi muốn nói, chính là phản ứng của Shawn khi đó, là mặc kệ người ta nói gì về mình, vì chỉ có mình mới biết và trải nghiệm những điều đó…
+
+Tôi cũng có một câu chuyện tương tự, cũng có thể gọi là một bước ngoặt lớn giống như bài hát này, chỉ có điều là nếu đáng ra hoàn cảnh khi đó không vội vã thì có lẽ, tôi đã không phải đợi tới hết năm nay để thật sự thấy chữa lành. Đó chính là khoảng thời gian nửa cuối 2021, sau khi thi xong cho đến hết kì đầu tiên ở đại học. Đúng là dù khoảng thời gian đó chỉ diễn ra trong nửa năm, từ tháng 7/2021 cho đến tầm tháng 1/2022, nhưng ít nhất là tôi thấy mình được nghỉ ngơi và thả lỏng sau một thời kì rất dài phải sống trong trạng thái phòng thủ. Ngay cả ở hiện tại, tôi cũng không còn quá sung sức khi thời gian đi làm chiếm trọn cả ngày của mình, tôi cũng không ép mình phải nhảy vào những dự án cá nhân khi đầu óc của mình còn chưa thể đi qua hết năm cũ, nhưng mục tiêu tôi muốn là cho mình đi qua hết, chuẩn bị và tận hưởng khoảng thời gian cuối năm này mà không thấy áp lực như những năm qua, nhất là khi mình đã phần nào rõ ràng hơn so với mình của những năm về trước, nhìn thấy một kết cục tồi tệ nhưng vẫn chọn đối mặt với nó…
+
+enough intro, get started…
+
+---
+
+Okay, hãy tua ngược vào thời điểm sau khi thi xong, ngày 9/7 năm ấy. Tôi cũng chính thức thi xong môn cuối cùng, theo tôi nhớ là môn Toán thì phải, vào buổi chiều. Cảm giác lần cuối nhìn thấy crush giống như đang đứng ở hai phía của một biên giới: một bên là tương lai vô định, bí ẩn nhưng tự do; một bên là quá khứ dần nuốt chửng tia hy vọng cuối cùng. Tôi mang một tâm trạng khó tả. Một mặt là sự giải thoát khi lần đầu vươn hai tay lên bầu trời đầy nắng. Mặt khác là sự tiếc nuối khi không thể nói lời tạm biệt với người mình thương. Cảm xúc bâng khuâng ấy đặt một dấu chấm hết cho chuỗi ngày cũ: sau hôm nay, tôi sẽ không còn phải vác bản mặt chán nản tới trường nữa, và cũng sẽ không có kẻ nào lấy chuyện đời tư của tôi ra làm trò đùa nữa, vì từ giờ tôi hứa sẽ không xuất hiện thêm một lần nào. Tôi mang tâm trạng ấy về nhà, không nói gì với gia đình, cũng không ăn mừng hay khóc lóc. Tôi chỉ thấy nhẹ nhõm vì cuối cùng mình đã có thể hít thở và nhìn bầu trời mà không rơi một giọt nước mắt nào. Tôi gọi đó là bình yên, dù nó đi kèm với sự cô đơn và ngắn ngủi…
+
+Việc đầu tiên tôi làm ngay khi đặt chân về nhà không phải là xem giải đề, phân tích phổ điểm hay ngồi vào bàn học, mà là… dọn ngay kệ sách. Đáng ra tôi sẽ để việc đó sang ngày hôm sau, nhưng thực sự, thi xong, nhìn đống đề thi và sách vở quái quỷ đã tước đoạt thời gian của mình, tôi thấy cực kỳ ngứa mắt. Tôi phải dọn chúng và bán giấy vụn càng sớm càng tốt. Tâm trạng của tôi khi ấy vừa được giải phóng nhưng cũng đầy phẫn uất. Tôi không chần chừ một giây nào vì không thể chịu nổi những ký ức ùa về mỗi khi nhìn thấy chúng. Đáng ra tôi có thể khóc, nhưng thay vào đó, tôi quyết liệt dọn tới cùng, trả lại mặt bàn học sạch bóng. Đó là việc đầu tiên tôi thấy mình cần làm—cũng giống như ở hiện tại, tôi cần cho mình thời gian nhìn lại mọi chuyện, dọn sạch tàn dư và chuẩn bị cho một cuộc chiến dài hơi để chống lại những ảnh hưởng tiêu cực từ quá khứ. Nghĩ lại, thật khó để hình dung về một cuộc sống không có điểm số, nhất là khi mình còn đang ở trạng thái lưng chừng. Mới thi xong, chưa biết điểm, tâm lý vẫn phải hết sức đề phòng, không dám chủ quan lơ là. Dẫu vậy, ít nhất thì sự cởi trói về mặt tinh thần cũng là một phước lành cho trái tim mang đầy vết xước. Dù kết quả có ra sao, tôi đã không còn hối hận khi nghĩ về nó…
+
+Ngày hôm sau, tôi dậy muộn hơn thường ngày, cũng phải 7 rưỡi. Xin nói thêm là trong suốt 3 năm học căng như dây đàn, tôi không có thời gian nghỉ ngơi đúng nghĩa, toàn học tới 2 giờ sáng rồi phải dậy lúc 6 giờ kém. Vì thế, những ngày hậu thi cử giống như một sự giải thoát thực sự — giống như ở hiện tại, chỉ có 2 ngày cuối tuần tôi mới có thời gian dành cho bản thân sau 5 ngày guồng quay công việc. Việc không phải dậy sớm giúp đầu óc tôi tỉnh táo, sức khỏe thể chất và tinh thần cải thiện rõ rệt khi không còn phải luống cuống chuẩn bị hàng đống đồ đạc chỉ để tới lớp. Vì đã thoát khỏi guồng quay ôn thi nhưng vẫn chưa thể hoàn toàn an tâm khi điểm số còn là ẩn số, những ngày đầu tiên sau kỳ thi, tôi không biết phải làm gì và học gì tiếp theo. Một ngày lướt mạng xã hội, ngoài việc chẳng nhận được thông báo nào, tôi chỉ lướt trúng mấy bài viết về phổ điểm, những vẻ mặt tiếc nuối khi kết quả không như kỳ vọng, hay lời bàn luận của mấy chuyên gia giáo dục về tính phân hóa của những đề thi vốn chẳng phục vụ gì cho nhu cầu học tập thực tế ở đại học. Đến lúc đó, tôi nhận ra cái guồng quay mà trước giờ mình vẫn vận hành nay đã dừng hẳn, dù tôi chưa thể thoát ra khỏi quán tính tâm lý của nó ngay lập tức. Thứ tôi cần lúc này là tìm những thói quen mới, những ý tưởng mới trong giai đoạn lưng chừng này—một khoảng thời gian ngắn ngủi nhưng cần thiết để bắt đầu một hành trình bí ẩn khác...
+
+---
+
+Và thật sự đã có những thứ bắt đầu, từ một vài sự chán nản và mờ nhạt…
+
+Trước kia, tôi vẫn luôn vào Facebook. Thật ra tôi đã khá chán cảm giác phải liên tục lên mạng xã hội rồi chẳng thấy gì vui, phải cố tạo ra một sự hiện diện nào đó nhưng rốt cuộc lại thấy mình mờ nhạt, mải miết tìm kiếm thông báo để rồi nhận ra mình đang lãng phí thời gian. Nếu như ở hiện tại, may mắn là tôi có thể đăng nhiều tấm hình tự chụp và không còn áp lực phải duy trì sự xuất hiện trên mạng, thì ở thời điểm THPT, mạng xã hội là nơi khiến tôi chỉ muốn thoát ra. Thế nên khi thi xong, trong khoảng thời gian đầu, tôi vẫn lướt mạng xã hội nhưng không còn cảm thấy choáng ngợp hay phải chạy theo thông tin nữa. Một ngày bình thường, tôi học cách bỏ qua những thông báo không cần thiết—cũng giống như hiện tại, tôi có thể đăng vài tấm hình, viết đôi lời tâm sự mà không bận tâm người khác phản ứng ra sao, vì tôi biết họ không thực sự quá quan tâm đến lời tôi nói. Khi nhận ra sự tĩnh lặng ấy, khi không còn thông báo nào làm phiền, tôi dần rút khỏi mạng xã hội. Tôi xóa đi những thứ thừa thãi, từ bài viết cho đến hình ảnh, chỉ giữ lại vài bức ảnh chụp cùng anh em, crush và những kỷ niệm quan trọng. Tôi nhận ra cuộc sống ngoài kia—tách biệt khỏi những điều tôi từng bị thêu dệt—là thứ tôi hoàn toàn có thể tận hưởng trong khoảng thời gian vô định này. Đây là lúc tôi cần chăm sóc tinh thần cho bản thân, thay vì để mình tiếp tục bị cuốn đi trong một không gian mà sự giao tiếp vốn đã trở nên quá khó khăn…
+
+Ngồi lâu vào bàn học hay lướt mạng xã hội đều không giúp mọi thứ tiến triển tốt hơn. Vì vậy, thay vì cố ép mình vào những guồng quay cũ, tôi dành sự ưu tiên cho những thói quen mà mình thực sự muốn duy trì đến tận bây giờ: tập thể dục, dậy đúng giờ và tự nấu ăn mà không phải chịu bất kỳ áp lực nào. Giữa năm 2021, dịch bệnh phần nào được đẩy lùi nhưng việc đi lại vẫn còn thắt chặt, nên tôi chỉ có thể quanh quẩn trong khu xóm. Ngoài đầu xóm khi ấy mới dàn phẳng mảnh ruộng cũ để xây một khu dân cư mới—cũng chính là nơi ở của tôi sau này. Con đường khá rộng rãi nên sáng hoặc chiều, tôi thường ra khỏi nhà và đi bộ một hồi lâu. Việc vận động giúp tôi cải thiện sức khỏe rất nhiều; tôi có không gian để tận hưởng sự yên bình khi tạm trút bỏ áp lực thi cử và nhìn cuộc sống trôi chậm lại. Tôi đi bộ và tập chạy nhiều đến mức tưởng như mình của năm lớp 8 vừa trở về. Ở nhà thì tôi tự nấu nướng, cứ 10 giờ sáng là tôi rời khỏi bàn máy tính và chạy xuống bếp chuẩn bị bữa trưa. Việc nấu ăn chiếm khá nhiều quỹ thời gian của tôi khi ấy. Tôi biết việc ăn một mình có thể hơi tách biệt với gia đình, nhưng nó giúp tôi tự chủ về giờ giấc và cho mình cơ hội làm những điều theo ý thích. Ngay cả lúc ăn, tôi cũng không cần đụng tới mạng xã hội; chỉ cần xem Doraemon, vài video về máy tính hay mở một chút nhạc là đã đủ trọn vẹn cho một bữa trưa. Tôi như đang sống ở một thế giới khác—dù chưa thể gạt bỏ hoàn toàn nỗi lo điểm số, nhưng tôi đã bắt đầu hình dung được sự thoải mái đến theo cách nhẹ nhàng như thế…
+
+Còn về chuyện học, tôi vẫn âm thầm tìm tài liệu, đọc sách và trau dồi những kiến thức mới vốn phải gác lại suốt thời gian ôn thi. Thói quen này vẫn theo tôi đến tận bây giờ, mỗi khi tranh thủ được chút ít thời gian đọc sách lúc không ở nhà. Mùa hè năm ấy, tôi tìm được rất nhiều tài liệu hay về ngôn ngữ lập trình, công nghệ, cùng những trang slide từ các buổi trình diễn kỹ thuật. Tôi hiểu rất rõ rằng, dù ở năm 2021 hay thực tại bây giờ, mình đều phải bắt đầu từ con số 0 vì trước đó đã dồn quá nhiều tâm sức cho những thứ bản thân không mong muốn. Bởi vậy, tôi chọn cách tiếp cận mọi thứ thật nhẹ nhàng theo hướng “incremental”—tức là tập trung vào sự tích lũy và phát triển thực chất từng chút một, thay vì chạy đua theo số lượng hay sự hoàn hảo độc hại từng làm tâm lý mình vụn vỡ. Ngay cả khi ngồi viết, tôi cũng rời xa mạng xã hội để giữ sự tập trung tuyệt đối, thậm chí từng khóa tài khoản suốt gần một tháng mà chẳng hề thấy bứt rứt. Đôi lúc, tôi chấp nhận sự cô đơn một cách thanh thản, đổi lại là niềm vui vô tận khi được hít thở trong không gian riêng và tự do tìm kiếm những tri thức mình thực sự cần. Cũng nhờ những tài liệu vỡ lòng đó, cộng thêm chút kiên nhẫn mày mò các dự án và đọc từng dòng code, tôi đã đi qua những năm đại học mà không trượt bất kỳ môn chuyên ngành nào, dẫu điểm số không quá cao như kỳ vọng. Tôi yêu cái tinh thần tự học trong tĩnh lặng ấy, bởi nó dạy tôi rằng cuộc sống của mình chưa bao giờ mất đi chỉ vì không đạt được một điều gì đó.
+Suốt hai tháng trời như thế, ngay cả vào sinh nhật crush trong tháng 7, tôi cũng không làm gì ồn ào mà chỉ âm thầm giữ niềm vui bên nỗi nhớ dịu dàng ấy, rồi dồn tâm trí cho những dự định đang chờ phía trước…
+
+---
+
+Nhưng điều thực sự thay đổi, đến vào gần cuối tháng 8 và diễn ra về sau, khi mà điểm dần hé lộ và tôi cũng dần đưa một chân khỏi nhà tù đã phá hủy cuộc sống của chính tôi…
+
+Khoảng thời gian tầm 2 tuần trước khi báo điểm, có lẽ là nhộn nhịp nhất, vì cái điểm số ấy sẽ quyết định cuộc sống của ai đó phải dừng lại hay đi tiếp. Tôi cũng không ngoại lệ, chỉ là cách tôi phản ứng lại khác với những gì mọi người nghĩ. Trên thực tế là tôi có kế hoạch và chiến lược khá cẩn thận nên tôi bình tĩnh hơn. Tôi không hoảng hốt cuốn theo những bài viết về phổ điểm hay ai điểm cao nhất hay là điểm chuẩn các trường, vì thực ra trong lòng tôi biết rõ những gì mình sẽ phải đối mặt. Bên ngoài sự nhộn nhịp ấy, tôi cũng phải làm một vài việc, trong đó là học bằng lái hay là chuẩn bị cho ngành học và tiếp diễn cuộc sống bình lặng ấy. Đọc những tin nhắn hỏi chuyện điểm số, tôi không cố nói về chuyện tôi làm đúng bao nhiêu, mà tôi chỉ nói rằng: “tôi hoàn toàn ổn và không còn cảm thấy quá hối hận”. Trong đầu tôi đã nghĩ tới một đại kế hoạch diễn ra cho đến hết đại học, bao gồm việc ngắt kết nối và chính sách bảo mật thông tin nghiêm ngặt trong khoảng thời gian đầu tiên. Toàn bộ chiến lược đều được tiến hành trong bí mật, không một ai hay về nó và chỉ thực sự biết khi tôi đã hoàn thành xong. Cho đến lúc điểm được công bố, tôi vẫn phải giữ tình trạng liên hệ, nhưng cũng dần rút khỏi những cuộc trò chuyện và giữ im lặng…
+
+Rồi, cái thời khắc đó đã tới, điều mà có thể, một là mở cửa đến tương lai bí ẩn, hai là một thời kì u tối như cái thảm cảnh ngày tháng 6 ấy. Ông trời cứu tôi một mạng, điều này tôi nghiêm túc, không nói đùa. Điểm số của tôi khi đó không tệ, mà phần nhiều tôi hiểu là cách học của mình không giúp mình điểm cao hơn, đó là một điểm số rất cao với một kẻ ngoại đạo từ chối việc chạy đua điểm số. Cái cảm giác của tôi khi biết điểm là.... “giải thoát”, chả biết phải dùng từ nào để nói chuẩn xác hơn. Tôi không tỏ ra vui mừng, chỉ là tôi được thở chút không khí thôi. Cái thảm cảnh đó, ít nhất là đã được giải trừ một nửa, vì sau đó còn là chuyện sắp xếp nguyện vọng, hoàn thiện hồ sơ, chờ điểm và thông báo. Cái chuyện chọn trường còn căng thẳng hơn, nhất là với ngưỡng khá của tôi khi ấy.
+
+Trong khoảng thời gian ấy, tôi tham khảo khá nhiều trường và các chương trình học, dĩ nhiên IT1 hay Việt-Nhật hay là Grenoble đều không có khả năng lựa chọn. Nếu các bạn đọc phần introduction của repo thì sẽ biết là, năm 2021, HUST chính thức cho các chương trình CNTT quốc tế bay màu, và ở hiện tại đã không còn tuyển sinh ngành Quản trị kinh doanh của Troy, mỗi ngành Khoa học máy tính còn hoạt động - thậm chí là lay lắt vì không có sự hỗ trợ. Nếu để học một môi trường nào tử tế, ngoài Troy thì tôi cũng không còn lựa chọn nào khác, thậm chí nhiều người vẫn nói rằng Troy chỉ dành cho mấy đứa lười học, tôi không cần phải phản bác chuyện ấy, vì nhìn điểm đầu vào thì nhận định ấy chả sai - chỉ là cần phải rút lại từ kì III trở đi. Tôi chọn Troy, một phần là vì điểm số dễ thở, và còn một điều khác: “tôi cần một nơi để làm lại từ đầu”. Rất khó để thuyết phục gia đình tôi vì học phí rất cao, nhiều thủ tục và tương lai khó đoán định, chỉ là khi nhìn lại thì tôi không hối hận, nếu không muốn nói là biết ơn sâu sắc…
+
+Và cuối cùng, ngày đó cũng tới...
+
+---
+
+À đấy, lại còn bài hát này nữa, tôi gửi cho những hồi ức tệ mà ngày nào tôi cũng nghe khi đỗ đại học, phải phẫn uất thế nào mà tôi nghe bài hát này liên tục, tôi xin chép nguyên văn toàn bộ lời bài hát :) :
+
+> “when i’m away from you  
+>i’m happier than ever  
+>wish i could explain it better  
+>i wish that wasn’t true, hmmm...  
+>
+>give me a day or two  
+>to think of something clever  
+>to write myself a letter  
+>to tell me what to do, hmmm…  
+>
+>do you read my interviews  
+>or do you skip my avenue  
+>when you said you were passin’ through  
+>was i even on your way?  
+>
+>i knew when i asked you to  
+>be cool about what i was tellin’ you  
+>you’d do the opposite of what you said you’d do  
+>and i’d end up more afraid  
+>
+>don’t say it isn’t fair  
+>you clearly weren’t aware that you made me miserable, ooh  
+>so if you really wanna know  
+>
+>when i’m away from you  
+>i’m happier than ever  
+>wish i could explain it better  
+>i wish that wasn’t true, hmmm…  
+>
+>you call me again  
+>drunk in your benz  
+>drivin’ home under the influence  
+>you scared me to death  
+>but I’m wasting my breath  
+>because you only listen to your fucking friends  
+>i don’t relate to you  
+>i don’t relate to you, no  
+>because i’d never treat me this shitty  
+>you made me hate this city  
+>
+>and i don’t talk shit about you on the internet  
+>never told anyone anything bad  
+>because that shit’s embarrassing, you were my everything  
+>and all that you did was make me fucking sad  
+>so don’t waste the time i don’t have  
+>and don’t try to make me feel bad  
+>
+>i could talk about every time that you showed up on time  
+>but i’d have an empty line, because you never did  
+>never paid any mind to my mother and friends  
+>so i shut them all out for you, because i was a kid  
+>
+>you ruined everything good  
+>always said you were misunderstood  
+>made all my moments your own  
+>**just fucking leave me alone.…**”  
+>
+> Billie Eilish - “Happier Than Ever” - “Happier Than Ever” (2021)
+
+Trên thực tế, ngay từ lúc báo điểm, tôi đã thoát nhóm Zalo sau đó vài phút, ngay khi báo điểm. Tôi không đưa ra một tuyên bố ồn ào rằng điểm số tôi bao nhiêu, tôi chỉ im lặng rút đi, không một lời hối tiếc hay tạm biệt hay hòa giải nào, tôi chỉ làm việc đó trong im lặng. Tôi phải nói thẳng, với những gì tôi từng trải qua cùng sự phẫn uất ấy, việc im lặng rời đi là quá nhẹ nhàng để khiến mọi chuyện không leo thang. Tôi trải qua tự ti trong một khoảng thời gian rất dài vì họ và họ muốn tôi phải giữ cái trạng thái tự ti ấy suốt nhiều năm??? Tôi không thể chấp nhận điều đó, và đó là cách nhẹ nhàng nhất mà tôi đưa ra sau hàng tá chuyện mà họ từng nhúng tay vào. Bố mẹ tôi cũng rất sốc, nhưng trên phương diện cá nhân, tôi nói như này: “con không còn là học sinh lớp đó nữa mẹ à, con chấp nhận rời đi và con không muốn phải mang theo cái thân phận đã chết đó nữa...”. Kế hoạch chính thức thành công khi đến lúc tôi đỗ, tôi cũng chính thức tuyên bố mình đã không còn là học sinh trường Y nữa, sau đó là việc tôi vô hiệu hóa mạng xã hội trong vòng 3 tháng cuối năm...
+
+Nhưng, kể cả tôi có phũ phàng tới đâu, tôi không hoàn toàn ghét cả trường học chỉ vì mức độ khủng khiếp của một thời kì mà người ta giành giật điểm số nhau, nếu không muốn nói là, trước khi tôi rời đi, tôi có gửi một bức thư cho hiệu trưởng với một vài quan điểm cải tổ mà sau đó, phần nào đã trở thành hiện thực. Tuy nhiên, cũng phải đến hiện tại, khi trải qua những biến cố và nhìn lại cả chặng dài ấy, tôi càng có lý do để bước tiếp, những điều đó tôi khắc ghi thật sâu trong tâm trí, nhất là khi trở thành lớp trưởng và phải đối mặt với chính tàn dư mà nó để lại.
+
+Tôi vẫn muốn nói là, rời đi là một chuyện, còn vượt qua được chính hồi ức buồn ấy, lại là một chuyện khác, thậm chí là khó khăn hơn rất nhiều, vì đó là chuyện tái hòa nhập với xã hội khi cái lòng tin cho nó đã hoàn toàn tan vỡ và biến dạng, nhưng dù sao, tôi cũng đã bảo vệ được mình và cũng là lần đầu tiên tôi hành động vì mình, không phải vì cái danh hão mà người khác ép tôi phải nhận...
+
+---
+
+Còn để nói về những gì xảy ra trong 3 tháng đầu, tôi sẽ chỉ nói về cá nhân và không đả động nhiều đến chuyện tập thể lớp - vốn đã được nhắc đến rất nhiều ở phần phụ lục đầu tiên. Việc đầu tiên tôi làm là vô hiệu hóa mạng xã hội trong một khoảng thời gian đủ lâu, dĩ nhiên là vẫn phải liên lạc với lớp đại học của mình. Tôi nghĩ điều khó khăn nhất sau một hồi ức tệ, đó là việc tìm lại hướng đi và tin tưởng người khác. Người ta khi đó ăn mừng về chuyện đỗ đại học, tôi chọn cách thoát ra khỏi ảo tưởng ấy và phải trả lời câu hỏi về chuyện đại học, rằng tôi nên hành xử như thế nào để thảm kịch đó không xảy ra lần nữa. Tôi không có nhiều người bạn để chia sẻ, và cũng chỉ có thể nhìn lại mọi chuyện một mình, thậm chí là cả bố mẹ, tôi cũng tạm thời giữ khoảng cách sau những biến cố mà tôi từng trải qua - vì tôi cần một khoảng lặng nhiều hơn là một ảo tưởng.…
+
+Một trong những việc đi kèm với vô hiệu hóa mạng xã hội, chính là chuyện bảo mật thông tin về điểm số và kết quả xét tuyển. Tôi biết cái giá của sự khoe khoang và việc để người khác dòm ngó cuộc sống của mình, nên tôi đưa ra một lựa chọn khá cực đoan với nhiều người, đó là tôi nghiêm cấm, kể cả bố mẹ mình tiết lộ quá nhiều thông tin không cần thiết về chuyện điểm chác. Còn nếu người ta hỏi tôi, thì tôi nhẹ nhàng trả lời là tôi đã trượt đại học. Bạn có thể nhìn cái chuyện tôi bảo mật thông tin đến cực đoan như vậy là thô lỗ, tôi không phủ nhận và càng rõ ràng hơn khi nhìn vào cái việc người ta lôi chuyện của tôi ra làm trò đùa trước đó. Cái tâm niệm của tôi khi đó là: “nếu người ta thật lòng quan tâm bạn, thứ người ta hỏi không nên là điểm số và thành tích của bạn”, nên thành ra, một là tôi chỉ chia sẻ cho anh em thân thiết, hoặc là không nói câu gì. Tôi rất ghét việc bị người khác soi mói chuyện đời tư - vốn là nguồn cơn cho trải nghiệm tồi tệ ở THPT, nên đó là biện pháp cần thiết để bảo vệ bản thân trước những hành vi thiếu lịch sự không có điểm dừng. Tôi cần thời gian 3 tháng như vậy để những tin tức ấy lắng xuống, để chuyện học hành của tôi không trở thành đề tài để bàn tán, và tôi biết ơn sự nghiêm khắc ấy của mình.…
+
+Tiếp theo, chính là những mối quan hệ xung quanh. Tôi sẽ không nói là mình đúng hay sai, vì mỗi một người một góc nhìn, nhưng tôi đã lựa chọn sự lãng quên như một liều thuốc chữa lành. Ngoài việc ngắt kết nối mạng xã hội, thì tôi chọn nói chuyện với anh em của mình nhiều hơn, như là một cách để giúp mình vượt qua những ngày tháng không biết phải đi đâu. Thay vì chỉ nói chuyện điểm số, tôi nói về những ngày bình thường, những ngày mà điểm số không còn là trung tâm của cuộc sống. Tôi chia sẻ nhiều về góc khuất đằng sau điểm số và mong mọi người không mắc phải nó. Ở lớp đại học, tôi cũng tạo được ấn tượng vừa đủ, và tôi thật lòng quan tâm đến mọi người trong lớp, bất kể khác biệt. Với tôi, họ dạy tôi về văn hóa, về Discord, về cách trò chuyện cởi mở, về những khó khăn và sự chân thành, nên tôi biết ơn và muốn góp một phần sức lực để làm một người đáng tin cậy. Cho đến giờ, nếu không có họ, có lẽ tôi đã không biết phải bắt đầu từ đâu và cái repo này có khi cũng chưa hình thành. Tôi cũng tin rằng, mình vẫn có thể làm bạn và vui vẻ ở một nơi nào đó, chỉ là nhiều khi tôi cần nhiều thời gian để giao tiếp và cho mình cơ hội để mở lòng…
+
+Nói về khía cạnh khác, đó là chuyện thể dục. Khoảng thời gian 3 tháng ấy, tôi tập thể dục hầu như mọi lúc. Lịch học ở trên đại học đủ thoáng, tôi không đi học thêm, nên là mỗi khi xong một tiết học, ngoài việc nhà, tôi cũng tập chạy bộ quanh khu với một tâm trạng tự do. Dĩ nhiên, thời kì đó dịch bệnh được nới lỏng nên chỉ có thể quanh khu của mình, và tôi chạy như thể đây là niềm vui tột đỉnh ấy, nó thật sự chữa lành và giải tỏa tâm lý sau khoảng thời gian 3 tiếng ngồi lì trước bàn học. Tầm mùa đông khi đó, tôi cũng tập tắm nước lạnh, tập kiểm soát bản thân, không xem porn mà tập trung vào những gì phải làm khi không có mạng xã hội. Tôi nghĩ là, việc ngắt kết nối mình khỏi những tin tức tiêu cực và mặc cảm giúp tôi lấy lại tinh thần và hoàn thành đủ tốt kì học đầu tiên, dẫu khi đó còn nhiều khó khăn chưa thể giải quyết ổn thỏa…
+
+Cuối cùng là chuyện học hành, tư duy và quan điểm sống khi đó. Thời kì dịch bệnh, rất khó để nói rằng nó là niềm vui, nhưng tôi cảm nhận sự bình yên khi mọi thứ không nhất thiết phải đẩy lên quá nhanh. Tôi có thể học bất cứ cái gì, vì khi đó, ngoài Discord, những trang web để nghiên cứu, những cuốn vở, thì tôi cũng chẳng còn gì khác và tôi đã quen với trải nghiệm ấy rồi. Tôi chẳng biết thành công hay thất bại, nên tôi kiên nhẫn tìm hiểu, có thể tự tra tìm những gì tôi không biết và thoải mái chia sẻ những hiểu biết ấy cho những người trong lớp của mình. Ngoài ra, tôi cũng từng mở một vài lớp vào buổi tối để giúp mọi người giải quyết bài tập Toán trong kì đầu và hay tám chuyện tới đêm khuya, vì việc dạy học ấy khiến tôi rất thoải mái truyền đạt mà không cảm thấy căng thẳng. Tôi không muốn mình phải sống trong những hồi ức tồi tệ đó nữa, và tôi chỉ có thể tự mình định nghĩa lại cuộc sống ấy bằng những mối quan hệ tốt mà tôi có. Tôi không nhất thiết phải trở thành ai đó thành công, nhưng phải trở thành ai đó tin cậy, vì ngoài những người thực sự tin tưởng mình, tôi cũng chẳng còn lý do nào khác. Nên nói chung là, tôi vui vẻ và thấy rất nhẹ lòng vì đã quan tâm bản thân mình nhiều hơn sau chừng ấy năm…
+
+---
+
+Dẫu vậy, cũng phải nói rằng, thời kì đó có phần ngắn và tôi ước rằng, tôi sẽ không phải quá vội vã để tiếp tục cuộc đời của mình ở đại học, một trong số đó là tôi chưa chuẩn bị những gì sẽ tới, ví dụ như chuyện nơi ở, vấn đề giờ giấc, ăn uống và có thể là những khác biệt khi mình chính thức lên lớp. Chỉ là, khi nhìn lại, những bài học về việc yêu bản thân ở thời điểm ấy đã giúp tôi rất nhiều, thậm chí là nếu như mọi thứ chậm hơn một chút, có lẽ tôi còn vui vẻ hơn so với bây giờ. Tôi vẫn tin là ở đâu đó, mình vẫn có thể mỉm cười, kể cả cuộc sống khi ấy không thể trọn vẹn..…
+
+**Tôi tin mình có thể bắt đầu lại ở đâu đó....**
+
+**Có thể cuộc sống ấy bí ẩn và không thể đi đến một hạnh phúc viên mãn, nhưng nó đáng để đi tiếp, kể cả khi nó quá ngắn...**
+
+</details>
+
 
 # another world…
 

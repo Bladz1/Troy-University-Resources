@@ -1,0 +1,395 @@
+=== Part 01 ===
+
+[0:09] Byungkwan Jung: Hello all, today we begin our Chapter 10 Virtual Memory.
+[00:17] Byungkwan Jung: In previous chapter, we learned operating system and managing physical memory using the paging, segmentation, and the page table. We didn't look in details in the operating systems about the through the reading. I probably think that they are well they are having their characteristics about
+[00:37] Byungkwan Jung: Like I said, I won't have these questions regarding, I want to have these questions from the operating system portions of that chapter 9. So let's jump to the virtual memory, which is a very similar, well, yeah, so it's somewhat very close, but also the continuation from the chapter 9.
+[01:01] Byungkwan Jung: So we learned about using the paging, segmentation, and the page table. However, a question still remains. What happens when a program requires more memory than the computer physically has? The modern applications such as web browsers, a game, virtual machines, and AI software
+[01:20] Byungkwan Jung: often require gigabytes of memory. Without a special memory management technique, many of these applications could not run. So the solution here is the virtual memory. So virtual memory allows each process to believe it has access to a large continuous memory space.
+[01:42] Byungkwan Jung: even though only part of the program is actually loaded into the physical RAM. So this is one of the most important concepts in the modern operating systems because it improves memory utilizations, multitasking, and CPU utilizations, and overall system performance.
+[02:03] Byungkwan Jung: So, here are the sections of the virtual memories and the chapter objectives, which I leave out to you to read through. Now, let's go straight to the background section. So, traditionally, an entire program, they need to be loaded into the physical memory before it could.
+[02:23] Byungkwan Jung: begin executing. However, think about large applications like Microsoft Word or maybe some much more larger ones like games and more. When you first launch them, do you immediately use every feature of those applications? Probably no.
+[02:45] Byungkwan Jung: So many part of the program are rarely used because you only use like the, like for the word, let's say, what are the functionalities that you use the most? Well, we know that Control C, Control V is one of the things.
+[03:03] Byungkwan Jung: We also know that print is one other thing. Sometimes you just type in, and this is sometimes you want to create a new file and save it. So maybe you seldomly use graphs, or maybe you rarely draw a new.
+[03:22] Byungkwan Jung: new figures or something or pictures. So basically, there are a lot of features, but not all of them are used.
+[03:35] Byungkwan Jung: So if we load all of these kind of functionalities to memory immediately, large amount of RAM is wasted. So instead, virtual memory allows operating system to load only the portions of the program that are currently needed.
+[03:56] Byungkwan Jung: Virtual memory separates into the logical memory from the physical logical memory from the from physical memory. Logical memory, we learned that about the we learned that from the last chapter, right? Logical memory is a memory space that is a program believes it owns.
+[04:15] Byungkwan Jung: And physical memory is an actual RAM installed in the computer, because of the two are separated, several important disadvantages become but possible, which is first a program's logical address space can be much larger than the physical RAM; second is...
+[04:35] Byungkwan Jung: When multiple processes can safely share portions of the memory, and the 3rd is where the process creation becomes much more efficient because only necessary pages must be copied, and finally, more processes can execute simultaneously.
+[04:54] Byungkwan Jung: Because each process co-occupies a less physical memory.
+[05:02] Byungkwan Jung: So here we look at the idea of the virtual address space. Every process see large continuous address space starting address 0. So from the program's perspective, the memory appears to be 1 long continuous block. However,
+[05:21] Byungkwan Jung: Physical memory is actually divided into fixed-sized page frames. The operating system must continuously translate virtual address into physical addresses. This translation is performed by the Memory Management Unit, the MMU.
+[05:40] Byungkwan Jung: That we looked, we saw in the Chapter Nine.
+[05:46] Byungkwan Jung: So, this figure illustrates one of the greatest advantages of the virtual memory. Notice that the program's virtual address space is much larger than the available physical memory space.
+[06:02] Byungkwan Jung: So at first glance, this seems impossible. But how can a program use more memory than it actually exists? The answer is simple. Only pages currently needs are loaded into a main memory. The remaining pages are staying on the disk.
+[06:22] Byungkwan Jung: As a program executes, pages move between the disk and the memory automatically. The user is usually unaware of this process because operating systems performs all of these operations transparently.
+[06:39] Byungkwan Jung: This allows very large applications to execute even on systems with relatively small amount of physical RAM.
+[06:49] Byungkwan Jung: This here, we will get into the how we look into how the virtual address space is organized. Most operating systems place the stack near the highest logical addresses.
+[07:06] Byungkwan Jung: And the stack grows downward as functions are called.
+[07:12] Byungkwan Jung: The heap begins near the lower addresses and grows upward as dynamic memory is located.
+[07:21] Byungkwan Jung: Between the stack and the heap is the unused address space. This unused region provides room for future growth.
+[07:31] Byungkwan Jung: So, for example, if the program out gets additional memory, the heap will expand upward. And if more function calls are occurring, the stack expands downward. So the virtual memory allows these regions to grow without immediately consuming the physical RAM.
+[07:54] Byungkwan Jung: This figure demonstrates one of those most important applications of virtual memory, the shared libraries.
+[08:01] Byungkwan Jung: Suppose that we have like 10 users simultaneously open the same application. Without a virtual memory, the operating system might need 10 separate copies of the program code.
+[08:15] Byungkwan Jung: Instead, the operating system loads only one copy of the shared library into the physical memory. Each process maps that same code into its own virtual address space. Since executable code is typically read-only, multiple processes can safely share it.
+[08:35] Byungkwan Jung: And each process will still maintain its own stack, heap, global variables, and registers.
+[08:44] Byungkwan Jung: Now, we arrive at one of the most important topics in this chapter, the demand paging. Demand paging means that the page is loaded into the memory only when it is actually needed. Instead of loading an entire program when it starts, the operating systems load.
+[09:02] Byungkwan Jung: Only the pages referenced by the program, this provides several advantages: the less disk input/output, less physical memory usages, faster program startup, higher CPU utilizations, more programs can run simultaneously.
+[09:22] Byungkwan Jung: and demand paging introduced the idea of a pager. Pager is responsible for removing individual pages between secondary storage and the physical memory.
+[09:39] Byungkwan Jung: Unlike the old swapper, which moves entire processes, the pager transfers only the pages currently required.
+[09:49] Byungkwan Jung: Whenever the CPU references a page that is not currently in the memory, it's a page fault.
+[09:57] Byungkwan Jung: The opera system pauses the process and loads the required page from disk into the memory and update the page table and then resumes execution as though nothing happened.
+[10:10] Byungkwan Jung: So, demand paging is the foundation of the modern virtual memory systems and will be the primary topic for many of the many of the concepts and much.
+[10:23] Byungkwan Jung: Now, since we saw that demand paging, let's look at its basic concept. So, with traditional swapping, the operating system attempts to predict which pages a process will need.
+[10:43] Byungkwan Jung: In the future, and swap those pages into Mary.
+[10:50] Byungkwan Jung: Demand paging takes a different approach, though. Instead of guessing, the operating system simply waits until the page is actually referenced, then only then the page is loaded into the memory, which it brings a question like, how does the operating system know whether a...
+[11:09] Byungkwan Jung: Page is already in the memory. Well, we need a hardware support for that. Memory Management Unit must determine whether a page is currently resident in physical memory. If the page is already in a memory, execution continues normally. If the page is not present.
+[11:30] Byungkwan Jung: The processor generates a page fault and opera system loads.
+[11:36] Byungkwan Jung: The page from secondary storage before allowing the process to continue.
+[11:44] Byungkwan Jung: So we also looked into this valid and invalid bits in the chapter 9 also, but let's have a look at that more closely. To determine whether a page is currently loaded into the memory, every page table entry contains valid and invalid bits. This is one of the simplest yet most important ideas in the virtual memory.
+[12:08] Byungkwan Jung: So, it has two possible values.
+[12:11] Byungkwan Jung: Valid means the page is currently loaded, and invalid means that page is not loaded. So, initially, when a program starts, many page table entries are marked as invalid because those pages have not been loaded yet, whenever CPU references a.
+[12:31] Byungkwan Jung: Page, the MMU first checks the valid and invalid bits. If the bits are valid, the address translation proceeds normally. If the bit is invalid, then it is a page fault, so the control transfers to the operating system and...
+[12:51] Byungkwan Jung: It will be the operating system that determines whether a page should be loaded or whether the memory reference is actually illegal.
+[13:02] Byungkwan Jung: So, this figure illustrates the page table containing both valid and invalid entries. Notice that some of the pages already are inside the physical memory. Their entries are marked with these valid bits. Other pages remain on secondary storages and are.
+[13:21] Byungkwan Jung: And they are marked as invalid.
+[13:26] Byungkwan Jung: Suppose the CPU references the one of the valid bit pages, the MMU immediately translates the address and execution continues. Now, suppose CPU references one of the valid and invalid bits, invalid pages.
+[13:45] Byungkwan Jung: Instead of a completed translation, the MMU generates a page fault. The operating system is then responsible for loading that missing page into physical memory before execution can continue.
+[14:04] Byungkwan Jung: So, what is happening during the page fault? Page fault is we what we like what we saw the when a program is referenced, program is referencing a page and it is not currently in the physical memory, right? Then what happens of the what is the the actual?
+[14:25] Byungkwan Jung: What is actually happening then, if so, require page?
+[14:32] Byungkwan Jung: When it was, when it's requested, then, and if I'm sorry, when a page is referenced and it is valid, then everything is fine, but if it is not, then it will be a, it will be causing a trap.
+[14:51] Byungkwan Jung: and then opera system will announce it as a page fault, right? And then, then require pages, then read from the disk, and then to the frame. And then the page table is updated by changing the valid invalid into a valid. So finally, the opera system restarts the instruction that originally calls the page fault.
+[15:13] Byungkwan Jung: So based, well, in our users' perspective, everything seems fine, but it's what's happening in the operating systems.
+[15:27] Byungkwan Jung: So here we have the steps that is shown of how to handle a page fault. So you can see that the one will process a reference a page, and the two is when the MMU checks that, and then of course we will have the MMU that checks that.
+[15:47] Byungkwan Jung: The page table, and we have this step three: that page is found to be a page found in on the backing store, and then...
+[16:00] Byungkwan Jung: Oh, and of course, that we have to have the NMU that checks the page table, and of course that the page is found to be invalid, then we will be having a page fault that traps transfer the control to the operating system, and that operating system verifies whether the memory reference is illegal, and then if it is a valid one, that operating system that locates a free frame.
+[16:22] Byungkwan Jung: And the missing page is loaded from the disk to the to the main memory, and the page table is updated.
+[16:30] Byungkwan Jung: Of course, I know that there are some of these steps that are kind of a little bit missing from the figure there, but this is what is actually happening when the a page fault is announced.
+[16:44] Byungkwan Jung: So we look into the more extreme version of demand paging called pure demand paging. Pure demand paging is when a process begins execution with none of its pages loaded into a memory. So even the first instruction is all missing.
+[17:04] Byungkwan Jung: So, when the CPU attempts to execute the first instruction, a page fault immediately occurs. The operating system then loads only that page. As execution continues, additional pages are loaded only when they are referenced for the first time. Well, initially, this...
+[17:25] Byungkwan Jung: It will seem very inefficient, because many page faults will occur. However, due to the principle of the locality of the reference, the programs tends to access the same nearby pages repeatedly, and after the initial startup period, the page fault becomes much.
+[17:44] Byungkwan Jung: Less frequent.
+[17:51] Byungkwan Jung: Demand paging will require both hardware and software support. So we talked about how it contains a valid and invalid bit, right? So the system needs a secondary storage for a swap space where a page can be stored.
+[18:09] Byungkwan Jung: and processor must support the instruction restart. Then why this instruction restart will be is important. So imagine if a page fault occurs in the middle of the execution of an instruction. Once a missing page has been loaded, CPU must restart the instruction from the beginning exactly as if the interruption never happened.
+[18:35] Byungkwan Jung: Without these capabilities, programs could produce incorrect results from after a page fault.
+[18:49] Byungkwan Jung: So, here we will be looking into why the instruction restart is sometimes is complicated.
+[18:55] Byungkwan Jung: So, some machines' instructions access multiple memory locations. For example, like a block move instruction, block move instruction that may copy an entire section of the memory. Suppose a page flop occurs halfway through the copy.
+[19:14] Byungkwan Jung: Then, should the processor restart from the middle? Should they restart from the beginning? What if the source and the destination overlap? These questions demonstrate why the processor designers must carefully design hardware that allows interrupted instructions to restart safely.
+[19:36] Byungkwan Jung: Fortunately, modern processes include this support, allowing the page fault allowing the page faults to remain completely transferred to the user programs.
+[19:51] Byungkwan Jung: Although demanding and demand paging saves memory, page faults are expensive. When page fault occurs, there are several operations that we have to look at. First, trap. We need to trap to the operating system. So we have to trap it into the kernel mode.
+[20:11] Byungkwan Jung: And of course, next, we have to save the user register and the process states. And then, third, we need to determine that the interrupt was caused by the page vault.
+[20:23] Byungkwan Jung: And finally, we check, we schedule a disk read to retrieve the missing page.
+[20:31] Byungkwan Jung: So, notice that several software operations occur before disk access ever begins.
+[20:37] Byungkwan Jung: These software costs are relatively small compared to the disk input and output, but they still contribute to the overall page fault service time.
+[20:52] Byungkwan Jung: And of course, continuing, the largest delay occurs while waiting for the disk. After the requesting the page, the operating system usually schedule another process to use the CPU. Eventually, disk will finish reading the page.
+[21:11] Byungkwan Jung: An interrupt signals that input operation that is that the input operation has completed.
+[21:19] Byungkwan Jung: The operating system again saves the current process state, update the page table, restore the waiting process, and then restart the interrupted instruction, although the CPU performs only a few 100 instructions during page fault handling.
+[21:39] Byungkwan Jung: The disk access itself may require several milliseconds. Compared to the normal memory access measured in nanoseconds, page faults are extremely expensive.
+[21:56] Byungkwan Jung: This is why operating systems work so hard to minimize the page bot rate using efficient page replacement algorithms.
+[22:08] Byungkwan Jung: So let's try to quantify the performance impact of page faults. Suppose a normal memory access, let's say it takes about 100 nanoseconds. Then let's think about a page fault then.
+[22:27] Byungkwan Jung: The page bug requires trap, locating a free frame, scheduling disk input-output, reading the disk, reading the page from the secondary storages, updating the page table, restarting interrupt instructions. Well, and also the disk access alone will have these maybe several milliseconds.
+[22:48] Byungkwan Jung: So, so that means that one millisecond equals to 1,000,000 nanoseconds. This means that page for often pages often 10s of thousands of times slower than the ordinary memory accesses.
+[23:07] Byungkwan Jung: So, to measure paging performance, we use a metric called Effective Access Time, or EAT.
+[23:19] Byungkwan Jung: So, rather than rather than the looking at the one memory access, EAT measures the average time required for all memory references. There are two factors: first, normal memory access time, and then we have the probability.
+[23:39] Byungkwan Jung: That the page fault will occur, and then the so here we have the equation combines the two possibilities: if no page fault occurs, access is very fast, a page fault occurs.
+[23:58] Byungkwan Jung: Access time becomes extremely large.
+[24:01] Byungkwan Jung: Even a small page fault rate can significantly increase the average memory access time.
+[24:12] Byungkwan Jung: So here, I know that there is a some kind of errors with these slides here.
+[24:23] Byungkwan Jung: cannot change that. I'm sorry about that part.
+[24:30] Byungkwan Jung: So let's assume that we have 200 nanoseconds, and then memory access time is 200 nanoseconds, and the page fault requires 8 milliseconds. So that we have 1 minus, that's it, 1 minus P, right? I mean, it's just basically, this is the.
+[24:50] Byungkwan Jung: this is a thing that we were looking, we were supposed to be looking at. So 1 minus P and the 1 minus C times 200 times P times 800, right, 8, I'm sorry, 8 million.
+[25:06] Byungkwan Jung: So now assume that, so we have the EAT being a 200 plus the P times the 7, 7 million, 999,800 will be the, will be the what we were supposed to be expecting.
+[25:25] Byungkwan Jung: So, if one, so let's say that we have a we have a page fault that occurs at every one one out of every 1000 memory accesses, so...
+[25:39] Byungkwan Jung: At first, this is like a very excellent page walk rate, but when we substitute these values into the effective access time equation, we discovered that average memory access time increased noticeably.
+[25:59] Byungkwan Jung: So you can see that based on the calculation, we have a 8.2 microseconds as the EAT. This is a slowdown by the factor of the 40.
+[26:15] Byungkwan Jung: So if we want a performance degradation that is less than a 10%, and of course, since we are talking about, since we also need to have that, that degradation is going to be based on the 200 nanoseconds. So we have to expect that
+[26:36] Byungkwan Jung: 220 is the maximum, but we can expect that there is going to be some EAT that is less than that, right? And of course, we are assuming that 10%, we have to get performance to be the 10%. So the P will be less than 0.00025.
+[26:57] Byungkwan Jung: So that's a one-page fault in every 400,000 memory accesses is needed to have a performance degradation of the less than a 10%.
+[27:15] Byungkwan Jung: Demand paging optimizations, so swap space, swap space input output the faster than the file system input output, even if on this same device, so swap allocating those larger chunks are chunks and the less management needs of them.
+[27:35] Byungkwan Jung: swap or allocated in larger chunks, less management is needed than the file system. Copying entire process image to swap space at the process load time.
+[27:53] Byungkwan Jung: Then the page in and page, then you can expect there is a page in and out of the swap space.
+[28:03] Byungkwan Jung: These demand paging and paging optimizations are still used in the Solaris and the current BSDs. There are still, there needs a right to the swap space though. For the mobile systems, they do not support any of the swapping, but instead
+[28:21] Byungkwan Jung: They demand pages from file systems and reclaim read-only pages.
+[28:29] Byungkwan Jung: So let's have a look at the copy on right.
+[28:36] Byungkwan Jung: Suppose the process create a child process using a fork.
+[28:41] Byungkwan Jung: And then without a copy and a write, operating system would immediately copy every page belonging to that parent process.
+[28:52] Byungkwan Jung: For large processes, this would require a great deal of time and memory.
+[28:59] Byungkwan Jung: So, instead, copy on right allows a parent and child to initially share the same physical page.
+[29:09] Byungkwan Jung: And both processes simply reference the same memory.
+[29:13] Byungkwan Jung: Only when the one process attempts to modify a shared page share page does not operate system share page. I'm sorry, only when one process attempts to modify a share a shared page does not does the.
+[29:32] Byungkwan Jung: Opera system create a private copy.
+[29:39] Byungkwan Jung: So, let's have a so let's have a look at the example of the copy and right. So, this figure we are looking at the both the parent and child process points to the same physical pages. Notice that there is no duplication.
+[30:01] Byungkwan Jung: Now, suppose a child modify A1 page.
+[30:05] Byungkwan Jung: Now, in here, you can see the operating system allocates a new physical frame, and only a modified page is copied. The remaining pages continue to be shared. This means memory is copied only when writing occurs, which explains the name.
+[30:24] Byungkwan Jung: Copy and write.
+[30:31] Byungkwan Jung: Then, what would happen if there is no free frame at all? So, when I event so page a page fault.
+[30:41] Byungkwan Jung: will trigger the calling of the actual page from the secondary storage. But if we don't have that extra space, what we should do?
+[30:55] Byungkwan Jung: So if a free frame exists, new PG is simply loaded, right? And the page table is updated. So there's no problem at all. But what if there is no free frame?
+[31:08] Byungkwan Jung: There's no free spaces at all.
+[31:14] Byungkwan Jung: That's when we need a page replacement.
+[31:20] Byungkwan Jung: Suppose the physical memory is completely full and page fault occurs. Operating system still needs to load another page, so where can it place a new page? The answer is the one that is existing. We have to choose the page.
+[31:40] Byungkwan Jung: And remove it, and what happens to it is that the page replacement algorithm is the one that is responsible for doing so. Operate system that must take these decisions carefully, though a poor choice will lead to many additional page faults and a poor performance.
+[32:00] Byungkwan Jung: Good choice will minimize the future page faults.
+[32:08] Byungkwan Jung: So...
+[32:10] Byungkwan Jung: The basic page replacement procedure consists of several traps. First, we have the page faults occurring. Then, the operating system searches for a free frame.
+[32:27] Byungkwan Jung: Sorry, okay.
+[32:32] Byungkwan Jung: So, operating search for the free frame, if the one exists, the page is loaded immediately, and if there's if no free frame exists, then the operating system selects a victim page using the page replacement algorithm. If the victim page has been modified, then
+[32:50] Byungkwan Jung: It must be written back to the disk.
+[32:54] Byungkwan Jung: Next, the new page is read into the free frame, the page table is updated, and execution resumes. Although this procedure seems straightforward, choosing a correct victim page has a major impact in overall performances.
+[33:14] Byungkwan Jung: So let's have a look at the figure.
+[33:18] Byungkwan Jung: So, a process references a page that is not currently in a memory, then a page fault occurs. The operating system determines there is no free frame remain, then it selects a page that currently resides in a memory as of the.
+[33:37] Byungkwan Jung: If necessary, the victim page is written back into secondary storage. The requested page is then loaded into the now available frame.
+[33:50] Byungkwan Jung: Finally, the page table is updated and the interpreted instructions resumes execution.
+[34:08] Byungkwan Jung: So that was the page replacement of the entire figure about it. And of course, how the basic page replacement has worked out. So.
+[34:21] Byungkwan Jung: Now.
+[34:25] Byungkwan Jung: We, since we introduced the page replacement, then how do we choose this victim page?
+[34:32] Byungkwan Jung: So we are going to use this.
+[34:37] Byungkwan Jung: Replacement algorithm.
+[34:40] Byungkwan Jung: Some can be very simple and some can be very sophisticated.
+[34:45] Byungkwan Jung: Of course, algorithms, they are including like the first in, first out. And of course, there are some more. But we'll be looking into more into these, how these algorithms work. So we have the frame allocation algorithm.
+[35:02] Byungkwan Jung: How many frames to give to each process and page replacement algorithm?
+[35:09] Byungkwan Jung: which is the lowest page fault rate on both first access and then re-access. So we are going to look at the replacement algorithms using the reference string below.
+[35:29] Byungkwan Jung: So, we have a graph of a page fault versus the number of the frames. You can see that the initially the from the base, you can see that the number as the number of frames that we have, you can see the number of the page faults actually actually go is is going to diminish much more.
+[35:49] Byungkwan Jung: is going to affect them much more dramatically, right? Now that we are going to look at the first in of first out replacement. So we have that reference string, and then we are going to have the three frames. That means that three pages can be in the memory at the per time process.
+[36:08] Byungkwan Jung: So, this is very straightforward: whenever physical memory becomes full and a new page must be loaded, the operating system removes the page that has been in the memory the longest. So, this is exactly what we have been looking for from the start.
+[36:28] Byungkwan Jung: You can see that in the below we have a 701 inserted, and you can see that as we have the new input, the two, two is replacing what? Which one was the oldest? Which one is it? Seven, so you can see that the each of the frame is used.
+[36:47] Byungkwan Jung: It cycles through for these three frames from top, middle, bottom, top, middle, bottom, to update the information inside the physical memory space.
+[36:59] Byungkwan Jung: So, that's total the 15 page faults, and it can be varied by the reference string can be varied by the reference string order. So, if you consider like a one, two, three, 4, one, two, 5, one, two, three, 4, 5, you can see that adding, of course, by having in that kind of form, then the more that it has is similar to the update itself.
+[37:24] Byungkwan Jung: You can see that you can see that the number of the page faults they differ.
+[37:37] Byungkwan Jung: One surprising properties of first in, first out is what we call as a anomaly. So we expect that adding more physical memory should improve the performance. More memory should reduce the page walk.
+[37:56] Byungkwan Jung: What we saw here.
+[37:58] Byungkwan Jung: However, sometimes first in, first out behaves exactly the opposite way. So you can see that as the number of frame grows from three to the four, you can see that the number of page faults increase. Adding the additional page frame actually increase the number of the page faults.
+[38:18] Byungkwan Jung: This unexpected behavior is the latest anomaly. It demonstrates that first in, first out is not always efficient replacement algorithm. Not every page replacement algorithm suffers from this problem.
+[38:39] Byungkwan Jung: So we will look into what is called as the optimal page replacement algorithm. So unlike first in first out, optimal ways always remove the page that will not be used for the longest time in the future.
+[38:56] Byungkwan Jung: This, so 9 is optimal for this example here, so you can...
+[39:05] Byungkwan Jung: But the problem is, how do we know this?
+[39:09] Byungkwan Jung: We cannot read the future.
+[39:12] Byungkwan Jung: Right.
+[39:16] Byungkwan Jung: So, optimal.
+[39:19] Byungkwan Jung: Is a so this optimal is a something that can be happen when you have the further ideas of how you can actually have a perfect prediction so for the which of the data will be which which is which needs to be updated in which order and what needs to be replaced.
+[39:41] Byungkwan Jung: Unfortunately, so this because of this unfortunate problem that it can that operating system cannot predict the future.
+[39:54] Byungkwan Jung: There are, so we cannot, we cannot have this optimal awareness place in the system, so instead it serves as a some more ideal reference used for the evaluation.
+[40:14] Byungkwan Jung: Since, so since we cannot predict a future, perhaps we can do the past. So by looking at those past history, those logs of the what has happened, what has changed,
+[40:31] Byungkwan Jung: We are coming up with an idea of least recently used algorithm.
+[40:37] Byungkwan Jung: This basic assumption is called the principle of locality. Programs tend to reuse pages they have accessed recently. Conversely, pages that have not been used for a long time are less likely to be used soon. Therefore, least recently used.
+[40:57] Byungkwan Jung: Always removes a page that has not been referenced for the longest period of time. Unlike the first in first out, least recently used algorithm considers actual usage rather than the arrival time. As a result, it generally.
+[41:15] Byungkwan Jung: performs much better than first in, first out, and closely approximates the optimal algorithm.
+[41:25] Byungkwan Jung: You can see that by looking at the figure here, you can see that we have the 701 and then two, and then we have a three that is being three that is replacing the one, right? So you can't, we have that, we have all of these just showing.
+[41:44] Byungkwan Jung: We have this as showing that this is somewhat close to the 9 page faults that we saw from the optimal algorithm with these 12 page faults, right? This is a generally good algorithm and is frequently used.
+[42:09] Byungkwan Jung: So, if it performs well, then...
+[42:14] Byungkwan Jung: How do we implement this? The operating system must continuously track when every page was last accessed. There are two common implementation methods: one that is using the counters, every memory reference.
+[42:32] Byungkwan Jung: Receives a timestamp, and each page records its most recent access time. The page with the oldest timestamp is replaced, and the second method uses a stack or the linked list. Whenever page is referenced, it moves to the top of the stack.
+[42:51] Byungkwan Jung: pages near the bottom have not been used recently. Although these methods produce accurate least recently used behavior, they require additional hardware support or operating system overheads.
+[43:16] Byungkwan Jung: Because.
+[43:20] Byungkwan Jung: OK, so you can see that this is also, you can see that the Lisa recently used and optimal view algorithms are case of stack algorithms that don't have LRDs anomaly.
+[43:36] Byungkwan Jung: So, next is a...
+[43:40] Byungkwan Jung: So we have the least recently used, we have now least recently used approximation algorithm.
+[43:53] Byungkwan Jung: So modern processors.
+[43:56] Byungkwan Jung: So, they maintain what is called as a reference bits, and sometimes it is used as a used bits. Whenever pages access, the hardware automatically sets this bit, and the operating system periodically clears all reference bits.
+[44:15] Byungkwan Jung: page whose reference pages whose reference bit remains 0 had not been used recently. So these pages become good candidates for replacement.
+[44:29] Byungkwan Jung: Although this is not perfectly accurate, it achieves performance very close to the true least recently used, while requiring much less overhead though.
+[44:50] Byungkwan Jung: Now, we'll be looking at this second chance algorithm, but since we have a...
+[44:59] Byungkwan Jung: about like 98 pages from this chapter. I'll stop here and I'll stop here and proceed to the part 2 on to the next week. So next week, next lecture, we'll be finishing off this chapter
+[45:18] Byungkwan Jung: The chapter 10, and then I think that we have a like one more lecture though, so let's try to the finish. I know that there are lots of the more chapters that could that could be covered, but let me select the one last chapter that is to be covered. All right.
+[45:40] Byungkwan Jung: So, that's all for today, and I'll see you guys on the next next lecture.
+[45:48] Byungkwan Jung: Thank you.
+
+=== Part 02 ===
+
+[0:06] Byungkwan Jung: Hello everyone. Today we are going to proceed to the part 2 of the Chapter 10. So we looked up until the LLU, right? The LLU approximation algorithm that uses the reference bits and such.
+[00:26] Byungkwan Jung: So this time, we will be looking into the second chance page replacement algorithm. So here, the second, so this figure here illustrates the practical implementation of the second chance algorithm. So rather than maintaining a first in, first out,
+[00:46] Byungkwan Jung: Q, the operating system arranges the page frames in a circular list. A pointer called the clock hand continuously rotates around the list. Imagine the pages arranged like in numbers on a clock. Whenever page replacements.
+[01:06] Byungkwan Jung: required a clock head examines one page. If the page's reference bit is 0, that page becomes the victim and is replaced.
+[01:17] Byungkwan Jung: If the reference bit is 1.
+[01:20] Byungkwan Jung: The operating system clears the bit to 0 and advances the clock handle to the next page. The process continues until the suitable page is found.
+[01:34] Byungkwan Jung: The basic second chance algorithm considers only one piece of information that is the reference bits. So here we have a what is called as the enhanced second chance algorithm. Instead of considering only whether a page has been referenced,
+[01:53] Byungkwan Jung: The operating system also checks whether the page has been modified, so it now has two bits: one, the reference bit that is checking it has the page has been used recently, and modified bit shows that has the page changed since it was loaded.
+[02:14] Byungkwan Jung: So, using these two bits, the pages are now divided into the four classes. So, the first class is when both of them are zero. This page has not been referenced recently and has not been modified, so it is an ideal page to replace.
+[02:32] Byungkwan Jung: Because it is inactive and no disk write is required.
+[02:38] Byungkwan Jung: The second class is a 01. This page has not been referenced recently, but it has been modified. It is still a reasonable replacement candidate, but the operating system must first write the page back to the list, I'm sorry, to the disk.
+[02:57] Byungkwan Jung: Third is the 10, which is the page has been referenced recently, and it is clean. Since it was recently used, it is likely to be needed again soon, so the operating system usually avoids replacing it.
+[03:17] Byungkwan Jung: The next is the one-on-one ; this means the page has been referenced recently and has also been modified. This is the least desirable page to replace, because the page is likely to be needed again soon, and it was recently referenced.
+[03:37] Byungkwan Jung: Before replacing it, the operating system must write the modified content back to the disk, which requires additional disk input-output. So, when a page replacement is required, the operating system still uses the clock algorithm, but instead looking at the reference bit, it searches for the pages.
+[03:57] Byungkwan Jung: according to the four priority classes. So the priority of the replacement for the enhanced second chance algorithm, number one. And then #2 is the second best. So 00, the first one is the best candidate.
+[04:16] Byungkwan Jung: Zero one is the second best, and the one zero is the third choice, and the one one is the last choice. Sometimes the operating system must make several complete rotations around the circular cube before finding a page belonging to the lowest available class.
+[04:37] Byungkwan Jung: Although this algorithm requires slightly more work than ordinary clock algorithm, it reduces unnecessary disk writes and generally improves overall performance.
+[04:51] Byungkwan Jung: So far, every page replacement algorithm we have studied has been based on the time, either when a page arrived in the memory or when it was last referenced. Here, we have the different idea called counting algorithm. So instead of the remembering,
+[05:10] Byungkwan Jung: When a page was used, the operating system counts how many times each page has been referenced. Each page maintains a reference counter that increases every time the page is accessed. Two algorithms use this information. The first is the least frequently used.
+[05:31] Byungkwan Jung: Algorithm, which replaces the page with the smallest reference count, because it assumes that the page access infrequently are less likely to be needed in the future. The second is the most frequently used algorithm, so this is a completely.
+[05:50] Byungkwan Jung: Opposite assumption: it assumes the page with a very small reference count was probably loaded only recently and has not yet had sufficient time to accumulate reference, so MFU most frequently used algorithm replaced the page with.
+[06:10] Byungkwan Jung: Largest reference count.
+[06:17] Byungkwan Jung: Here, we have another optimization called the page buffering. So, normally, when a page fault occurs, the operating system must first locate a free frame before loading the requested page. Page buffering improves this process by always maintaining pull-up free frames.
+[06:38] Byungkwan Jung: When a page fault occurs, free frame is immediately available. The operating system can quickly load the requested page into that free frame, allowing the process to continue execution sooner.
+[06:55] Byungkwan Jung: The victim page is selected afterward and eventually added back to the pool of the free frames. Here, we also see some of the other another useful optimization. The modified pages may be collected into separate lists, so instead of...
+[07:15] Byungkwan Jung: Writing each modified page into disk immediately, the operating system waits until the disk is relatively idle before writing them back. This reduces delays during page replacement. Finally...
+[07:34] Byungkwan Jung: Notice the last point, which is the last point on the slide. Sometimes the opera system keeps the content of the recent free frames intact. If that same page is referenced again before the frame is reused,
+[07:53] Byungkwan Jung: The operating system can restore the page immediately without reading it or from the disk.
+[08:00] Byungkwan Jung: This reduces the penalty when the page replacement algorithm accidentally selects the wrong victim page.
+[08:09] Byungkwan Jung: Everything we have discussed assumes that the operating system predicts which page should remain in the memory. However, some applications understand their own memory usage much better than the operating system. Good example is database management system. Database often maintain their own cache because they know exactly which data page will be.
+[08:34] Byungkwan Jung: Access frequently.
+[08:36] Byungkwan Jung: This can create problems known as double buffering.
+[08:41] Byungkwan Jung: For example, the operating system stores a copy of the database page in its file cache. At the same time, the database software stores another copy of the same page inside its own memory buffer. Now, 2 copies of identical data occupy valuable memory, so to eliminate this duplication...
+[09:02] Byungkwan Jung: Some database systems use raw disk mode, which allows the applications to access storage directly, bypassing many operating system buffering mechanisms. Although this gives more responsibility to the application, it often provides significant.
+[09:21] Byungkwan Jung: Better performance for database systems.
+[09:26] Byungkwan Jung: So we have focused on selecting which page to replace. Now we ask another important question. How many page frames should each process receive?
+[09:40] Byungkwan Jung: Every process requires a minimum number of frames to execute correctly. So here in the slide, it provides an example of using the IBM 370 architecture. One instruction called.
+[09:59] Byungkwan Jung: s s move instruction, it may require as many as six pages. Now, here instruction is 6 bytes and might span 2 pages, and source operand may so instruction itself is spanning 2 pages, source operand may span 2 pages.
+[10:19] Byungkwan Jung: The destination operand may also span it to two pages, therefore a processor.
+[10:27] Byungkwan Jung: You must have access to all six pages simultaneously.
+[10:33] Byungkwan Jung: Of course, the maximum number of frames any process can receive is limited, but it is limited by the total amount of the physical memory available in the system.
+[10:47] Byungkwan Jung: So, in this slide, it introduced the two major frame allocation strategies: the fixed allocation and a priority allocation.
+[10:59] Byungkwan Jung: Now, the fixed allocation, we have in this approach, the operating system determines in advance how many frames each process receives. Here, in this slide, we have two common methods. The first one is the equal allocation.
+[11:18] Byungkwan Jung: Suppose the system has 100 page frames available after reserving memory for the operating system. If there are five processes, each process receives exactly 20 frames. It's easy, right? Hundred frames with the five processes, each getting 20.
+[11:37] Byungkwan Jung: Right, so this is very simple and fair, because every process receives the same amount of the memory.
+[11:45] Byungkwan Jung: The operating system usually reserves a few additional frames as a free frame buffer pool to quickly service the page faults.
+[11:58] Byungkwan Jung: The second method is the proportional allocation. So instead of giving everything as the same, the operating system allocates A-frame according to the process's size. So the large program receives more frames. Smaller programs receive fewer frames.
+[12:18] Byungkwan Jung: So here in this slide, it shows that the proportion algorithm is dynamic. Proportion allocation is dynamic. So as a new process starts, old process terminates, or process size changes, the operating system can adjust the frame allocation accordingly.
+[12:39] Byungkwan Jung: This generally leads to the better memory utilization than the equal allocation, because memory is distributed according to the actual process requirements.
+[12:51] Byungkwan Jung: So, as you can see, for the dynamics of this multi-programming processing size programming and the process size change, you can see that a size of the processor P, and then you can even you can even see that the total number of these processes.
+[13:10] Byungkwan Jung: You can see the total number of the sizes of the processes, and also the total number of frames it needed, and allocation is decided for based on from the total number of these processes, the size of the processes, and from the portion of it, and if you are...
+[13:30] Byungkwan Jung: you're allocating that specific amount of the frame as a saying that, hey, this is a since you or since your size is this much in a percentage wise, then we are going to allocate this much of the frame.
+[13:52] Byungkwan Jung: So, we discussed the fixed allocation, right, with an equal allocation and a proportional allocation.
+[14:00] Byungkwan Jung: Now, we look into the priority allocation. So, instead of allocating memory based on the size of the process, the operating system allocate memory according to the priority of the process. Remember that operating systems often assign priorities to the processes, like when we look.
+[14:20] Byungkwan Jung: back when we look back into the scheduler algorithms, scheduler algorithms and the queues, we saw that these priorities make the changes that the order of the process being actually put in into CPU. So these are like for the like.
+[14:40] Byungkwan Jung: There are more examples. Would that be like a real-time control system having a high priorities and interactive application like web browsers that usually has a medium priorities and the background tasks like a disk cleanup may have a lower priorities. Everything has their own priority.
+[14:59] Byungkwan Jung: Priorities, and sometimes these priorities also change with priority allocation; higher priority processes are allowed to keep more page frames because they are considered more important to system performance. So, let's have a look at...
+[15:18] Byungkwan Jung: The second part of the slide here, let's say that if we have the PI, the process generating a page fault, the operating system has two possible choices. The first is to replace one of those process PI's own frames. This is similar to the local replacement strategy, because...
+[15:39] Byungkwan Jung: The process sacrifice one of its own pages. The second option is to replace the frame belonging to the lower priority process. This means that higher priority processes are allowed to borrow memory from the lower priority process whenever necessary, which this approach improves the performance of the important applications.
+[15:59] Byungkwan Jung: However, it introduced 1 potential problem: if a high-priority processes continually take...
+[16:08] Byungkwan Jung: Frames from lower priority processes, those lower priority processes may experience many more page faults and slower execution. Therefore, operating systems must carefully balance fairness with the performance.
+[16:25] Byungkwan Jung: Here we have the two important frame replacement policy known as a global replacement and the local replacement. So let's begin with the global replacement. Global replacement is a when a process experiences a page fall, it is allowed to select the replacement page from
+[16:44] Byungkwan Jung: Any page frame within the system, this means one process can actually take page frame that currently belongs to another process. Why would we allow this? Because it usually increases the overall system throughput if one application suddenly...
+[17:04] Byungkwan Jung: requires more memory. The operating system can temporarily borrow frame from processes that are not actively using them.
+[17:16] Byungkwan Jung: However...
+[17:18] Byungkwan Jung: However, notice that the disadvantage listed in this slide. Since the processes are constantly competing for page frames, the execution time of an individual process can vary significantly. One process may perform very well today,
+[17:39] Byungkwan Jung: but much more slowly tomorrow, depending on what other programs are running.
+[17:46] Byungkwan Jung: So, let's compare this with the local replacement. So, in the local replacement, each process may replace the pages only from its own allocated frames. No process can.
+[18:05] Byungkwan Jung: Take memory from another process. This provides much more predictable performance, because each process always knows exactly how many frames it owns. However, this also creates A disadvantage. Some processes...
+[18:24] Byungkwan Jung: Many may have unused frames, while another processor desperately needs additional memory. Those unused frames cannot be borrowed, leading to lower overall memory utilization. Most commercial operating systems prefer...
+[18:44] Byungkwan Jung: Global replacement, because of maximizing overall system throughput, is usually more important than maintaining identical performance for every individual process.
+[18:58] Byungkwan Jung: So far, so we have assumed that every memory location can be accessed in exactly the same amount of time.
+[19:09] Byungkwan Jung: This assumption is true for many small computer systems. However, large multiprocessor servers often use different architecture called NUMA, which stands for Non-Uniform Memory Access. The key idea here is that...
+[19:28] Byungkwan Jung: Not all memory is equally fast, so modern servers are often built using multiple processor boards, each board containing one or more CPUs and its own local memories, and all of these boards are connected through high-speed interconnection network.
+[19:49] Byungkwan Jung: Or a system bus, consider a processor executing a program. So, if a processor acts as a memory located on its own board, the access is very fast because that memory is physically nearby. However, if the processor must access a memory located in...
+[20:10] Byungkwan Jung: another board, the request must travel across the interconnection network. This additional communication introduces extra delay. Therefore, memory access time depends on where the memory is physically located. This is why the architecture is called a non-uniform memory access.
+[20:35] Byungkwan Jung: Access.
+[20:36] Byungkwan Jung: So, in the last point, we have to achieve the best performance, the operating system tries to allocate memory close to the CPU that will execute the thread. It also tries to schedule that thread on the same processor whenever possible, keeping the thread close to its.
+[20:57] Byungkwan Jung: Local memory mode reduces communication delays and improves the performance.
+[21:04] Byungkwan Jung: Here, we look at how the Solaris operating system manages the NUMA system. Solaris introduces a concept called L-Groups, which is short for the Locality Group. Locality Group is a collection of processors and a memory that have low latency communication
+[21:26] Byungkwan Jung: With one another, in other words, CPUs inside the same locality groups can access their local memories much faster than the memory located in another group. The operating system continuously tracks these locality groups.
+[21:45] Byungkwan Jung: And when a new thread is created, Solari tends to allocate the memory within the same locality group and schedule the thread on a CPU inside of the same locality group, which keeps the processor physically close to the memory it accesses most frequently.
+[22:06] Byungkwan Jung: Note that we also have a note that this information is visible to the application.
+[22:16] Byungkwan Jung: Some high-performance applications, particularly scientific simulations and database servers, can query these NUMA topology and make their own memory allocation decisions to further improve the performance.
+[22:38] Byungkwan Jung: So, we looked into the we looked into the many of the techniques that improve the virtual memory performance. However, if memory is managing poorly, the operating system can enter very serious conditions called thrashing.
+[22:56] Byungkwan Jung: Let's begin by looking at the first bullet here. If a process does not have enough pages, page fault rate is very high. Every running process has a working set, which is the collection of pages it actually uses.
+[23:17] Byungkwan Jung: If the operating system allocates too few page frames, some of these required pages cannot remain in the memory. As a result, almost every memory reference can reference causes another page fault.
+[23:34] Byungkwan Jung: So, let's have a look at the below. The sequences have become the process reference a page that is not in the memory, so that page fault occurs, right? And then operating system replaces the another page. Unfortunately, the page that was removed is needed again almost immediately.
+[23:55] Byungkwan Jung: The process continually repeats in this cycle. This leads directly to the next three bullets on the slide. So what leads to is CPU utilization becomes very low. So notice that CPU itself is not busy performing.
+[24:17] Byungkwan Jung: It's not busy performing useful computation. Instead, it spends most of its time waiting for disk operations to complete. Second, the operating system observes this low CPU utilization. Many operating systems interpret low CPU utilization as meaning
+[24:35] Byungkwan Jung: there are not enough processes in memory. Therefore, they attempt to increase the degree of a multi-programming by loading another process. Unfortunately, this makes the problem even worse. Now even more processes compete for the same physical memory.
+[24:55] Byungkwan Jung: Finally, we arrive at the definition shown at the bottom of the slide. So, the thrashing is basically a process that spends most of its time swapping pages into and out of the memory instead of actually executing.
+[25:14] Byungkwan Jung: Instructions.
+[25:17] Byungkwan Jung: This is one of the worst performance problems that can occur in a virtual memory system.
+[25:25] Byungkwan Jung: In this figure, you are looking at an example of how the thrashing develops. So let's have a look at the graph carefully. So horizontal, the x-axis is the degree of the multi-programming, and we have a y-axis representing the CPU utilization.
+[25:44] Byungkwan Jung: So, initially, Grab behaves exactly as we expect. As more processes are added, the CPU utilization increases because the processor has more work available. Eventually, however, we reach a critical point where the physical memory becomes crowded.
+[26:05] Byungkwan Jung: Each process receives fewer page frames. The page fault rate began increasing repeatedly. Now, notice what happens to CPU utilization. So instead of continuing upward, it suddenly plummets. Why? Because CPU is...
+[26:23] Byungkwan Jung: forced to wait while the disk continuously transfers pages between secondary storage and the main memory. So the entire region of the, so that you can see that that plummeting section and after is representing the thrashing.
+[26:44] Byungkwan Jung: So, this tells this graph tells a very important thing, which means that adding more process does not always improve performance.
+[26:55] Byungkwan Jung: Once memory becomes overloaded, adding additional process actually reduces the system performance.
+[27:06] Byungkwan Jung: Demand aging and thrashing. Here, we are trying to explain why demanding pages normally work so well and why thrashing occurs.
+[27:19] Byungkwan Jung: The answer to this is something called locality model.
+[27:27] Byungkwan Jung: Programs do not access memory randomly. Instead, they tend to work within a relatively small collections of pages for a period of time. This collection is called locality. So, for example, suppose a program enters a loop.
+[27:47] Byungkwan Jung: While executing that loop, it repeatedly references the same instructions and variables. Those pages form one locality. Later, the program calls another function. Now, it begins referencing a different.
+[28:06] Byungkwan Jung: Collection of pages.
+[28:09] Byungkwan Jung: The program has migrated into another locality. Notice that the slide mentions that localities may overlap.
+[28:20] Byungkwan Jung: This means that some pages may belong to more than one locality. Now, consider the statement at the bottom. Thrashing occurs when the sum of the all active localities become larger than the total amount of physical memory available.
+[28:38] Byungkwan Jung: In other words, there simply are not enough page frames to hold every processes working set.
+[28:56] Byungkwan Jung: This figure seems very weird, but this figure provides visual example of the locality of a reference. Look carefully at the graph. Notice that the memory references are grouped together rather than scattered randomly. For a period of time, the program repeatedly accesses one group
+[29:18] Byungkwan Jung: of pages, then it gradually shifts to another group.
+[29:23] Byungkwan Jung: Each cluster shown in the graph represents the locality. This behavior represents why virtual memory works so well. If the operating system keeps the current locality in memory, page faults remain very low.
+[29:43] Byungkwan Jung: However, if page belongs to the active locality are replaced, page faults increase dramatically. This figure also explains why algorithms such as LLUs performs well, since programs repeatedly.
+[30:01] Byungkwan Jung: Reuse recently accessed pages, pages referenced recently are likely to be referenced again soon. This is called temporal locality. Likewise, programs often access nearby memory locations, which is a...
+[30:20] Byungkwan Jung: Facial locality.
+[30:22] Byungkwan Jung: Modern virtual memory systems rely heavily on these two properties.
+[30:31] Byungkwan Jung: Here, we look at the working set model.
+[30:38] Byungkwan Jung: So, we have the definition of delta, which is the working set window, which is simply a fixed number of the recent memory reference. So, for example, the slide uses the windows of 10,000 instructions. The operating system looks at the...
+[30:57] Byungkwan Jung: page reference during those recent 10,000 memory accesses. Those pages together form the working set of a process, which is known as WSS. So this is a working set size for a process PI.
+[31:17] Byungkwan Jung: Notice that the working set changes over time. As the program moves from the one function to another, different pages become active. Now, let's examine the next three bullet points here. When delta is too slow, or I'm sorry, not too slow, too small,
+[31:36] Byungkwan Jung: The operating system observes only part of the current locality; some important pages may be excluded from the working set. If delta is too large, the working set contains several different localities. Now, the operating system keeps many unnecessary pages in the memory.
+[31:56] Byungkwan Jung: And then finally, let's see that delta becoming infinitely large. This means that working set is eventually including every page of the program.
+[32:08] Byungkwan Jung: That defeats the purpose because the operating systems would attempt to keep the entire program in the memory. Therefore, selecting an appropriate working set window is very important.
+[32:28] Byungkwan Jung: So we look into the ideas of the working set. Now, let's have a more looks into the works into the next step. Here, we are looking at how operating system uses the working set to determine whether a system has enough physical memory.
+[32:48] Byungkwan Jung: So, you can see that the working set, so we can you can see the working set size is easy, and we have the D, which is the demanded frame, the total demanded frame, which is consists of the all the sum of the all of these working set sizes of the processes.
+[33:12] Byungkwan Jung: If there are several processes running, operating system calculates working set for each, so that you can have the all operating systems simply added together the working set sizes of all of the active processes. Now, let's have a look at that D with an M, which is the...
+[33:31] Byungkwan Jung: M is the total number of available physical page frames. If we have the D is less than or equal to M, then the total memory demand is less than or equal to the available physical memory. Every process can keep its complete working set of set.
+[33:50] Byungkwan Jung: In the main memory, since each process has the page it needs, page fault remains low, and the CPU spends most of its time executing instructions. Now, if B is greater than M, now the...
+[34:09] Byungkwan Jung: Total memory demand exceeds the available memory; there are simply not enough page frames to satisfy every working set. This is exactly what we saw earlier with thrashing; your operating system continuously replaces.
+[34:29] Byungkwan Jung: Pages that will soon be needed again, causing an excessive number of page faults.
+[34:37] Byungkwan Jung: Here, you can see that the slide is ending with the operating system solution, so when D becomes greater than M, operating systems reduces the degree of the multi-programming, which means suspending or swapping out one or more process.
+[34:57] Byungkwan Jung: Until enough memory becomes available for the remaining processes, by doing this, each remaining process again once again receives enough frames to hold its working set, and system performance improves.
+[35:19] Byungkwan Jung: So, we discussed how the working set sizes work and how it is related to the thrashing.
+[35:31] Byungkwan Jung: Now, uh...
+[35:35] Byungkwan Jung: Now, in now, let's have a look at and look at the assumption of the working set model that the operating system knows exactly which page belongs to each process's working set.
+[35:49] Byungkwan Jung: But...
+[35:51] Byungkwan Jung: No, no, no, we talked about, I'm sorry, we talked about the assumption, we talked about that, how do these working set sizes work within the assumption that the operating system knows exactly which page belongs to the each process of the working set. Now, in the actual practice,
+[36:10] Byungkwan Jung: This is not as simple as it sounds. The operating system cannot examine every memory reference, because that would introduce enormous overhead. So, instead, hardware provides assistance through the reference bits, or known as use bits, whenever CPU accesses a...
+[36:31] Byungkwan Jung: Page, the hardware automatically sets a page reference bit, and the operating system periodically examines that reference bits at fixed time intervals. After recording these information, it clears the bit and begins another observation period over time.
+[36:50] Byungkwan Jung: This creates approximate history of which page has been used recently.
+[36:57] Byungkwan Jung: Of course, if you look at closely, it also introduces, the slide also introduces the concept of the timer interrupt. At regular interval, the timer interrupts the CPU and allows the operating system to examine the current reference bits.
+[37:16] Byungkwan Jung: Pages that continue to receive reference remain part of the working set. Pages that have not been referenced for several intervals gradually leave the working set. Notice that this approach is only an approximation. The operating system cannot determine exact.
+[37:37] Byungkwan Jung: Sequence of every memory reference, but it obtains information that is sufficiently accurate while keeping the overhead relatively low. This balance between the accuracy and efficiency is one of the recurring themes.
+[37:56] Byungkwan Jung: in operating system design.
+[38:04] Byungkwan Jung: Now, let's have a look at this pagefall frequency.
+[38:10] Byungkwan Jung: this page fault frequency known as PFF. So rather than explicitly calculating the working set, the operating system simply monitors how often page fault occurs. The idea is straightforward. Suppose a process experiences high page fault rate.
+[38:30] Byungkwan Jung: This usually indicates that the process does not have enough page frames. Therefore, operating system allocates additional frame to that process.
+[38:42] Byungkwan Jung: Now, consider the opposite situation.
+[38:47] Byungkwan Jung: If a process experiences very few page faults, it may have more memory than it actually needs. In that case, operating system can safely remove some of its frames and assign them to other processes.
+[39:05] Byungkwan Jung: So, the goal here is to keep the page fault rate within an acceptable range. This approach is often easier to implement than maintaining an explicit working set, because operating system only needs to monitor page fault statistics rather than...
+[39:23] Byungkwan Jung: Tracking recent memory references.
+[39:28] Byungkwan Jung: This figure illustrates the relationship between the page fault frequency and the frame allocation. Let's have a look at the graph. So you can see that x-axis represents the number of the page frames allocated to a process.
+[39:47] Byungkwan Jung: Over time, and I'm sorry, so you can see that. OK, wait, wait a second.
+[39:56] Byungkwan Jung: So we have the x-axis as a page fault rates, and then we have a time that represents, that will show that how the number of page frames are allocated during this time. And when a process receives only a few frames,
+[40:16] Byungkwan Jung: the page fault rate is very high because important page cannot remain in a memory. As more frames are allocated, the page fault rate decreases repeatedly, and eventually the curve begins to level off. Beyond the certain.
+[40:35] Byungkwan Jung: Point the giving the process additional frame produces a very little improvement because its working sets already fits in the memory, so there are two important thresholds: the upper threshold.
+[40:55] Byungkwan Jung: If the page fault is rising above the upper threshold, I'm sorry, so this is the, I'm sorry, this is the work one that we have to look here. So you can see that we have the upper threshold and the lower bound here, that you can see the number of frames as it increases, and you can see that how the page fault rates are decreasing.
+[41:19] Byungkwan Jung: You can see that these upper threshold and lower threshold are for the page fault rates, so that if we have the page fault rate goes below the lower threshold, the process may using more frames than are necessary.
+[41:36] Byungkwan Jung: So, the operating system will be continuously adjusting the frame allocation to keep process up, keep each process operating between these two limits. Here, we have these working, we have these page fault rates, and then we have the
+[41:56] Byungkwan Jung: Time here, we can we see that the working set changes over time, and these peak and valleys are also existing over time, because when you are considering there is a page fault of frequency using those upper bound and the lower bound and its characteristics about the.
+[42:17] Byungkwan Jung: being in an acceptable zone, you can see that we are seeing a bigger, as a time goes, you will eventually see that the system will be reallocating those frames, reallocating the frames to a processes. Therefore,
+[42:36] Byungkwan Jung: that you will be having the number of frames increase over time, which means that you will be having very low, very low, very low page fault rates for some time until when if it falls below to if and then of course.
+[42:56] Byungkwan Jung: That you will have another working set that brought it in, and also that size of the working set will be also changing, which means that the more it gets changed during it gets changed over time, that means that needed a number of the number of the frames are.
+[43:15] Byungkwan Jung: Differing, therefore, the page faults may also rise, or let's say that another working set has brought it in. That means that the page fault rate will be increasing because you need to have a page fault to bring in the data once again, so the number of frames are required more.
+[43:35] Byungkwan Jung: Two.
+[43:36] Byungkwan Jung: relieve the page fault rates like what you saw earlier. Therefore, that you eventually see that the lower page fault rates for the working sets for as the time goes by.
+[43:53] Byungkwan Jung: Next, we now move into the different application of a virtual memory called memory map files. Normally, applications read files using system calls with the read and the write using the write function. Each operation requires copying data between the file system and the application's memory.
+[44:14] Byungkwan Jung: Memory mapping provides a much more efficient approach. Instead of explicitly reading the file, the operating system maps the file directly into the process's virtual memory space. So, program's perspective, the file simply appears to be a...
+[44:33] Byungkwan Jung: To be another region of the memory, the application accesses the file using ordinary memory operation, and no special read or write functions are required after mapping has been established. The operating system automatically loads file pages into memory.
+[44:52] Byungkwan Jung: as they are referenced. If the applications modifies a mapped region, the operating system eventually rewrites those modified pages back to disk.
+[45:14] Byungkwan Jung: So...
+[45:16] Byungkwan Jung: Okay, we are having this memory memories. You can see that with the process A's and the process B's, they will be having their own mapped files that are in the differently, but where are they actually focusing on? Where are they actually looking at?
+[45:38] Byungkwan Jung: They are actually pointing at the data that are stored in the physical memory, even though in the virtual memory they are storing in a different ways. So, these share memories with the memory mapped input and output, you can see that you can literally see that how...
+[46:00] Byungkwan Jung: The files are allocated to the two or more different processes in a virtual locations whenever they are needed in those two different processes or more for the shared memories in the Windows APIs.
+[46:21] Byungkwan Jung: I will be, I will leave that out for the for you to have a read, and for allocating a kernel memory, let's have a look at here: the operating system kernel has very different memory parameter from the ordinary user program, like...
+[46:40] Byungkwan Jung: is treated, it is, it is, well, if you can see that it is treated differently from the user memory, it has been written like that, but why? Because user processes typically allocate memory in pages using virtual memory. The kernel, however, frequently
+[46:58] Byungkwan Jung: frequently allocates many small objects like PCBs, file descriptors, like, and then node structures, network buffers, and more, and the data structures and more.
+[47:15] Byungkwan Jung: The kernel memory is often allocated from the free memory pool. So instead of searching all physical memory every time, the operating system maintains a pool of available memory specifically for the kernel users. So unlike the user program that often allocates pages,
+[47:37] Byungkwan Jung: Kernel structures may require only a few bytes or a few kilobytes. Finally, some kernel memories must be physically contiguous. For example, like direct memory access, direct memory access controllers transfer data.
+[47:56] Byungkwan Jung: directly between hardware devices and the physical memory. These devices often require memory to exist as the one continuous physical block. Virtual memory alone cannot satisfy this requirement because virtual pages may be scattered throughout the physical memory.
+[48:18] Byungkwan Jung: So for these reasons, operating system use specialized kernel memory allocation technique such as buddy system and slap allocator.
+[48:29] Byungkwan Jung: So, here we have a buddy system. We will not look at the we will not look at the slab allocator in a detail, but let's try to have a look at the buddy system. So, the first kernel memory allocation technique, the buddy system, the goal of it
+[48:48] Byungkwan Jung: is to allocate contiguous physical memory quickly while keeping fragmentation under control.
+[48:56] Byungkwan Jung: Memory is allocated from fixed size segment consists of physically contiguous pages. The body system uses a power of a two allocator, which means that every memory has a size such as 4 kilobytes, 8 kilobytes, 16 kilobytes, 32, 64,
+[49:15] Byungkwan Jung: 128 and 256. Whenever a request arrives, the operating system rounds the request up to the next power of the two. So here in the slide, where the kernel requests at 21 kilobytes,
+[49:34] Byungkwan Jung: there's no 21 kilobytes of block. So instead, operating system allocate 32 kB block because it is the smallest of power of two that can satisfy the request. Suppose only one to 156 kB block is available.
+[49:54] Byungkwan Jung: The operating system repeatedly divides that block into two equal halves until it reaches the desired size. Each pair of equal sized blocks is called bodies, which gives the algorithm its name.
+[50:17] Byungkwan Jung: Here, we are looking at the splitting process step by step. We begin with the 1256 kilobytes memory block. Operating system divides it into 128 kilobytes blocks, which is labeled as the A
+[50:35] Byungkwan Jung: Left and AR.
+[50:38] Byungkwan Jung: Suppose 128 is too large, then operating system splits one of those blocks again to 64 kB blocks, which is labeled B left and B right. If it is too large, then it is halved again as a 32 kB.
+[50:58] Byungkwan Jung: each known as C left and C right. You can see that now that how they are halved together.
+[51:08] Byungkwan Jung: When memories are, so notice the vantage listed below. When memory is released, if both body blocks are free, they can immediately be merged back together into one large block. This process is called coalescing.
+[51:27] Byungkwan Jung: allows large contiguous memory blocks to be recreated automatically. However, we also have this small problem, which is fragmentation. You know what the fragmentation is since we covered that in the previous chapters.
+[51:46] Byungkwan Jung: Although body systems reduce the external fragmentation, it still creates internal fragmentation. You know why we said exactly what we are providing the block that fits the original size, right? So we are literally giving an.
+[52:04] Byungkwan Jung: Extra, extra, extra memory space by meeting the block that is power of the two.
+[52:18] Byungkwan Jung: Here, you are seeing the figure that summarizes the entire body system. So this is exactly what we spoke of, how the 256 is divided into the 128 and 128 is divided to the 64 and the 64 is divided into the 32s.
+[52:40] Byungkwan Jung: Of course, we have this slab allocator, which is alternative strategy, which is more, which is a one or more physical, is a one or more physically contiguous pages. I'll leave this out to the rest of the sections, because this is a very related to.
+[53:00] Byungkwan Jung: The other operating systems, and for that I will have these parts, I will have these parts have you guys read, so of course I will not add, I will not sections, I will not, I will not try to have any of the questions that comes from the sections that I have not.
+[53:20] Byungkwan Jung: covered, so please do not worry. So we will be having a additional or additional recordings in a soon, and then I will have them posted in a very soon. All right, so thank you all and I'll see you guys in the next lecture.

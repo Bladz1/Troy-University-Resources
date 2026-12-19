@@ -474,7 +474,7 @@ Câu chuyện ở nửa sau, trong tuyến tình cảm của tôi, không phải
 > i know i could have been stronger tonight  
 > 
 > i've looked for love but there's a space inside my mind  
-> Where i keep on missing you  
+> where i keep on missing you  
 > i keep on missing you  
 > if you've seen enough  
 > know that i'll be right here  

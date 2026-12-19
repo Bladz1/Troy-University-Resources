@@ -186,7 +186,7 @@ Và cuối cùng, ngày đó cũng tới...
 >drunk in your benz  
 >drivin’ home under the influence  
 >you scared me to death  
->but I’m wasting my breath  
+>but i’m wasting my breath  
 >because you only listen to your fucking friends  
 >i don’t relate to you  
 >i don’t relate to you, no  

@@ -118,6 +118,8 @@ enough intro, get started…
 
 ---
 
+**some lonely days**
+
 Okay, hãy tua ngược vào thời điểm sau khi thi xong, ngày 9/7 năm ấy. Tôi cũng chính thức thi xong môn cuối cùng, theo tôi nhớ là môn Toán thì phải, vào buổi chiều. Cảm giác lần cuối nhìn thấy crush giống như đang đứng ở hai phía của một biên giới: một bên là tương lai vô định, bí ẩn nhưng tự do; một bên là quá khứ dần nuốt chửng tia hy vọng cuối cùng. Tôi mang một tâm trạng khó tả. Một mặt là sự giải thoát khi lần đầu vươn hai tay lên bầu trời đầy nắng. Mặt khác là sự tiếc nuối khi không thể nói lời tạm biệt với người mình thương. Cảm xúc bâng khuâng ấy đặt một dấu chấm hết cho chuỗi ngày cũ: sau hôm nay, tôi sẽ không còn phải vác bản mặt chán nản tới trường nữa, và cũng sẽ không có kẻ nào lấy chuyện đời tư của tôi ra làm trò đùa nữa, vì từ giờ tôi hứa sẽ không xuất hiện thêm một lần nào. Tôi mang tâm trạng ấy về nhà, không nói gì với gia đình, cũng không ăn mừng hay khóc lóc. Tôi chỉ thấy nhẹ nhõm vì cuối cùng mình đã có thể hít thở và nhìn bầu trời mà không rơi một giọt nước mắt nào. Tôi gọi đó là bình yên, dù nó đi kèm với sự cô đơn và ngắn ngủi…
 
 Việc đầu tiên tôi làm ngay khi đặt chân về nhà không phải là xem giải đề, phân tích phổ điểm hay ngồi vào bàn học, mà là… dọn ngay kệ sách. Đáng ra tôi sẽ để việc đó sang ngày hôm sau, nhưng thực sự, thi xong, nhìn đống đề thi và sách vở quái quỷ đã tước đoạt thời gian của mình, tôi thấy cực kỳ ngứa mắt. Tôi phải dọn chúng và bán giấy vụn càng sớm càng tốt. Tâm trạng của tôi khi ấy vừa được giải phóng nhưng cũng đầy phẫn uất. Tôi không chần chừ một giây nào vì không thể chịu nổi những ký ức ùa về mỗi khi nhìn thấy chúng. Đáng ra tôi có thể khóc, nhưng thay vào đó, tôi quyết liệt dọn tới cùng, trả lại mặt bàn học sạch bóng. Đó là việc đầu tiên tôi thấy mình cần làm—cũng giống như ở hiện tại, tôi cần cho mình thời gian nhìn lại mọi chuyện, dọn sạch tàn dư và chuẩn bị cho một cuộc chiến dài hơi để chống lại những ảnh hưởng tiêu cực từ quá khứ. Nghĩ lại, thật khó để hình dung về một cuộc sống không có điểm số, nhất là khi mình còn đang ở trạng thái lưng chừng. Mới thi xong, chưa biết điểm, tâm lý vẫn phải hết sức đề phòng, không dám chủ quan lơ là. Dẫu vậy, ít nhất thì sự cởi trói về mặt tinh thần cũng là một phước lành cho trái tim mang đầy vết xước. Dù kết quả có ra sao, tôi đã không còn hối hận khi nghĩ về nó…
@@ -125,6 +127,8 @@ Việc đầu tiên tôi làm ngay khi đặt chân về nhà không phải là 
 Ngày hôm sau, tôi dậy muộn hơn thường ngày, cũng phải 7 rưỡi. Xin nói thêm là trong suốt 3 năm học căng như dây đàn, tôi không có thời gian nghỉ ngơi đúng nghĩa, toàn học tới 2 giờ sáng rồi phải dậy lúc 6 giờ kém. Vì thế, những ngày hậu thi cử giống như một sự giải thoát thực sự — giống như ở hiện tại, chỉ có 2 ngày cuối tuần tôi mới có thời gian dành cho bản thân sau 5 ngày guồng quay công việc. Việc không phải dậy sớm giúp đầu óc tôi tỉnh táo, sức khỏe thể chất và tinh thần cải thiện rõ rệt khi không còn phải luống cuống chuẩn bị hàng đống đồ đạc chỉ để tới lớp. Vì đã thoát khỏi guồng quay ôn thi nhưng vẫn chưa thể hoàn toàn an tâm khi điểm số còn là ẩn số, những ngày đầu tiên sau kỳ thi, tôi không biết phải làm gì và học gì tiếp theo. Một ngày lướt mạng xã hội, ngoài việc chẳng nhận được thông báo nào, tôi chỉ lướt trúng mấy bài viết về phổ điểm, những vẻ mặt tiếc nuối khi kết quả không như kỳ vọng, hay lời bàn luận của mấy chuyên gia giáo dục về tính phân hóa của những đề thi vốn chẳng phục vụ gì cho nhu cầu học tập thực tế ở đại học. Đến lúc đó, tôi nhận ra cái guồng quay mà trước giờ mình vẫn vận hành nay đã dừng hẳn, dù tôi chưa thể thoát ra khỏi quán tính tâm lý của nó ngay lập tức. Thứ tôi cần lúc này là tìm những thói quen mới, những ý tưởng mới trong giai đoạn lưng chừng này—một khoảng thời gian ngắn ngủi nhưng cần thiết để bắt đầu một hành trình bí ẩn khác...
 
 ---
+
+**new life emerged**
 
 Và thật sự đã có những thứ bắt đầu, từ một vài sự chán nản và mờ nhạt…
 
@@ -136,6 +140,8 @@ Còn về chuyện học, tôi vẫn âm thầm tìm tài liệu, đọc sách v
 Suốt hai tháng trời như thế, ngay cả vào sinh nhật crush trong tháng 7, tôi cũng không làm gì ồn ào mà chỉ âm thầm giữ niềm vui bên nỗi nhớ dịu dàng ấy, rồi dồn tâm trí cho những dự định đang chờ phía trước…
 
 ---
+
+**when i'm away from you, i'm happier than ever...**
 
 Nhưng điều thực sự thay đổi, đến vào gần cuối tháng 8 và diễn ra về sau, khi mà điểm dần hé lộ và tôi cũng dần đưa một chân khỏi nhà tù đã phá hủy cuộc sống của chính tôi…
 
@@ -219,6 +225,8 @@ Nhưng, kể cả tôi có phũ phàng tới đâu, tôi không hoàn toàn ghé
 Tôi vẫn muốn nói là, rời đi là một chuyện, còn vượt qua được chính hồi ức buồn ấy, lại là một chuyện khác, thậm chí là khó khăn hơn rất nhiều, vì đó là chuyện tái hòa nhập với xã hội khi cái lòng tin cho nó đã hoàn toàn tan vỡ và biến dạng, nhưng dù sao, tôi cũng đã bảo vệ được mình và cũng là lần đầu tiên tôi hành động vì mình, không phải vì cái danh hão mà người khác ép tôi phải nhận...
 
 ---
+
+**bittersweet days in 2021**
 
 Còn để nói về những gì xảy ra trong 3 tháng đầu, tôi sẽ chỉ nói về cá nhân và không đả động nhiều đến chuyện tập thể lớp - vốn đã được nhắc đến rất nhiều ở phần phụ lục đầu tiên. Việc đầu tiên tôi làm là vô hiệu hóa mạng xã hội trong một khoảng thời gian đủ lâu, dĩ nhiên là vẫn phải liên lạc với lớp đại học của mình. Tôi nghĩ điều khó khăn nhất sau một hồi ức tệ, đó là việc tìm lại hướng đi và tin tưởng người khác. Người ta khi đó ăn mừng về chuyện đỗ đại học, tôi chọn cách thoát ra khỏi ảo tưởng ấy và phải trả lời câu hỏi về chuyện đại học, rằng tôi nên hành xử như thế nào để thảm kịch đó không xảy ra lần nữa. Tôi không có nhiều người bạn để chia sẻ, và cũng chỉ có thể nhìn lại mọi chuyện một mình, thậm chí là cả bố mẹ, tôi cũng tạm thời giữ khoảng cách sau những biến cố mà tôi từng trải qua - vì tôi cần một khoảng lặng nhiều hơn là một ảo tưởng.…
 

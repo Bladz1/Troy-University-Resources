@@ -775,7 +775,7 @@ và tôi chẳng nghĩ, sau những niềm vui ấy là sự suy sụp và tra t
 
 nó quá ngắn để viết thành một câu chuyện, nhưng đủ day dứt để nhìn lại….
 
-tôi ước bản thân mình đã có thể nói lời từ biệt ấy và không phải mang theo những day dứt ấy tới hiện tại….
+tôi ước bản thân mình đã có thể nói lời từ biệt ấy và không phải mang theo những day dứt tới hiện tại….
 
 # long depression…
 

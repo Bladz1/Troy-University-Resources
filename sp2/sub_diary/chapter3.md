@@ -222,7 +222,7 @@ thật ra, chính tôi cũng mới hiểu gần đây thôi và… tôi nên vi�
 </details>
 
 <details>
-    <summary><strong>begin again…</strong></summary>
+    <summary><strong>why why why</strong></summary>
 
     
 ![run.jpg](./chap3/run.jpg)

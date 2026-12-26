@@ -1,0 +1,129 @@
+Byungkwan Jung: Byungkwan Jung started transcription
+[0:07] Byungkwan Jung: Hello everyone. Today we are going to proceed to the chapter 18. So please note that this chapter we are not going to go cover the every section of the textbook. I mean we have like.
+[00:23] Byungkwan Jung: Guys here, but we are not gonna cover everything, so we are gonna be covering up to the the building blocks that that you see in the this the overview here. So, so let's start. So, this chapter is about the virtual machines.
+[00:42] Byungkwan Jung: also known as VMs.
+[00:44] Byungkwan Jung: Virtualizations, and we talked a little bit about the virtualization in the previous chapter. So virtualization has transformed the way that we deploy the operating system, managing the servers, developing softwares, and cloud services, everything.
+[01:03] Byungkwan Jung: So instead of dedicating 1 physical computer to A1 operating system, virtualization allows single physical computer to run multiple operating systems simultaneously.
+[01:15] Byungkwan Jung: Each operating system believes its own entire machine, it owns an entire machine, even though all of them are actually sharing the same hardware.
+[01:26] Byungkwan Jung: So throughout this chapter, you will learn about how these virtual relations will work, and we'll look at if we have some time. I mean, I think that we'll be all looking up to the building blocks. And then probably for the rest of the session, I think that you can have a look by yourself.
+[01:46] Byungkwan Jung: Hey, just give me one second.
+[01:53] Byungkwan Jung: Yeah, there it is. OK.
+[01:56] Byungkwan Jung: So, let's go straight to the overview.
+[02:02] Byungkwan Jung: So, here we have the fundamental ideas behind the virtualizations. The main concept is that the main concept of the virtualization is that the abstract it is a virtualization is about the abstracting the hardware of 1 physical computer into several.
+[02:21] Byungkwan Jung: Independent execution environment - a lot of words, but think of it as adding another software layer between the hardware and the operating system. So, unlike the layered operating system structure that we have studied previously, this layer creates multiple virtual computers, so they each...
+[02:41] Byungkwan Jung: Virtual computers behaves as if they were completely separate physical machine, so here.
+[02:50] Byungkwan Jung: There are some several components that we have to look. The host is referring to the actual physical computer. This includes the processors, memory, storage devices, and the network hardware. Virtual Machine Manager, or VMM, is also known as a hypervisor.
+[03:10] Byungkwan Jung: Its job is to create, manage, and execute virtual machines while presenting each guest with hardware that appear identical to the physical machine. And then we have guest. Guest is a virtual system created by the hypervisor.
+[03:29] Byungkwan Jung: In most cases, guest is an entire operating system such as Windows, Linux, or other operating systems. One big advantage of the virtualization is that a single physical machine can run on multiple operating systems at the same time.
+[03:49] Byungkwan Jung: The figure that shows the relationship between the application, operating system, and virtual machine, and the hardware. So, in a traditional computer system that is on the that is the left side, normally applications communicated with the operating system.
+[04:07] Byungkwan Jung: An operating system directly manages the hardware, right? We have the processes that access the kernel and like that.
+[04:16] Byungkwan Jung: But...
+[04:18] Byungkwan Jung: If we look at the virtualized model, so we are having the operating systems to communicate directly with the hardware. The virtual machine manager sits between the hardware and all guest operating systems. Each guest operating system runs
+[04:37] Byungkwan Jung: inside its own virtual machines. Notice that every guest still contains its own applications, system libraries, kernel, and the device developer.
+[04:48] Byungkwan Jung: From the guest operating systems perspective, nothing has changed. It believes it has complete control of the processor, memory, storage devices, and the network hardware. In reality, the hypervisor is coordinating access to the underlying physical resources.
+[05:08] Byungkwan Jung: So here we have the implementation of the events.
+[05:15] Byungkwan Jung: So we have these major types of these hypervisors.
+[05:19] Byungkwan Jung: Of the first is type 0. Type 0 is, unlike its ordinary software, is that type 0 virtualization is implemented directly in hardware or the firmware, like IBM logical partitions, like LPARs and Oracle LDOMs.
+[05:41] Byungkwan Jung: Next is Type 1 Hypervisor. Type 1 Hypervisor runs directly on the hardware without requiring host operating system. This includes VMware ESX, joint SmartOS, and Citrix Send Server.
+[06:02] Byungkwan Jung: There are some of these variations of the hypervisor, but not type one.
+[06:08] Byungkwan Jung: Uh, like there are some general purpose operating system that provides type 1 virtualization feature.
+[06:17] Byungkwan Jung: And then, of course, we have the Type Two. Type Two runs as an ordinary application on top of an existing operating system. This includes VMware Workstations, VMware Fusion, Oracle Virtual Box, and a Parallels Desktop.
+[06:36] Byungkwan Jung: Next, we have the other variations, starting with the power virtualization. Like traditional virtualization, the guest operating system is modified so that it can cooperate directly with the hypervisor, because the guest and the hypervisor work together.
+[06:55] Byungkwan Jung: Virtualization overhead is reduced, and the performance is improving. Next is programming environment virtualization, so rather than virtualizing the hardware, this approach creates a specialized execution environment for applications. This includes Java Virtual Machines.
+[07:14] Byungkwan Jung: and Microsoft.NET Common Language Runtime. Another is emulation.
+[07:21] Byungkwan Jung: So we have emulators here. Unlike the virtualizations, emulators allow software written for one processor architecture to execute on an entirely different processor architecture. Like, for instance, application compile for one CPU family can run on the other through the instruction translation.
+[07:44] Byungkwan Jung: Lastly, we have application containment. Although not technically virtualization, technologies such as Oracle Solaris Zones, BSD Jails, and IMX AIX WPARS isolate application from one another.
+[08:03] Byungkwan Jung: This improves security, simplifying the management, and provides virtualization-like behavior while sharing a single operating system kernel.
+[08:16] Byungkwan Jung: So let's have a look at the history of these virtual machines. Virtualization is not actually a new idea. It appeared back in 1972 when IBM introduced virtualizations on its large mainframe computers. At the time, organizations wanted multiple users to share
+[08:37] Byungkwan Jung: same expensive hardware efficiently. So IBM developed a software that allows several independent operating systems to run simultaneously. Researchers later formalized virtualization using three important characteristics, which first is the virtual machine.
+[08:56] Byungkwan Jung: Must provide environment that is essentially identical to the original hardware. Second, application should experience only small performance decrease compared with running indirectly on the physical hardware. Third, Virtual Machine Manager must remain in complete control of...
+[09:16] Byungkwan Jung: all system resource. These principles continue to define virtualization today. In the 90s, personal computer became powerful enough to support virtualizations efficiently. Companies such as VMware and the Zen project developed technologies that are still widely used today.
+[09:38] Byungkwan Jung: Since then, virtualization has expanded repeatedly, now forms a foundation of the cloud computing.
+[09:47] Byungkwan Jung: Here, we see the many reasons of the virtualization that has become so popular.
+[09:54] Byungkwan Jung: One major benefit is isolation. Each virtual machine is isolated from both the host and the other virtual machines. For example, if one virtual machine becomes infected with the malware, the infection is less likely to spread to the others.
+[10:13] Byungkwan Jung: Virtual machines also support controlled resource sharing through shared folders, network communications, and shared storages.
+[10:24] Byungkwan Jung: Another powerful feature is its ability to freeze or suspend a running virtual machine. The entire state of the virtual machine, including memory and processor state, can be saved and resumed later.
+[10:39] Byungkwan Jung: Virtualization also supports snapshots. Snapshot reports the complete state of the virtual machine at a specific moment. If a software installation fails or experiment causes a problem, the administrator can restore the virtual machine to the earlier snapshot. Some hypervisors.
+[10:59] Byungkwan Jung: even support multiple snapshots, allowing several recovery points. Finally, virtualization supports cloning.
+[11:08] Byungkwan Jung: A clone creates an exact copy of the existing virtual machine, which is very useful for operating system research, software development, testing environments, and classroom laboratories where many identical systems are needed.
+[11:30] Byungkwan Jung: And another that we also look at is the templating.
+[11:35] Byungkwan Jung: Instead of installing an operating system and application repeatedly, administrators create one master virtual machine containing the operating system, software, and configuration. This master image becomes a template for which many...
+[11:54] Byungkwan Jung: Identical virtual machines can be created quickly.
+[11:58] Byungkwan Jung: Another is live migration. Live migration allows running virtual machines to move from one physical server to another without interrupting user access. Users often never realize that the migration...
+[12:18] Byungkwan Jung: is awkward. This capability is extremely valuable for hardware maintenance, load balancing, and improving system reliability. Finally, notice the last point below. So when these virtualization features are combined,
+[12:37] Byungkwan Jung: with the automated APIs that create the virtual machines, configure storages, and manage networking, we obtain what is now called cloud computing.
+[12:49] Byungkwan Jung: Modern cloud providers, such as Amazon Web Service, Microsoft Azure, and the Google Cloud Platform, rely heavily on the virtualization technologies to create and manage thousands of virtual machines dynamically.
+[13:08] Byungkwan Jung: Now, we look into the building blocks.
+[13:11] Byungkwan Jung: Let's see how the virtual machines are actually built. One of the biggest challenges in the virtualization is creating an environment that behaves exactly like the underlying hardware. Remember, every guest operating system believes it owns the processor.
+[13:31] Byungkwan Jung: memory, and the hardware devices. Hypervisor must create this illusion while multiple guests share the same physical computer.
+[13:43] Byungkwan Jung: Notice the first here, creating the exact duplicate of physical machine is actually very difficult. This becomes especially challenging when processors support only the traditional dual mode operation, which means the user mode and the kernel mode only.
+[14:02] Byungkwan Jung: Here.
+[14:05] Byungkwan Jung: But the second one, it tells why the virtualization become easier over time. Modern processor includes dedicated hardware features specifically designed for virtualizations, making hypervisor both simpler and more efficient.
+[14:25] Byungkwan Jung: Virtual CPU, or VCPU, is what each guest operating system believes it has its own processors. Hypervisor represents a processor using virtual CPU, and the virtual CPU stores everything needed to represent guest processor state.
+[14:44] Byungkwan Jung: Including program coder, registers, processor flags, and execution mode. Whenever the hypervisor schedules the guest to run, it loads the virtual CPU state into the physical processor. When the guest stops running, processor state is saved back to the virtual CPU.
+[15:06] Byungkwan Jung: This is very similar to the context switching.
+[15:14] Byungkwan Jung: The first virtualization technique that we'll be looking in is the trap and emulate. So if we recall our memory about the operating system, we know that there are two processor modes, a user mode and a kernel mode. Applications execute in the user mode while the operating system executes in privileged instructions in the.
+[15:34] Byungkwan Jung: Turner mode.
+[15:35] Byungkwan Jung: So if we look at the virtual machine, each guest operating system believes it is running on the kernel mode. However, allowing several guest operating system to execute privileged instruction directly would be extremely dangerous. They could interfere with one another
+[15:56] Byungkwan Jung: Or even damage the host system, so instead, both the guest user mode and the guest kernel mode actually execute in the processor's real user mode. This creates 2 logical execution modes inside the virtual machine, so we have the virtual user mode, virtual kernel mode.
+[16:15] Byungkwan Jung: Both of these exist in Tally within the physical processor's user mode. Whenever the guest operating system attempts to a privileged instruction that would normally switch to a kernel mode, the processor instead generates A trap. The hypervisor intercepts the trap and performs the requested operations safely.
+[16:43] Byungkwan Jung: So, let's have a more of a closer look.
+[16:51] Byungkwan Jung: So how does a guest switch from the virtual user mode to a virtual kernel mode? The answer is trap. Suppose a guest operating system executes A privileged instruction. Since guest is actually running in a user mode, processor detects an illegal privileged instruction.
+[17:10] Byungkwan Jung: instruction and immediately generates a trap. Control is transferred to a hypervisor. The hypervisor carefully analyzes what the guest attempted to do. If the requested operation is legal, hypervisor performs that operation on behalf of the guest.
+[17:30] Byungkwan Jung: Once the operation completes, control returns to the guest, allowing executions to continue normally. This is what is trap and emulate, because the processor traps the instruction and hypervisor emulates its behavior.
+[17:48] Byungkwan Jung: Notice that normal application code runs almost at native speed because it does not require trapping.
+[18:01] Byungkwan Jung: However, guest kernel code executes more slowly because every privileged instruction generates a trap. This overhead becomes especially noticeable when multiple virtual machines are running simultaneously. Modern processors include...
+[18:20] Byungkwan Jung: Hardware virtualization support, virtualization support specifically to reduce the performance penalty.
+[18:30] Byungkwan Jung: So we have the figure that illustrates the trap emulate process. So I will not be going over the all the process once again. So you can see that how the guest user processes work. And then when a we have the when a kernel guest with a virtual virtual kernel.
+[18:51] Byungkwan Jung: The guest operating system is invoking any kind of privileged instructions. It will be generating the track and it will be working on the hypervisor. And hypervisor will emulate the action and update the virtual CPU and return the results.
+[19:14] Byungkwan Jung: Next, we are looking for a binary translation.
+[19:19] Byungkwan Jung: So, trap and emulate works well only if privileged instructions generates a trap. Unfortunately, early Intel 86 processors contained several instructions that violated this assumption.
+[19:37] Byungkwan Jung: Older interprocessors did not even did not have a clean separation between the privileged and the non-privileged instructions.
+[19:47] Byungkwan Jung: So, one of the examples is pop F function.
+[19:52] Byungkwan Jung: Which modifies processor's flag register?
+[19:56] Byungkwan Jung: When it is pop F is initiated or executed in the privilege mode, all flags are updated. When it is executed in the user mode, only sum did.
+[20:09] Byungkwan Jung: So, most importantly, no trap occurs. Since there's no trap generated, hypervisors never receives the control, making the trap and emulate impossible for these instructions. Because of a problem like this, researchers originally believed the virtualization of the x86
+[20:29] Byungkwan Jung: Processors could not be implemented efficiently.
+[20:35] Byungkwan Jung: That's why the binary translation that came up next and solved the problem for the problem of the processor instruction that fails to generate the trap. So the idea is surprisingly straightforward.
+[20:51] Byungkwan Jung: Although implementing it is extremely complex, so when a guest executes an ordinary user mode instructions, those instructions are run directly on their processor at full speed. However, the guest believes it is executing kernel code. The hypervisor carefully examines.
+[21:09] Byungkwan Jung: every instructions before allowing it to execute. Notice that.
+[21:16] Byungkwan Jung: Hypervisor reads a separate instructions ahead of a program counter. It analyzes each instruction individually. If the instruction is ordinary, it executes normally. If the instruction is one of the problematic instructions that cannot be safely virtualized,
+[21:36] Byungkwan Jung: hypervisor replaces it with completely different sequence of instructions that performs the same logical operations. In other words, original machine code is dynamically translated into safer version.
+[21:52] Byungkwan Jung: So, guests never notice, notice this, this.
+[21:57] Byungkwan Jung: Notice this modification.
+[22:07] Byungkwan Jung: Now let's have a look at the implementation of the binary translation. So rather than translating the entire operating system in advance, Hypervisor performs a dynamic translation. As a guest begins executing code, Hypervisor reads instructions, translate only those that requires modification,
+[22:30] Byungkwan Jung: And immediately executes the translated version, so it seems slow because it needs a translation, like, so the same, so, but fortunately, virtualization software uses an important optimization called translation caching. Once a block of instruction has been translated.
+[22:52] Byungkwan Jung: The translated version is stored in the memory. If the guest executes the same code again, hypervisor simply reuses the cache translation instead. So, for example, booting Windows XP is kind of old. It required approximately...
+[23:12] Byungkwan Jung: 950,000 instructions translations. Each translation required about 3 microseconds.
+[23:24] Byungkwan Jung: The total additional execution time was only about 3 seconds, representing approximately 5% slowdown compared with native execution.
+[23:36] Byungkwan Jung: This demonstrates how caching makes binary translation practical.
+[23:43] Byungkwan Jung: As you can see, this is a little bit different. The figure is a little bit different from the trap and emulate. We have exactly the same, but if you look at the guest operating system part, you'll see that VMM reads instructions and the special instructions.
+[24:01] Byungkwan Jung: Will be.
+[24:03] Byungkwan Jung: Catched and it will be translated translated into something that can be actually that execute execute safely and it will be updating it. There will be update to the CPU and it will be result returning the output to the guest.
+[24:27] Byungkwan Jung: So, we focus on the virtualizing the CPU, right? Memory management presents another major challenge. Remember that every guest operating system believes it completely controls its own page table. However, the hypervisor also needs a page table to manage the...
+[24:46] Byungkwan Jung: actual physical memory. So how can both be maintained simultaneously?
+[24:52] Byungkwan Jung: We have why we have the nested page tables to solve the issue. Each guest continues to maintain its own virtual page table exactly as if it owned the hardware.
+[25:07] Byungkwan Jung: Meanwhile, hypervisor maintains another level of the page table that maps the guest physical memory into the actual physical memory of the host. Whenever a guest modifies one of its page tables, the hypervisor intercepts that operation and updates the nested page tables accordingly.
+[25:29] Byungkwan Jung: This solution works correctly.
+[25:33] Byungkwan Jung: But there is a disadvantage. Because 2 levels of address translations are now required, translation local side buffer misses become more frequent and reducing the performance.
+[25:49] Byungkwan Jung: So modern processors, including dedicated hardware specifically designed to improve the virtual, include, I'm sorry, modern processors include the dedicated hardware specifically designed to improve virtualization.
+[26:06] Byungkwan Jung: Every virtualization system requires some hardware support; however, as processors provide more virtualization features, guest operating systems become faster, more stable, and easier to manage. Intel introduced a VTX virtualization extension in 2005.
+[26:26] Byungkwan Jung: and AMD introduced similar technology called AMD5 in 2006. These hardware extensions largely eliminated the need for the binary translation. Instead of relying on the software to emulate privileged instructions, processors now include
+[26:46] Byungkwan Jung: Additional execution mode specifically for the virtualization.
+[26:52] Byungkwan Jung: So we have this as a host mode and a guest mode. So hypervisor is executed in the host mode. Guest operating system executes in the guest mode. Whenever a guest attempts A privileged operation, the processor automatically transfers controls back to the hypervisor.
+[27:16] Byungkwan Jung: You can see the, so you can see the figure that shows how the nested page tables perform address translation inside the virtual machine. So, normally, an operating system performs A1 translation from the virtual address to the physical address. However, in this, however, in this virtualized environment,
+[27:37] Byungkwan Jung: There are actually 2 translations. First, guest operating system, guest operating system translates the guest virtual addresses into what it believes is a physical address. Remember, this physical address is only physical from the guest points of view.
+[28:00] Byungkwan Jung: It is actually called guest physical address. Next, the hypervisor performs a second translation. It maps the guest physical address to the actual machine physical address. So complete translation becomes guest virtual address to a guest physical address to a machine physical address.
+[28:23] Byungkwan Jung: This requires additional levels of page table lookup. Without the hardware assistance, this would increase memory access time considerably. So that's why modern processors include hardware supports for nested page tables, allowing both translations to occur much more efficiently.
+[28:42] Byungkwan Jung: Lee.
+[28:46] Byungkwan Jung: Times of a virtual machines and implementation. Well, I did say that we are going to go for the for up to the building blocks. I'll say that this is the end of the for the what we'll be looking in the the Chapter 18. The more in details for the Chapter 18,
+[29:06] Byungkwan Jung: You can definitely have a look for, you can definitely have a look in the textbook and also some of these PowerPoint slides.
+[29:17] Byungkwan Jung: I hope this helps you with the understanding of the virtualizations, that how those building blocks actually worked, and how the modern processors actually how overcome those virtualizations disadvantages, and how that the...
+[29:36] Byungkwan Jung: how the hardware support actually overcame all this. So that ends the Chapter 18, and we have covered all of the chapters needed for our final exam.
+[29:52] Byungkwan Jung: Final exam questions will be available starting will be starting available starting today.
+[30:02] Byungkwan Jung: So I will be having, I will have, I'm sorry, I'm sorry, it will be available starting tomorrow, I'm sorry. So it will be available and I will be make sure that I put in another announcement when that when that final exam is a final exam PDF is available.
+[30:21] Byungkwan Jung: Remember this once more. This is about what, this final exam is a take-home exam. There is no late submissions for this. You have to submit it by the deadline. Okay? So please work on that as soon as possible. You still have more, you still have days.
+[30:42] Byungkwan Jung: You still have up to the next week to get it done. So I think that, I think this is the, I think this is a long enough time for you to get that done.
+[30:53] Byungkwan Jung: So, that's the end of the all of the all of these lectures, and for the next week, which is the nine week, I will be having no lectures, but please do submit your assignments and extra credit works and discussion activities, and soon, I'm sorry, and soon.
+[31:13] Byungkwan Jung: And of course, don't forget your final exam. Thank you all, and I hope to see you guys in the other courses in the next semester. Thank you.
+Byungkwan Jung: Byungkwan Jung stopped transcription

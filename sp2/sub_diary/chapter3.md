@@ -232,7 +232,7 @@ thật ra, chính tôi cũng mới hiểu gần đây thôi và… tôi nên vi�
     <summary><strong>why why why</strong></summary>
 
     
-![run.jpg](./chap3/run.jpg)
+![run.jpg](./chap3/shawn_smile.jpg)
 
 > 
 > 
@@ -312,7 +312,7 @@ Trước trận đấu với EDG tầm 2 ngày, thì erde có nhận được ti
 
 ---
 
-Hoàn cảnh về trận đấu và bài hát là như thế, nhưng nếu xét trên cá nhân tôi thì câu chuyện còn lớn hơn chỉ là một tựa game hay bài hát thông thường. Đáng ra, tôi sẽ không viết riêng phần này, và “begin again” đã có thể dài hơn. Tuy nhiên, có một suy nghĩ nảy ra trong đầu tôi, nó không phải là việc có bắt đầu lại hay không, mà là một câu hỏi rằng chúng ta liệu có dám bắt đầu lại, và nếu mọi thứ không thể thành công thì liệu cố gắng có vô nghĩa, và xa hơn nữa, câu chuyện không dừng lại ở thất bại hay thành công, mà là sau những điều đó, ta sẽ nhìn về câu chuyện của chúng ta theo hướng nào. Nếu như chỉ nói riêng chuyện bắt đầu lại một đam mê thì có lẽ đã đánh giá quá nhẹ tình hình mà quên đi rằng thực tế rất khốc liệt. Thời gian thì như thể cạn kiệt dần, mà việc bắt đầu lại với một tâm lý đầy vết xước giống như cố gắng cứu sống một bệnh nhân mà khả năng sống sót không thực sự cao, hoặc là không thể chữa khỏi hoàn toàn. Buông bỏ kỳ vọng là một chuyện, nhưng liệu rằng, nếu không có kỳ vọng, thứ gì sẽ níu giữ ta??? Tôi trải qua câu hỏi đó trong một khoảng thời gian rất dài, lưu ý là rất dài, tìm kiếm đủ loại ý tưởng và cảm hứng, nhưng phải đến khi trải qua một cú sốc tâm lý ở hiện tại, nhìn về quá khứ, tôi dần thấy một tia sáng khác, cũng là một trong những cốt lõi của “spark of 13”..…
+Hoàn cảnh về trận đấu và bài hát là như thế, nhưng nếu xét trên cá nhân tôi thì câu chuyện còn lớn hơn chỉ là một tựa game hay bài hát thông thường. Đáng ra, tôi sẽ không viết riêng phần này, và “why why why” đã có thể dài hơn. Tuy nhiên, có một suy nghĩ nảy ra trong đầu tôi, nó không phải là việc có bắt đầu lại hay không, mà là một câu hỏi rằng chúng ta liệu có dám bắt đầu lại, và nếu mọi thứ không thể thành công thì liệu cố gắng có vô nghĩa, và xa hơn nữa, câu chuyện không dừng lại ở thất bại hay thành công, mà là sau những điều đó, ta sẽ nhìn về câu chuyện của chúng ta theo hướng nào. Nếu như chỉ nói riêng chuyện bắt đầu lại một đam mê thì có lẽ đã đánh giá quá nhẹ tình hình mà quên đi rằng thực tế rất khốc liệt. Thời gian thì như thể cạn kiệt dần, mà việc bắt đầu lại với một tâm lý đầy vết xước giống như cố gắng cứu sống một bệnh nhân mà khả năng sống sót không thực sự cao, hoặc là không thể chữa khỏi hoàn toàn. Buông bỏ kỳ vọng là một chuyện, nhưng liệu rằng, nếu không có kỳ vọng, thứ gì sẽ níu giữ ta??? Tôi trải qua câu hỏi đó trong một khoảng thời gian rất dài, lưu ý là rất dài, tìm kiếm đủ loại ý tưởng và cảm hứng, nhưng phải đến khi trải qua một cú sốc tâm lý ở hiện tại, nhìn về quá khứ, tôi dần thấy một tia sáng khác, cũng là một trong những cốt lõi của “spark of 13”..…
 
 >**“nếu như mọi thứ sụp đổ, tôi sẽ vẫn ở đó, đối diện và chiến đấu tới cùng, dù tôi có thể sẽ chết…”**
 > 

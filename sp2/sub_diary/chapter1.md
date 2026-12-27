@@ -301,6 +301,36 @@ Cuối năm lớp 7, đầu năm lớp 8, tôi từng hứa với bản thân tr
 
 **introduction…**
 
+> i don't know just how it happened  
+> i let down my guard...  
+> swore i'd never fall in love again  
+> but i fell hard...  
+>
+> guess i should have seen it coming  
+> caught me by surprise  
+> wasn't looking where i was going  
+> i fell into your eyes  
+>
+> you came into my crazy world  
+> like a cool and cleansing wave  
+> before i, i knew what hit me, baby  
+> you were flowing through my veins  
+>
+> i'm addicted to you  
+> hooked on your love  
+> like a powerful drug  
+> i can't get enough of  
+>
+> lost in your eyes  
+> drowning in blue  
+> out of control  
+> what can i do....  
+> i'm addicted to you  
+>
+> Avicii, Audra Mae - "Addicted To You" - "True"
+
+**for you, tim bergling, thanks for being a part of our beautiful childhood <3**
+
 À, giới thiệu chút về cô gái ở trong bức hình, đó là crush của tôi - cô gái mà tôi nói đến, tôi sẽ chỉ nói đến tên và ngày sinh, còn những info khác thì tôi xin không để lộ. Tên cô ấy là Ngọc Anh, 18 tháng 7. Bức hình chụp cũng khá dị - phần nào tôi thấy mình khôn, vì tôi không chụp chính diện mà chỉ một bên của khuôn mặt, và may mắn là ảnh khá mờ nên vừa đủ bảo mật để không bị coi là xâm phạm thông tin cá nhân. Một gợi ý nữa là cô ấy học ngay cái lớp cách lớp tôi một cái cầu thang, nên khoảnh khắc chạm mặt nhau diễn ra khá tình cờ và thường xuyên. Thật sự, tôi chả nghĩ là mình tự dưng lại thích một cô gái ở lớp bên sau hàng tá chuyện đã xảy ra khi ấy, nhưng đời đưa đẩy tôi đến những trải nghiệm của cái câu: “**ghét của nào trời trao của đó…**”.
 
 Để miêu tả về ngoại hình crush của tôi thì bạn chỉ cần nghĩ cô ấy giống như một cô chị lớp trên, hoặc trên hẳn một cấp học, kiểu nếu tôi lớp 8 thì cô ấy trông giống như đang học lớp 9 trở lên. Hơn nữa, kèm theo tính cách chị đại cục súc và giọng như một đứa con trai thì rất khó để nói rằng cô ấy là mẫu người mà tôi thích khi đó. Bạn biết là, những cô gái mà tôi từng thích trước crush của mình cũng phải là thuộc dạng nổi bật, lúc thì học vấn phải cao, lúc thì tính cách phải ngầu, lúc thì kiểu ai nhìn vào cũng thích,… cô ấy xuất hiện và khiến tôi thấy khó hiểu vì cô ấy đều không phù hợp lắm với tiêu chí mà tôi nghĩ khi đó. Nhưng có một thứ mà khiến tôi dần thay đổi suy nghĩ của mình, rất nhẹ nhàng, đó là những khoảnh khắc khi tôi và cô ấy chạm mặt trong những khoảnh khắc thường ngày, cách nhau một cái cầu thang và làm những thứ rất thường ngày, tôi nhận ra là ừ, cũng chẳng đến nỗi tệ. Tôi dần nhận ra rằng, một cô gái dù ngoại hình có không giống ai thì cũng là một người bình thường, và tôi nên suy nghĩ thoáng hơn về chuyện đó cũng như đối xử cho nó tử tế một chút. Nhưng, cái câu chuyện chúng tôi biết nhau lần đầu lại kéo trước lúc đi học, tầm tháng 7 gì đó…

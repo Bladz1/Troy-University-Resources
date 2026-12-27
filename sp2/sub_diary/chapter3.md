@@ -45,6 +45,13 @@ Tôi không biết con đường phía trước sẽ dẫn tới đâu. Nhưng l
 
 Có lẽ tôi nên thử khám phá những điều chưa biết về mình, một lần nữa…
 
+> singing radiohead at the top of our lungs  
+> with the boom box blaring as we're falling in love  
+> got a bottle of whatever, but it's getting us drunk  
+> singing here's to never growing up  
+>
+> Avril Lavigne - "Here's To Never Growing Up" - "Avril Lavigne"
+
 <details>
     <summary><strong>because i had you</strong></summary>
 

@@ -295,13 +295,43 @@ enough intro, start…
 
 Cuối năm lớp 7, đầu năm lớp 8, tôi từng hứa với bản thân trong thời điểm ấy là sẽ không để mình vướng vào bất cứ drama tình ái với bất cứ ai, hữu ý hay vô ý. Hai năm đầu cấp II, tôi từng thích không ít bạn nữ, nếu không muốn nói thậm tệ là “simp”. Ở trong trường, ngoài việc gặp khó để làm bạn, thì mấy chuyện tình duyên của tôi nó tiêu cực lắm và có lẽ, chính những trải nghiệm này mà sau khi đánh mất crush của mình, tôi đã không còn cảm nhận được niềm vui của mấy chuyện tình ái, hay những câu hỏi về mấy chuyện cưới xin (sau này tôi sẽ giải thích chi tiết hơn). Gặp bạn nào thì bạn ấy né như né tà, và cùng lắm thì chỉ có vài đứa bạn trong lớp là có giao tiếp - cũng chỉ là vấn đề học tập. Thật sự khó khăn để nghĩ về chuyện tình ái, cho đến giờ những khó khăn ấy vẫn hiện hữu trong cái cách tôi giao tiếp với mọi người. Tôi thì cố theo đuổi, cố tỏ ra như mình phù hợp với ai đó và cũng chán nản dần khi thấy cái khoảng cách giữa mình và họ dần rộng hơn. Xui xẻo hơn nữa, cái chuyện tôi thích một ai đó, thường bị phóng đại một cách quá tiêu cực và vô tình khiến ai đó khó xử. Vì cái trải nghiệm không vui ấy, nên ngay cả ở hiện tại, tôi cũng thừa biết rằng tôi không thể hòa hợp với ai đó cho dù cố gắng thế nào, và tôi cũng chỉ có một cách, đó là tập trung học, hòa hoãn với những mối quan hệ xung quanh và duy trì khoảng cách để tránh những hiểu lầm không đáng có. Có một quan điểm mà tôi thấy khá hợp lý, đó là thay vì phải cố gắng làm hài lòng một ai đó và ngược lại, thì mình nên tập trung trên những khía cạnh mà mình có thể làm tốt và cho mình một không gian cần thiết….
 
-Ừ, tôi đã xác định rõ, mình sẽ không bao giờ có một mối tình nào cả, chẳng ai để nhớ cả, xác định là đã trở thành ác quỷ trong mắt người khác, thế nhưng…, đến cái lúc tôi không cần tình yêu nữa, thì đã có một người khiến tôi muốn sống và đã thay đổi suy nghĩ của tôi rất nhiều. Và xa hơn, tôi cô đơn ở hiện tại, cùng một sự cô đơn, nhưng lý do đã khác: **vì chẳng có ai khiến tôi thoải mái như cô ấy cả…**
+Ừ, tôi đã xác định rõ, mình sẽ không bao giờ có một mối tình nào cả, chẳng ai để nhớ cả, xác định là đã trở thành ác quỷ trong mắt người khác, thế nhưng…, đến cái lúc tôi không cần tình yêu nữa, thì đã có một người khiến tôi muốn sống và đã thay đổi suy nghĩ của tôi rất nhiều. Và xa hơn, tôi cô đơn ở hiện tại, cùng một sự cô đơn, nhưng lý do đã khác: **vì chẳng có ai khiến tôi thoải mái như cô ấy…**
 
 ---
 
 **introduction…**
 
-À, giới thiệu chút về cô gái ở trong bức hình, đó là crush của tôi - cô gái mà tôi nói đến, tôi sẽ chỉ nói đến tên và ngày sinh, còn những info khác thì tôi xin không để lộ. Tên cô ấy là Ngọc Anh, 18 tháng 7. Bức hình chụp cũng khá dị - phần nào tôi thấy mình khôn, vì tôi không chụp chính diện mà chỉ một bên của khuôn mặt, và may mắn là ảnh khá mờ nên vừa đủ bảo mật để không bị coi là xâm phạm thông tin cá nhân. Một gợi ý nữa là cô ấy học ngay cái lớp cách lớp tôi một cái cầu thang, nên khoảnh khắc chạm mặt nhau diễn ra khá tình cờ và thường xuyên. Thật sự, tôi chả nghĩ là mình tự dưng lại thích một cô gái ở lớp bên sau hàng tá chuyện đã xảy ra khi ấy, nhưng đời đưa đẩy tôi đến những trải nghiệm của cái câu: “**ghét của nào trời trao của đó…**”.
+> i don't know just how it happened  
+> i let down my guard...  
+> swore i'd never fall in love again  
+> but i fell hard...  
+>
+> guess i should have seen it coming  
+> caught me by surprise  
+> wasn't looking where i was going  
+> i fell into your eyes  
+>
+> you came into my crazy world  
+> like a cool and cleansing wave  
+> before i, i knew what hit me, baby  
+> you were flowing through my veins  
+>
+> i'm addicted to you  
+> hooked on your love  
+> like a powerful drug  
+> i can't get enough of  
+>
+> lost in your eyes  
+> drowning in blue  
+> out of control  
+> what can i do....  
+> i'm addicted to you  
+>
+> Avicii, Audra Mae - "Addicted To You" - "True"
+
+**for you, tim bergling, thanks for being a part of our beautiful childhood <3**
+
+À, giới thiệu chút về cô gái ở trong bức hình, đó là crush của tôi - cô gái mà tôi nói đến, tôi sẽ chỉ nói đến tên và ngày sinh, còn những info khác thì tôi xin không để lộ. Tên cô ấy là Ngọc Anh, 18 tháng 7. Bức hình chụp cũng khá dị - phần nào tôi thấy mình khôn ngoan, vì tôi không chụp chính diện mà chỉ một bên của khuôn mặt, và may mắn là ảnh khá mờ nên vừa đủ bảo mật để không bị coi là xâm phạm thông tin cá nhân. Một gợi ý nữa là cô ấy học ngay cái lớp cách lớp tôi một cái cầu thang, nên khoảnh khắc chạm mặt nhau diễn ra khá tình cờ và thường xuyên. Thật sự, tôi chả nghĩ là mình tự dưng lại thích một cô gái ở lớp bên sau hàng tá chuyện đã xảy ra khi ấy, nhưng đời đưa đẩy tôi đến những trải nghiệm của cái câu: “**ghét của nào trời trao của đó…**”.
 
 Để miêu tả về ngoại hình crush của tôi thì bạn chỉ cần nghĩ cô ấy giống như một cô chị lớp trên, hoặc trên hẳn một cấp học, kiểu nếu tôi lớp 8 thì cô ấy trông giống như đang học lớp 9 trở lên. Hơn nữa, kèm theo tính cách chị đại cục súc và giọng như một đứa con trai thì rất khó để nói rằng cô ấy là mẫu người mà tôi thích khi đó. Bạn biết là, những cô gái mà tôi từng thích trước crush của mình cũng phải là thuộc dạng nổi bật, lúc thì học vấn phải cao, lúc thì tính cách phải ngầu, lúc thì kiểu ai nhìn vào cũng thích,… cô ấy xuất hiện và khiến tôi thấy khó hiểu vì cô ấy đều không phù hợp lắm với tiêu chí mà tôi nghĩ khi đó. Nhưng có một thứ mà khiến tôi dần thay đổi suy nghĩ của mình, rất nhẹ nhàng, đó là những khoảnh khắc khi tôi và cô ấy chạm mặt trong những khoảnh khắc thường ngày, cách nhau một cái cầu thang và làm những thứ rất thường ngày, tôi nhận ra là ừ, cũng chẳng đến nỗi tệ. Tôi dần nhận ra rằng, một cô gái dù ngoại hình có không giống ai thì cũng là một người bình thường, và tôi nên suy nghĩ thoáng hơn về chuyện đó cũng như đối xử cho nó tử tế một chút. Nhưng, cái câu chuyện chúng tôi biết nhau lần đầu lại kéo trước lúc đi học, tầm tháng 7 gì đó…
 
@@ -393,7 +423,7 @@ Kể ra thì nhiều, nhưng nếu xét thứ nổi bật nhất ở mình khi �
 >
 > Shawn Mendes - "It'll Be Okay"
 
-Hành trình hai năm ấy với hàng tá câu chuyện, giờ đã lùi xa tròn một thập kỷ. Nếu gom hết thảy chi tiết, dòng hồi tưởng này sẽ trở nên lan man. Điều tôi nhận ra ở hiện tại khi nghĩ về người con gái năm ấy, không phải là chuyện cô ấy sẽ nghĩ gì nếu đọc được những lời này — bởi tôi không viết để mong cô ấy hiểu — mà đây là một lời thú nhận rằng: có lẽ tôi sẽ không thể tìm thấy chính mình của ngày hôm nay nếu như ngày đó không có cô ấy. Tôi từng hao mòn cả tâm trí chỉ để cố khiến một ai đó thích mình, từng nếm trải cảm giác cô độc đến tận cùng khi chẳng biết mình là ai cho đến khi tôi học được cách thích một người, học được cách buông bỏ định kiến để yêu ai đó thật lòng mà không sợ bị khước từ. Nếu tôi của năm ấy mà chín chắn hơn, tầm 30 tuổi, có lẽ tôi sẽ cưới cô ấy mà chẳng cần đắn đo. Tôi không biết mình có đang nói quá hay không, nhưng cô ấy là người duy nhất khiến tôi muốn sống có trách nhiệm, muốn trở thành một người đàn ông tử tế và tự cho mình một cuộc đời khác, tách biệt khỏi những định kiến và những cuộc cạnh tranh ngoài kia. Chính việc nhặt nhạnh từng mảnh ký ức về những động lực đầu tiên, về một tình yêu không kỳ vọng ấy, lại là thứ giúp tôi hiểu rõ bản thân và định hướng cho chính mình ở hiện tại. Điều khiến tôi buồn, không phải vì đã không yêu ai đó đủ nhiều, mà vì khi ấy tôi còn quá trẻ để hiểu rằng: đó rất có thể là lần cuối cùng tôi có thể nghĩ về một người mà không phải cảm thấy đau lòng…
+Hành trình hai năm ấy với hàng tá câu chuyện, giờ đã lùi xa tròn một thập kỷ. Nếu gom hết thảy chi tiết, dòng hồi tưởng này sẽ trở nên lan man. Điều tôi nhận ra ở hiện tại khi nghĩ về người con gái năm ấy, không phải là chuyện cô ấy sẽ nghĩ gì nếu đọc được những lời này — bởi tôi không viết để mong cô ấy hiểu — mà đây là một lời thú nhận rằng: có lẽ tôi sẽ không thể tìm thấy chính mình của ngày hôm nay nếu như ngày đó không có cô ấy. Tôi từng hao mòn cả tâm trí chỉ để cố khiến một ai đó thích mình, từng nếm trải cảm giác cô độc đến tận cùng khi chẳng biết mình là ai cho đến khi tôi học được cách thích một người, học được cách buông bỏ định kiến để yêu ai đó thật lòng mà không sợ bị khước từ. Nếu tôi của năm ấy chín chắn hơn, tầm 30 tuổi, có lẽ tôi sẽ cưới cô ấy mà chẳng cần đắn đo. Tôi không biết mình có đang nói quá hay không, nhưng cô ấy là người duy nhất khiến tôi muốn sống có trách nhiệm, muốn trở thành một người đàn ông tử tế và tự cho mình một cuộc đời khác, tách biệt khỏi những định kiến và những cuộc cạnh tranh ngoài kia. Chính việc nhặt nhạnh từng mảnh ký ức về những động lực đầu tiên, về một tình yêu không kỳ vọng ấy, lại là thứ giúp tôi hiểu rõ bản thân và định hướng cho chính mình ở hiện tại. Điều khiến tôi buồn, không phải vì đã không yêu ai đó đủ nhiều, mà vì khi ấy tôi còn quá trẻ để hiểu rằng: **đó rất có thể là lần cuối cùng tôi có thể nghĩ về một người mà không phải cảm thấy đau lòng…**
 
 Nhưng dù sao, tôi biết rất khó để có thể hạnh phúc như thể vô lo vô nghĩ, tôi chẳng biết là mình có đặt ra tiêu chuẩn quá cao hay không, nhưng tôi thừa biết rằng tôi không thực sự muốn tìm kiếm một ai đó khác, đơn giản là vì cô ấy khiến tôi thoải mái khi được là chính mình, cảm giác đó dù quá ngắn, nhưng giống như là mãi mãi vậy… 
 
